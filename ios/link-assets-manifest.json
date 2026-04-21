@@ -1,0 +1,69 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "android/app/src/assets/fonts/Broadway-Italic.ttf",
+      "sha1": "48a617aeb1cfcf747db26e7090f11e770633b60e"
+    },
+    {
+      "path": "android/app/src/assets/fonts/Broadway.ttf",
+      "sha1": "d368a7e0eccdf440df23c52bc24227159f73a0dd"
+    },
+    {
+      "path": "android/app/src/assets/fonts/Broadway3D-Italic.ttf",
+      "sha1": "2f981b8f002695f7b6dd1194066fb2c85dae3e90"
+    },
+    {
+      "path": "android/app/src/assets/fonts/Broadway3D.ttf",
+      "sha1": "1a1e7dc475253f29767209b34c32a382f550bd0b"
+    },
+    {
+      "path": "android/app/src/assets/fonts/Broadway3DFilled-Italic.ttf",
+      "sha1": "6f1fa93f9505b1af4edee4d54c1d8ca9c75927b6"
+    },
+    {
+      "path": "android/app/src/assets/fonts/Broadway3DFilled.ttf",
+      "sha1": "c4495079869f29120213e228ad2af3b30e5300a5"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayFlat-Italic.ttf",
+      "sha1": "8d694ef9a058983c7b02f78f43030a71be56c177"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayFlat.ttf",
+      "sha1": "46b0ff32704d96d896fb5d74ea2be0dbcaf2b364"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayFlat3D-Italic.ttf",
+      "sha1": "e6dc5855d4b6f139b6bc2a185ae4ea0f60241556"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayFlat3D.ttf",
+      "sha1": "cd9263b63741d473bc8bb184818cf42d1dfcb86e"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayFlat3DFilled-Italic.ttf",
+      "sha1": "1a7670cca44650d212cd82229d7ccc8f3304e34e"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayFlat3DFilled.ttf",
+      "sha1": "1dfbbcda1aa173e7be702ded90648751d0964188"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayGradient3D-Italic.ttf",
+      "sha1": "341b81d64796877caa1103c44e229f830507ca3b"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayGradient3D.ttf",
+      "sha1": "d8bbaca29ba94422c84a533c24d0c48f252b3d12"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayShadow-Italic.ttf",
+      "sha1": "ff5a2b0f1c84cd5f3edfdd87a0599e96e46ff4dc"
+    },
+    {
+      "path": "android/app/src/assets/fonts/BroadwayShadow.ttf",
+      "sha1": "f2b2827b07aebb93a11a92048eb34e87821325b0"
+    }
+  ]
+}

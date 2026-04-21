@@ -11,6 +11,22 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		F70D22264C184912823A9A60 /* Broadway-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 64959DD7734240A6A06AA872 /* Broadway-Italic.ttf */; };
+		04C93B73BA674BD78A74D53F /* Broadway.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 075E34E88EA242EB98BA7CA1 /* Broadway.ttf */; };
+		6F3D71F5292E49F49638D140 /* Broadway3D-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A383FBFF0FA84306BED17D5A /* Broadway3D-Italic.ttf */; };
+		B15403EF24A54B7CBA3E118C /* Broadway3D.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 496859056CF4476F8A17DCEE /* Broadway3D.ttf */; };
+		5C778A352C78426FAF527D4A /* Broadway3DFilled-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4A2CDFE7E0F14B1BBCBAB4F4 /* Broadway3DFilled-Italic.ttf */; };
+		F8710EFA4C544B3EA81B5233 /* Broadway3DFilled.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 695625557C7446A388ADFD28 /* Broadway3DFilled.ttf */; };
+		F1976D982FD54940B20131CF /* BroadwayFlat-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E1C97DCB20FD4260ACEAD46A /* BroadwayFlat-Italic.ttf */; };
+		3CC7FCE99BBD4C1DBD8238E0 /* BroadwayFlat.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EE4224AF3A44BC6BA88BBC3 /* BroadwayFlat.ttf */; };
+		6F30863F70084D468F9D1ED7 /* BroadwayFlat3D-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 432A1FDDCA174CEFB75AF2EC /* BroadwayFlat3D-Italic.ttf */; };
+		F63AE01B00F745AC9692A7DC /* BroadwayFlat3D.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8774E2A5995D49CFA2B66B26 /* BroadwayFlat3D.ttf */; };
+		5FA4A31D9DFD4946AE8A2D2A /* BroadwayFlat3DFilled-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D571E9A351444B02A00EE809 /* BroadwayFlat3DFilled-Italic.ttf */; };
+		1D8BD09D635C4BFF9DFADE7E /* BroadwayFlat3DFilled.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0E525F78A1A54242A7F1D701 /* BroadwayFlat3DFilled.ttf */; };
+		87B497B32A4A40D3938D2D76 /* BroadwayGradient3D-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F46504BE3E02418393F6E5E7 /* BroadwayGradient3D-Italic.ttf */; };
+		0A2E118B45CF4E9F8C2B3D80 /* BroadwayGradient3D.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5B5C03D5457C4B84B773516B /* BroadwayGradient3D.ttf */; };
+		92A1D411F84740B0BAA1765A /* BroadwayShadow-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7F40018D9AC14B01BA7FD5A6 /* BroadwayShadow-Italic.ttf */; };
+		F6BCCFC6486D4F7B8D4E7A4F /* BroadwayShadow.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9BBA5EA421E04297BD48005A /* BroadwayShadow.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +40,22 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = CargoApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = CargoApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		64959DD7734240A6A06AA872 /* Broadway-Italic.ttf */ = {isa = PBXFileReference; name = "Broadway-Italic.ttf"; path = "../android/app/src/assets/fonts/Broadway-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		075E34E88EA242EB98BA7CA1 /* Broadway.ttf */ = {isa = PBXFileReference; name = "Broadway.ttf"; path = "../android/app/src/assets/fonts/Broadway.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A383FBFF0FA84306BED17D5A /* Broadway3D-Italic.ttf */ = {isa = PBXFileReference; name = "Broadway3D-Italic.ttf"; path = "../android/app/src/assets/fonts/Broadway3D-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		496859056CF4476F8A17DCEE /* Broadway3D.ttf */ = {isa = PBXFileReference; name = "Broadway3D.ttf"; path = "../android/app/src/assets/fonts/Broadway3D.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4A2CDFE7E0F14B1BBCBAB4F4 /* Broadway3DFilled-Italic.ttf */ = {isa = PBXFileReference; name = "Broadway3DFilled-Italic.ttf"; path = "../android/app/src/assets/fonts/Broadway3DFilled-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		695625557C7446A388ADFD28 /* Broadway3DFilled.ttf */ = {isa = PBXFileReference; name = "Broadway3DFilled.ttf"; path = "../android/app/src/assets/fonts/Broadway3DFilled.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E1C97DCB20FD4260ACEAD46A /* BroadwayFlat-Italic.ttf */ = {isa = PBXFileReference; name = "BroadwayFlat-Italic.ttf"; path = "../android/app/src/assets/fonts/BroadwayFlat-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8EE4224AF3A44BC6BA88BBC3 /* BroadwayFlat.ttf */ = {isa = PBXFileReference; name = "BroadwayFlat.ttf"; path = "../android/app/src/assets/fonts/BroadwayFlat.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		432A1FDDCA174CEFB75AF2EC /* BroadwayFlat3D-Italic.ttf */ = {isa = PBXFileReference; name = "BroadwayFlat3D-Italic.ttf"; path = "../android/app/src/assets/fonts/BroadwayFlat3D-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8774E2A5995D49CFA2B66B26 /* BroadwayFlat3D.ttf */ = {isa = PBXFileReference; name = "BroadwayFlat3D.ttf"; path = "../android/app/src/assets/fonts/BroadwayFlat3D.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D571E9A351444B02A00EE809 /* BroadwayFlat3DFilled-Italic.ttf */ = {isa = PBXFileReference; name = "BroadwayFlat3DFilled-Italic.ttf"; path = "../android/app/src/assets/fonts/BroadwayFlat3DFilled-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0E525F78A1A54242A7F1D701 /* BroadwayFlat3DFilled.ttf */ = {isa = PBXFileReference; name = "BroadwayFlat3DFilled.ttf"; path = "../android/app/src/assets/fonts/BroadwayFlat3DFilled.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F46504BE3E02418393F6E5E7 /* BroadwayGradient3D-Italic.ttf */ = {isa = PBXFileReference; name = "BroadwayGradient3D-Italic.ttf"; path = "../android/app/src/assets/fonts/BroadwayGradient3D-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5B5C03D5457C4B84B773516B /* BroadwayGradient3D.ttf */ = {isa = PBXFileReference; name = "BroadwayGradient3D.ttf"; path = "../android/app/src/assets/fonts/BroadwayGradient3D.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7F40018D9AC14B01BA7FD5A6 /* BroadwayShadow-Italic.ttf */ = {isa = PBXFileReference; name = "BroadwayShadow-Italic.ttf"; path = "../android/app/src/assets/fonts/BroadwayShadow-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9BBA5EA421E04297BD48005A /* BroadwayShadow.ttf */ = {isa = PBXFileReference; name = "BroadwayShadow.ttf"; path = "../android/app/src/assets/fonts/BroadwayShadow.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +106,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				761F8106FF6A403084CBDA80 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +129,30 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		761F8106FF6A403084CBDA80 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				64959DD7734240A6A06AA872 /* Broadway-Italic.ttf */,
+				075E34E88EA242EB98BA7CA1 /* Broadway.ttf */,
+				A383FBFF0FA84306BED17D5A /* Broadway3D-Italic.ttf */,
+				496859056CF4476F8A17DCEE /* Broadway3D.ttf */,
+				4A2CDFE7E0F14B1BBCBAB4F4 /* Broadway3DFilled-Italic.ttf */,
+				695625557C7446A388ADFD28 /* Broadway3DFilled.ttf */,
+				E1C97DCB20FD4260ACEAD46A /* BroadwayFlat-Italic.ttf */,
+				8EE4224AF3A44BC6BA88BBC3 /* BroadwayFlat.ttf */,
+				432A1FDDCA174CEFB75AF2EC /* BroadwayFlat3D-Italic.ttf */,
+				8774E2A5995D49CFA2B66B26 /* BroadwayFlat3D.ttf */,
+				D571E9A351444B02A00EE809 /* BroadwayFlat3DFilled-Italic.ttf */,
+				0E525F78A1A54242A7F1D701 /* BroadwayFlat3DFilled.ttf */,
+				F46504BE3E02418393F6E5E7 /* BroadwayGradient3D-Italic.ttf */,
+				5B5C03D5457C4B84B773516B /* BroadwayGradient3D.ttf */,
+				7F40018D9AC14B01BA7FD5A6 /* BroadwayShadow-Italic.ttf */,
+				9BBA5EA421E04297BD48005A /* BroadwayShadow.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +216,22 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				F70D22264C184912823A9A60 /* Broadway-Italic.ttf in Resources */,
+				04C93B73BA674BD78A74D53F /* Broadway.ttf in Resources */,
+				6F3D71F5292E49F49638D140 /* Broadway3D-Italic.ttf in Resources */,
+				B15403EF24A54B7CBA3E118C /* Broadway3D.ttf in Resources */,
+				5C778A352C78426FAF527D4A /* Broadway3DFilled-Italic.ttf in Resources */,
+				F8710EFA4C544B3EA81B5233 /* Broadway3DFilled.ttf in Resources */,
+				F1976D982FD54940B20131CF /* BroadwayFlat-Italic.ttf in Resources */,
+				3CC7FCE99BBD4C1DBD8238E0 /* BroadwayFlat.ttf in Resources */,
+				6F30863F70084D468F9D1ED7 /* BroadwayFlat3D-Italic.ttf in Resources */,
+				F63AE01B00F745AC9692A7DC /* BroadwayFlat3D.ttf in Resources */,
+				5FA4A31D9DFD4946AE8A2D2A /* BroadwayFlat3DFilled-Italic.ttf in Resources */,
+				1D8BD09D635C4BFF9DFADE7E /* BroadwayFlat3DFilled.ttf in Resources */,
+				87B497B32A4A40D3938D2D76 /* BroadwayGradient3D-Italic.ttf in Resources */,
+				0A2E118B45CF4E9F8C2B3D80 /* BroadwayGradient3D.ttf in Resources */,
+				92A1D411F84740B0BAA1765A /* BroadwayShadow-Italic.ttf in Resources */,
+				F6BCCFC6486D4F7B8D4E7A4F /* BroadwayShadow.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
