@@ -1,4 +1,4 @@
-package com.cargoapp
+package com.captaincargo.logisticsapp
 
 import android.app.Application
 import com.facebook.react.PackageList

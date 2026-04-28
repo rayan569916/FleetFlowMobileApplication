@@ -42,7 +42,7 @@ export default function MapPickerScreen({ navigation, route }) {
     try {
       const token = await AsyncStorage.getItem('token');
       if (token) {
-        await axios.post(`${API_URL}/mobile/auth_mobile/update-location`, {
+        await axios.post(`${API_URL}/api/mobile/auth_mobile/update-location`, {
           lat: selected.latitude || selected.lat,
           lng: selected.longitude || selected.lng,
           address: selected.address || '',
@@ -123,4 +123,3 @@ const styles = StyleSheet.create({
     fontSize: 16,
   }
 });
-

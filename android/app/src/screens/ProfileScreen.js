@@ -49,7 +49,7 @@ const ProfileScreen = () => {
         return;
       }
 
-      const response = await axios.get(`${API_URL}/mobile/auth_mobile/profile`, {
+      const response = await axios.get(`${API_URL}/api/mobile/auth_mobile/profile`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       setUser(response.data);

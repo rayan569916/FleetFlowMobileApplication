@@ -1,0 +1,69 @@
+Play Store Deployment Plan - CargoApp Android
+This document outlines the steps required to prepare, build, and deploy the CargoApp Android application to the Google Play Store.
+
+User Review Required
+IMPORTANT
+
+Google Play Developer Account: You must have an active Google Play Developer account ($25 one-time fee) to proceed with deployment. Security: Keep your Keystore file and passwords in a safe place. If lost, you may not be able to update your app in the future.
+
+Proposed Changes
+1. Generate Release Signing Key
+We will generate a .keystore file which is required to sign the production version of your app.
+
+2. Configure Gradle for Release
+Update android/app/build.gradle and android/gradle.properties to use the release signing configuration instead of the debug one.
+
+3. Google API Configuration (Maps)
+To make Google Maps work in the Play Store:
+
+We need the SHA-1 fingerprint of the Release Key.
+We need the SHA-1 fingerprint from the Google Play Console (App Signing Key) after the first upload.
+These must be added to your Google Cloud Console project.
+4. Build Android App Bundle (.aab)
+Run the build command to generate the .aab file, which is the modern format for Play Store submissions.
+
+Step-by-Step Implementation
+[Component] Signing & Versioning
+[MODIFY] 
+gradle.properties
+Add signing variables (to be filled by you).
+
+[MODIFY] 
+build.gradle
+Update signingConfigs and buildTypes to use release variables.
+
+[Component] Play Store Submission
+Create App in Play Console: Set up the store listing (titles, descriptions, screenshots).
+Setup App Signing: Opt-in to Google Play App Signing.
+Upload AAB: Upload the generated .aab file to a track (Internal Testing, Alpha, or Production).
+Open Questions
+WARNING
+
+Do you already have a .keystore file, or should I provide the command for you to generate a new one? Have you created the app in the Google Play Console yet?
+
+Verification Plan
+Automated Tests
+Build test: Run ./gradlew assembleRelease to ensure the release APK/AAB can be generated without errors.
+Manual Verification
+App Signing Check: Verify that the signing configuration in build.gradle correctly references the variables.
+Google API Check: After deployment, the user must verify that Maps load correctly (this requires checking the SHA-1 configuration in Google Cloud).
+
+
+What is your first and last name?
+  [Unknown]:  Abin
+What is the name of your organizational unit?
+  [Unknown]:  Captain
+What is the name of your organization?
+  [Unknown]:  Captain Technologies
+What is the name of your City or Locality?
+  [Unknown]:  Al Batha
+What is the name of your State or Province?
+  [Unknown]:  Riyadh
+What is the two-letter country code for this unit?
+  [Unknown]:  SA
+Is CN=Abin, OU=Captain, O=Captain Technologies, L=Al Batha, ST=Riyadh, C=SA correct?
+  [no]:  Y
+
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA256withRSA) with a validity of 10,000 days
+        for: CN=Abin, OU=Captain, O=Captain Technologies, L=Al Batha, ST=Riyadh, C=SA
+[Storing my-upload-key.keystore]

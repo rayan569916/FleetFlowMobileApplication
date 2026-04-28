@@ -76,7 +76,7 @@ const PaymentScreen = () => {
     setLoading(true);
     try {
       const token = await AsyncStorage.getItem('token');
-      await axios.put(`${API_URL}/mobile/requests/${request.id}/payment`, 
+      await axios.put(`${API_URL}/api/mobile/requests/${request.id}/payment`, 
         { payment_method: selectedMethod },
         { headers: { Authorization: `Bearer ${token}` } }
       );

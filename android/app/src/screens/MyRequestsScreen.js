@@ -33,7 +33,7 @@ const MyRequestsScreen = () => {
   const fetchRequests = async () => {
     try {
       const token = await AsyncStorage.getItem('token');
-      const response = await axios.get(`${API_URL}/mobile/requests/`, {
+      const response = await axios.get(`${API_URL}/api/mobile/requests/`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       setRequests(response.data);

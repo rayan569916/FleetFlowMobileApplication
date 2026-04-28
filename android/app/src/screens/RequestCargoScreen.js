@@ -69,7 +69,7 @@ const RequestCargoScreen = () => {
       try {
         const token = await AsyncStorage.getItem('token');
         const response = await axios.get(
-          `${API_URL}/mobile/auth_mobile/profile`,
+          `${API_URL}/api/mobile/auth_mobile/profile`,
           {
             headers: { Authorization: `Bearer ${token}` },
           },
@@ -138,7 +138,7 @@ const RequestCargoScreen = () => {
       const token = await AsyncStorage.getItem('token');
 
       await axios.post(
-        `${API_URL}/mobile/requests/`,
+        `${API_URL}/api/mobile/requests/`,
         {
           pickup_address: pickupLocation.address,
           pickup_lat: pickupLocation.lat,

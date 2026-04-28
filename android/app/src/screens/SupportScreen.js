@@ -37,7 +37,7 @@ const SupportScreen = () => {
     const fetchSupportContacts = async () => {
       try {
         const response = await axios.get(
-          `${API_URL}/mobile/customer_support_details`,
+          `${API_URL}/api/mobile/customer_support_details`,
         );
         const data = response.data || {};
         setSupportContacts({

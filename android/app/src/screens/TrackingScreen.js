@@ -47,7 +47,7 @@ const TrackingScreen = ({ route }) => {
     setLoading(true);
     try {
       const token = await AsyncStorage.getItem('token');
-      const res = await axios.get(`${API_URL}/mobile/requests/`, {
+      const res = await axios.get(`${API_URL}/api/mobile/requests/`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       setRequests(res.data.filter(r => r.invoice?.invoice_number != null) || []);

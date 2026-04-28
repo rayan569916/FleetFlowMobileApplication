@@ -71,7 +71,7 @@ const EditProfileScreen = () => {
       const token = await AsyncStorage.getItem('token');
       if (location) {
         await axios.post(
-          `${API_URL}/mobile/auth_mobile/update-location`,
+          `${API_URL}/api/mobile/auth_mobile/update-location`,
           {
             lat: location.latitude ?? location.lat,
             lng: location.longitude ?? location.lng,
@@ -83,7 +83,7 @@ const EditProfileScreen = () => {
       }
 
       await axios.put(
-        `${API_URL}/mobile/auth_mobile/profile`,
+        `${API_URL}/api/mobile/auth_mobile/profile`,
         { name, phone, address },
         { headers: { Authorization: `Bearer ${token}` } },
       );

@@ -204,15 +204,19 @@ export default function LoginScreen({ navigation }) {
 
     setLoading(true);
     try {
-      const res = await axios.post(`${API_URL}/mobile/auth_mobile/login`, {
+      const res = await axios.post(`${API_URL}/api/mobile/auth_mobile/login`, {
         email: form.email.trim().toLowerCase(),
         password: form.password,
       });
       if (res.data.token) await AsyncStorage.setItem('token', res.data.token);
       showAlert({ title: 'Welcome back!', message: res.data.message, type: 'success', onConfirm: () => navigation.navigate('HomeTabs') });
     } catch (e) {
-      const msg = e.response?.data?.message || 'Network error, please try again';
-      showAlert({ title: 'Login Failed', message: msg, type: 'error' });
+      console.log('Detailed Login Error:', JSON.stringify(e, null, 2));
+      console.log('Error Message:', e.message);
+      console.log('Error Config URL:', e.config?.url);
+      
+      const msg = e.response?.data?.message || e.message || 'Network error, please try again';
+      showAlert({ title: 'Login Failed', message: `[${e.code || 'ERR'}] ${msg}`, type: 'error' });
     } finally {
       setLoading(false);
     }

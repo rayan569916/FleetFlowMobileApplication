@@ -167,7 +167,7 @@ export default function ForgotPasswordScreen() {
     }
     setLoading(true);
     try {
-      await axios.post(`${API_URL}/mobile/auth_mobile/forgot-password`, { email });
+      await axios.post(`${API_URL}/api/mobile/auth_mobile/forgot-password`, { email });
       showAlert({ title: 'Token Sent ✓', message: 'Check your email for the 6-character reset token.', type: 'success' });
       setStep(2);
     } catch (e) {
@@ -192,7 +192,7 @@ export default function ForgotPasswordScreen() {
     }
     setLoading(true);
     try {
-      await axios.post(`${API_URL}/mobile/auth_mobile/reset-password`, { email, token, new_password: newPassword });
+      await axios.post(`${API_URL}/api/mobile/auth_mobile/reset-password`, { email, token, new_password: newPassword });
       showAlert({ title: 'Success!', message: 'Password reset successfully', type: 'success', onConfirm: () => navigation.navigate('Login') });
     } catch (e) {
       showAlert({ title: 'Error', message: e.response?.data?.message || 'Failed to reset password', type: 'error' });

@@ -70,29 +70,32 @@ const HomeScreen = ({ navigation }) => {
 
   const fetchHomeData = async () => {
     try {
+      console.log('Current API URL:', API_URL);
       const token = await AsyncStorage.getItem('token');
+      if (!token) return;
+
       // 1. Fetch user profile
-      const userRes = await axios.get(`${API_URL}/mobile/auth_mobile/profile`, {
+      const userRes = await axios.get(`${API_URL}/api/mobile/auth_mobile/profile`, {
         headers: { Authorization: `Bearer ${token}` },
       });
-      // console.log('HOME_DATA_PROFILE:', JSON.stringify(userRes.data, null, 2));
       setUserName(userRes.data?.name || 'User');
       setUserLocation(
         userRes.data?.location?.address || 'No Location Selected',
       );
 
       // 2. Fetch Active offers
-      const offersRes = await axios.get(`${API_URL}/mobile/requests/offers`); // NOTE: wait, API route was added to /mobile/requests/offers
-      setPromotions(offersRes.data || []);
+      const offersRes = await axios.get(`${API_URL}/api/mobile/requests/offers`);
+      setPromotions(Array.isArray(offersRes.data) ? offersRes.data : []);
 
       // 3. Fetch My Requests for Ongoing Shipments display
-      const requestsRes = await axios.get(`${API_URL}/mobile/requests/`, {
+      const requestsRes = await axios.get(`${API_URL}/api/mobile/requests/`, {
         headers: { Authorization: `Bearer ${token}` },
       });
-      // Show all requests that don't have a 'Delivered' cargo_status
-      // Guard: invoice may be null (no invoice created yet for this request)
-      const activeShipments = requestsRes.data.filter(r => {
-        if (!r.invoice) return true; // No invoice yet → still active
+      
+      // Guard: Ensure requestsRes.data is an array
+      const rawRequests = Array.isArray(requestsRes.data) ? requestsRes.data : [];
+      const activeShipments = rawRequests.filter(r => {
+        if (!r.invoice) return true;
         return r.invoice.cargo_status !== 'Delivered';
       });
 
@@ -106,18 +109,21 @@ const HomeScreen = ({ navigation }) => {
             headers: { Authorization: `Bearer ${token}` },
           },
         );
-        setSpecialOffers(ratesRes.data?.unit_prices || []);
+        const rates = Array.isArray(ratesRes.data?.unit_prices) ? ratesRes.data.unit_prices : [];
+        setSpecialOffers(rates);
       } catch (err) {
         console.log('Error fetching rates for offers:', err);
       }
     } catch (error) {
       console.log('Error fetching home data:', error);
-      showAlert({
-        title: 'Error',
-        message:
-          'Failed to fetch dashboard data. Please check your connection.',
-        type: 'error',
-      });
+      // Don't show alert for network errors during background refresh if URL is bad
+      if (error.response || error.request) {
+        showAlert({
+          title: 'Connection Issue',
+          message: 'Could not connect to the server at ' + API_URL,
+          type: 'error',
+        });
+      }
     } finally {
       setLoading(false);
     }

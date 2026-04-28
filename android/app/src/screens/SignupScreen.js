@@ -301,7 +301,7 @@ export default function SignupScreen({ navigation, route }) {
 
     setLoading(true);
     try {
-      const response = await axios.post(`${API_URL}/mobile/auth_mobile/register`, {
+      const response = await axios.post(`${API_URL}/api/mobile/auth_mobile/register`, {
         name:     form.name.trim(),
         email:    form.email.trim().toLowerCase(),
         phone:    form.phone.trim(),
