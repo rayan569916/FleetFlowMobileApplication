@@ -15,6 +15,8 @@ import {
   Animated,
   ActivityIndicator,
   Dimensions,
+  Modal,
+  Linking,
 } from 'react-native';
 import Icon from 'react-native-vector-icons/Ionicons';
 import { COLORS, FONTS, SPACING, RADIUS, SHADOW } from '../constants/theme';
@@ -209,7 +211,9 @@ export default function SignupScreen({ navigation, route }) {
   const [touched,     setTouched]     = useState({});
   const [showPass,    setShowPass]    = useState(false);
   const [showConfirm, setShowConfirm] = useState(false);
-  const [loading,     setLoading]     = useState(false);
+  const [loading,      setLoading]      = useState(false);
+  const [termsVisible,  setTermsVisible]  = useState(false);
+  const [termsContent,  setTermsContent]  = useState('terms'); // 'terms' | 'privacy'
 
   const shake = useRef(new Animated.Value(0)).current;
 
@@ -535,10 +539,157 @@ export default function SignupScreen({ navigation, route }) {
             {/* Terms note */}
             <Text style={styles.termsNote}>
               By registering you agree to our{' '}
-              <Text style={styles.termsLink}>Terms of Service</Text>
+              <Text
+                style={styles.termsLink}
+                onPress={() => { setTermsContent('terms'); setTermsVisible(true); }}
+              >
+                Terms of Service
+              </Text>
               {' & '}
-              <Text style={styles.termsLink}>Privacy Policy</Text>
+              <Text
+                style={styles.termsLink}
+                onPress={() => { setTermsContent('privacy'); setTermsVisible(true); }}
+              >
+                Privacy Policy
+              </Text>
             </Text>
+
+            {/* ── Terms / Privacy Modal ── */}
+            <Modal
+              visible={termsVisible}
+              animationType="slide"
+              transparent
+              onRequestClose={() => setTermsVisible(false)}
+            >
+              <View style={styles.modalOverlay}>
+                <View style={styles.modalSheet}>
+                  {/* Header */}
+                  <View style={styles.modalHeader}>
+                    <View style={styles.modalDragBar} />
+                    <View style={styles.modalTitleRow}>
+                      <Icon
+                        name={termsContent === 'terms' ? 'document-text-outline' : 'shield-checkmark-outline'}
+                        size={22}
+                        color={COLORS.primary}
+                      />
+                      <Text style={styles.modalTitle}>
+                        {termsContent === 'terms' ? 'Terms of Service' : 'Privacy Policy'}
+                      </Text>
+                    </View>
+                  </View>
+
+                  {/* Body */}
+                  <ScrollView
+                    style={styles.modalBody}
+                    showsVerticalScrollIndicator={false}
+                    contentContainerStyle={{ paddingBottom: 24 }}
+                  >
+                    {termsContent === 'terms' ? (
+                      <>
+                        <Text style={styles.modalSection}>1. Acceptance of Terms</Text>
+                        <Text style={styles.modalText}>
+                          By creating an account and using CargoApp, you agree to be bound by these Terms of Service.
+                          If you do not agree, please do not use our services.
+                        </Text>
+
+                        <Text style={styles.modalSection}>2. Use of Service</Text>
+                        <Text style={styles.modalText}>
+                          CargoApp provides a platform for tracking and managing cargo shipments. You agree to use
+                          this service only for lawful purposes and in accordance with these terms.
+                        </Text>
+
+                        <Text style={styles.modalSection}>3. Account Responsibility</Text>
+                        <Text style={styles.modalText}>
+                          You are responsible for maintaining the confidentiality of your account credentials and for
+                          all activities that occur under your account.
+                        </Text>
+
+                        <Text style={styles.modalSection}>4. Prohibited Activities</Text>
+                        <Text style={styles.modalText}>
+                          You may not use CargoApp to ship prohibited or illegal goods, engage in fraud, or attempt
+                          to gain unauthorized access to any part of our systems.
+                        </Text>
+
+                        <Text style={styles.modalSection}>5. Limitation of Liability</Text>
+                        <Text style={styles.modalText}>
+                          Captain Cargo shall not be liable for any indirect, incidental, or consequential damages
+                          arising from your use of the service.
+                        </Text>
+
+                        <Text style={styles.modalSection}>6. Changes to Terms</Text>
+                        <Text style={styles.modalText}>
+                          We reserve the right to update these terms at any time. Continued use of the app after
+                          changes constitutes acceptance of the new terms.
+                        </Text>
+
+                        <Text style={styles.modalSection}>7. Contact</Text>
+                        <Text style={styles.modalText}>
+                          For questions about these terms, contact us at{' '}
+                          <Text
+                            style={styles.modalLink}
+                            onPress={() => Linking.openURL('mailto:info@captaintechnologies.info')}
+                          >
+                            info@captaintechnologies.info
+                          </Text>
+                        </Text>
+                      </>
+                    ) : (
+                      <>
+                        <Text style={styles.modalSection}>1. Information We Collect</Text>
+                        <Text style={styles.modalText}>
+                          We collect information you provide directly: name, email address, phone number, and
+                          shipment-related data necessary to operate the service.
+                        </Text>
+
+                        <Text style={styles.modalSection}>2. How We Use Your Information</Text>
+                        <Text style={styles.modalText}>
+                          Your information is used to provide and improve our services, send important notifications
+                          about your shipments, and maintain the security of your account.
+                        </Text>
+
+                        <Text style={styles.modalSection}>3. Data Sharing</Text>
+                        <Text style={styles.modalText}>
+                          We do not sell your personal information. We may share data with service providers who
+                          assist us in operating our platform, under strict confidentiality agreements.
+                        </Text>
+
+                        <Text style={styles.modalSection}>4. Data Retention</Text>
+                        <Text style={styles.modalText}>
+                          We retain your data for as long as your account is active or as needed to provide
+                          services. You may request deletion of your account and associated data at any time.
+                        </Text>
+
+                        <Text style={styles.modalSection}>5. Security</Text>
+                        <Text style={styles.modalText}>
+                          We implement industry-standard security measures to protect your personal information
+                          from unauthorized access, disclosure, or loss.
+                        </Text>
+
+                        <Text style={styles.modalSection}>6. Contact</Text>
+                        <Text style={styles.modalText}>
+                          For privacy-related inquiries, contact us at{' '}
+                          <Text
+                            style={styles.modalLink}
+                            onPress={() => Linking.openURL('mailto:info@captaintechnologies.info')}
+                          >
+                            info@captaintechnologies.info
+                          </Text>
+                        </Text>
+                      </>
+                    )}
+                  </ScrollView>
+
+                  {/* Footer */}
+                  <TouchableOpacity
+                    style={styles.modalCloseBtn}
+                    onPress={() => setTermsVisible(false)}
+                    activeOpacity={0.85}
+                  >
+                    <Text style={styles.modalCloseBtnText}>Got it</Text>
+                  </TouchableOpacity>
+                </View>
+              </View>
+            </Modal>
 
             {/* Sign in */}
             <View style={styles.signinRow}>
@@ -894,5 +1045,81 @@ const styles = StyleSheet.create({
     color: COLORS.primary,
     fontWeight: '900',
     fontSize: 14,
+  },
+
+  // ── Modal Styles ────────────────────────────────────────────────────
+
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.5)',
+    justifyContent: 'flex-end',
+  },
+  modalSheet: {
+    backgroundColor: COLORS.white,
+    borderTopLeftRadius: 30,
+    borderTopRightRadius: 30,
+    height: '80%',
+    paddingHorizontal: SPACING.lg,
+    paddingTop: 12,
+    paddingBottom: Platform.OS === 'ios' ? 40 : 20,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: -6 },
+    shadowOpacity: 0.1,
+    shadowRadius: 16,
+    elevation: 20,
+  },
+  modalHeader: {
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  modalDragBar: {
+    width: 40,
+    height: 5,
+    backgroundColor: '#E2E8F0',
+    borderRadius: 3,
+    marginBottom: 16,
+  },
+  modalTitleRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+  },
+  modalTitle: {
+    fontSize: 20,
+    fontWeight: '800',
+    color: COLORS.text,
+  },
+  modalBody: {
+    flex: 1,
+  },
+  modalSection: {
+    fontSize: 15,
+    fontWeight: '700',
+    color: COLORS.primary,
+    marginTop: 20,
+    marginBottom: 8,
+  },
+  modalText: {
+    fontSize: 14,
+    color: COLORS.textLight,
+    lineHeight: 22,
+  },
+  modalLink: {
+    color: COLORS.primary,
+    fontWeight: '700',
+    textDecorationLine: 'underline',
+  },
+  modalCloseBtn: {
+    backgroundColor: '#F1F5F9',
+    borderRadius: 16,
+    height: 56,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: 16,
+  },
+  modalCloseBtnText: {
+    color: COLORS.primary,
+    fontSize: 16,
+    fontWeight: '800',
   },
 });

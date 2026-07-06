@@ -75,25 +75,32 @@ const HomeScreen = ({ navigation }) => {
       if (!token) return;
 
       // 1. Fetch user profile
-      const userRes = await axios.get(`${API_URL}/api/mobile/auth_mobile/profile`, {
-        headers: { Authorization: `Bearer ${token}` },
-      });
+      const userRes = await axios.get(
+        `${API_URL}/api/mobile/auth_mobile/profile`,
+        {
+          headers: { Authorization: `Bearer ${token}` },
+        },
+      );
       setUserName(userRes.data?.name || 'User');
       setUserLocation(
         userRes.data?.location?.address || 'No Location Selected',
       );
 
       // 2. Fetch Active offers
-      const offersRes = await axios.get(`${API_URL}/api/mobile/requests/offers`);
+      const offersRes = await axios.get(
+        `${API_URL}/api/mobile/requests/offers`,
+      );
       setPromotions(Array.isArray(offersRes.data) ? offersRes.data : []);
 
       // 3. Fetch My Requests for Ongoing Shipments display
       const requestsRes = await axios.get(`${API_URL}/api/mobile/requests/`, {
         headers: { Authorization: `Bearer ${token}` },
       });
-      
+
       // Guard: Ensure requestsRes.data is an array
-      const rawRequests = Array.isArray(requestsRes.data) ? requestsRes.data : [];
+      const rawRequests = Array.isArray(requestsRes.data)
+        ? requestsRes.data
+        : [];
       const activeShipments = rawRequests.filter(r => {
         if (!r.invoice) return true;
         return r.invoice.cargo_status !== 'Delivered';
@@ -109,7 +116,9 @@ const HomeScreen = ({ navigation }) => {
             headers: { Authorization: `Bearer ${token}` },
           },
         );
-        const rates = Array.isArray(ratesRes.data?.unit_prices) ? ratesRes.data.unit_prices : [];
+        const rates = Array.isArray(ratesRes.data?.unit_prices)
+          ? ratesRes.data.unit_prices
+          : [];
         setSpecialOffers(rates);
       } catch (err) {
         console.log('Error fetching rates for offers:', err);
@@ -476,7 +485,13 @@ const HomeScreen = ({ navigation }) => {
 
         {/* 5. Quick Actions Grid */}
         <View style={styles.servicesSection}>
-          <Text style={styles.sectionTitle}>Our Services</Text>
+          <View style={styles.sectionHeader}>
+            <Text style={styles.sectionTitle}>Our Services</Text>
+            <Text style={styles.sectionSubtitle}>
+              Choose a service to get started
+            </Text>
+          </View>
+
           <View style={styles.grid}>
             {SERVICES.map(service => (
               <ServiceIcon
@@ -812,7 +827,51 @@ const styles = StyleSheet.create({
     marginRight: 5,
   },
 
-  servicesSection: { paddingHorizontal: 5 },
+  servicesSection: {
+    marginHorizontal: 16,
+    marginTop: 18,
+    marginBottom: 20,
+
+    backgroundColor: 'rgba(255,255,255,0.92)',
+
+    borderRadius: 24,
+
+    paddingHorizontal: 18,
+    paddingVertical: 20,
+
+    shadowColor: '#000',
+    shadowOffset: {
+      width: 0,
+      height: 6,
+    },
+    shadowOpacity: 0.008,
+    shadowRadius: 14,
+
+    elevation: 6,
+  },
+
+  sectionHeader: {
+    marginBottom: 18,
+  },
+
+  sectionTitle: {
+    fontSize: 22,
+    fontWeight: '700',
+    color: '#1E293B',
+  },
+
+  sectionSubtitle: {
+    marginTop: 4,
+    fontSize: 13,
+    color: '#64748B',
+  },
+
+  grid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+    rowGap: 18,
+  },
   grid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
