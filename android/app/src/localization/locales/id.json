@@ -1,0 +1,598 @@
+{
+  "common": {
+    "cancel": "Batal",
+    "save": "Simpan",
+    "done": "Selesai",
+    "close": "Tutup",
+    "continue": "Lanjut",
+    "back": "Kembali",
+    "next": "Berikut",
+    "search": "Cari",
+    "searchPlaceholder": "Cari...",
+    "loading": "Memuat",
+    "retry": "Coba Lagi",
+    "ok": "OK",
+    "yes": "Ya",
+    "no": "Tidak",
+    "error": "Kesalahan",
+    "success": "Berhasil",
+    "comingSoonMessage": "Fitur ini segera hadir.",
+    "networkError": "Jaringan bermasalah, coba lagi",
+    "unknown": "Tidak Diketahui"
+  },
+  "home": {
+    "currentLocation": "Lokasi Saat Ini",
+    "selectLocation": "Pilih Lokasi",
+    "noLocationSelected": "Belum Pilih Lokasi",
+    "specialOffers": "Penawaran",
+    "newUpdates": "Pembaruan",
+    "ourServices": "Layanan",
+    "trackShipment": "Lacak Kiriman",
+    "needHelp": "Butuh Bantuan?",
+    "viewAll": "Lihat Semua",
+    "allServices": "Semua Layanan",
+    "noActiveOffers": "Belum ada penawaran aktif.",
+    "connectionIssueTitle": "Masalah Koneksi",
+    "connectionIssueMessage": "Tidak dapat terhubung ke server di {{apiUrl}}",
+    "guestGateMessage": "Masuk untuk akses dashboard & kargo",
+    "brand": {
+      "captain": "CAPTAIN",
+      "cargo": "CARGO",
+      "tagline": "KARGO ANDA, PRIORITAS KAMI"
+    },
+    "quickActions": {
+      "offers": "Penawaran",
+      "updates": "Pembaruan",
+      "services": "Layanan",
+      "track": "Lacak Kiriman",
+      "support": "Butuh Bantuan?"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "Permintaan Kargo",
+        "subtitle": "Pesan kargo dengan mudah"
+      },
+      "myRequests": {
+        "title": "Permintaan Saya",
+        "subtitle": "Status"
+      },
+      "payments": {
+        "title": "Pembayaran",
+        "subtitle": "Kelola pembayaran"
+      },
+      "ratesDetails": {
+        "title": "Tarif",
+        "subtitle": "Lacak pesanan"
+      }
+    },
+    "updateCard": {
+      "title": "Pembaruan",
+      "description": "Dapatkan penawaran, info layanan & berita."
+    }
+  },
+  "services": {
+    "cargoRequest": "Permintaan Kargo",
+    "cargoPickup": "Pickup Kargo",
+    "pickupRequest": "Permintaan Pickup",
+    "trackShipment": "Lacak Kiriman",
+    "description": "Pesan kargo dengan mudah",
+    "schedule": "Jadwalkan pengambilan Anda",
+    "trackDescription": "Lacak pengiriman Anda",
+    "support": "Kami siap membantu"
+  },
+  "updates": {
+    "title": "Pembaruan",
+    "description": "Dapatkan penawaran, info layanan & berita."
+  },
+  "navigation": {
+    "home": "Beranda",
+    "requests": "Permintaan",
+    "shipments": "Kiriman",
+    "notifications": "Notifikasi",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "track": "Lacak",
+    "myRequests": "Permintaan Saya",
+    "enquiries": "Pertanyaan"
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "language": "Bahasa",
+    "selectLanguage": "Pilih Bahasa",
+    "english": "Inggris",
+    "arabic": "Arab",
+    "urdu": "Urdu",
+    "hindi": "Hindi"
+  },
+  "intro": {
+    "title": "Logistik & Pengiriman",
+    "titleAccent": "Kini Lebih Baik.",
+    "subtitle": "Solusi pengiriman cepat & aman untuk bisnis global.",
+    "getStarted": "Mulai",
+    "noAccount": "Belum punya akun?",
+    "createOne": "Daftar"
+  },
+  "login": {
+    "welcomeBack": "Selamat Datang",
+    "loginToContinue": "Masuk untuk lanjut",
+    "emailPlaceholder": "Email / Username",
+    "passwordPlaceholder": "Kata Sandi",
+    "rememberMe": "Ingat Saya",
+    "forgotPassword": "Lupa Kata Sandi?",
+    "logIn": "Masuk",
+    "or": "ATAU",
+    "noAccount": "Belum punya akun?",
+    "signUp": "Daftar",
+    "validation": {
+      "emailRequiredTitle": "Login",
+      "emailRequiredMessage": "Masukkan email Anda.",
+      "passwordRequiredMessage": "Masukkan kata sandi.",
+      "invalidEmailMessage": "Masukkan email valid."
+    },
+    "welcomeBackAlertTitle": "Selamat datang!",
+    "loginFailedTitle": "Login Gagal"
+  },
+  "signup": {
+    "createAccount": "Daftar",
+    "joinUs": "Bergabung untuk lanjut",
+    "personalDetails": "Data Pribadi",
+    "fullNamePlaceholder": "Nama Lengkap",
+    "emailPlaceholder": "Email",
+    "phonePlaceholder": "No. Telepon",
+    "security": "Keamanan",
+    "passwordPlaceholder": "Kata Sandi",
+    "confirmPasswordPlaceholder": "Konfirmasi Kata Sandi",
+    "deliveryLocation": "Lokasi Pengiriman",
+    "tapToSetLocation": "Ketuk untuk atur lokasi",
+    "locationSelected": "Lokasi dipilih",
+    "setYourLocation": "Atur lokasi",
+    "createAccountButton": "Daftar",
+    "termsPrefix": "Dengan membuat akun, Anda menyetujui ",
+    "termsOfService": "Ketentuan Layanan",
+    "termsAnd": " & ",
+    "privacyPolicy": "Kebijakan Privasi",
+    "alreadyHaveAccount": "Sudah punya akun?",
+    "signIn": "Masuk →",
+    "passwordStrength": {
+      "tooWeak": "Sangat Lemah",
+      "weak": "Lemah",
+      "fair": "Cukup",
+      "strong": "Kuat",
+      "veryStrong": "Sangat Kuat"
+    },
+    "validation": {
+      "nameMinLength": "Min. 2 karakter.",
+      "invalidEmail": "Masukkan email valid.",
+      "invalidPhone": "Masukkan no. telepon valid.",
+      "weakPassword": "8+ karakter, huruf besar, angka & simbol.",
+      "passwordMismatch": "Kata sandi tidak cocok.",
+      "locationRequiredTitle": "Lokasi Wajib",
+      "locationRequiredMessage": "Pilih lokasi di peta."
+    },
+    "welcomeAboardTitle": "Selamat Datang! 🎉",
+    "welcomeAboardMessage": "Akun berhasil dibuat.",
+    "registrationFailedTitle": "Daftar Gagal",
+    "networkErrorMessage": "Jaringan bermasalah, coba lagi.",
+    "gotIt": "Mengerti",
+    "terms": {
+      "section1Title": "1. Penerimaan Ketentuan",
+      "section1Body": "Dengan membuat akun dan menggunakan CargoApp, Anda setuju untuk terikat oleh Ketentuan Layanan ini. Jika Anda tidak setuju, harap jangan gunakan layanan kami.",
+      "section2Title": "2. Penggunaan Layanan",
+      "section2Body": "CargoApp menyediakan platform untuk melacak dan mengelola pengiriman kargo. Anda setuju untuk menggunakan layanan ini hanya untuk tujuan yang sah dan sesuai dengan ketentuan ini.",
+      "section3Title": "3. Tanggung Jawab Akun",
+      "section3Body": "Anda bertanggung jawab untuk menjaga kerahasiaan kredensial akun Anda dan semua aktivitas yang terjadi di bawah akun Anda.",
+      "section4Title": "4. Aktivitas yang Dilarang",
+      "section4Body": "Anda tidak boleh menggunakan CargoApp untuk mengirim barang yang dilarang atau ilegal, melakukan penipuan, atau mencoba mendapatkan akses tidak sah ke bagian mana pun dari sistem kami.",
+      "section5Title": "5. Batasan Tanggung Jawab",
+      "section5Body": "Captain Cargo tidak bertanggung jawab atas kerugian tidak langsung, insidental, atau konsekuensial yang timbul dari penggunaan layanan.",
+      "section6Title": "6. Perubahan Ketentuan",
+      "section6Body": "Kami berhak memperbarui ketentuan ini kapan saja. Penggunaan aplikasi secara terus-menerus setelah perubahan berarti Anda menerima ketentuan yang baru.",
+      "section7Title": "7. Kontak",
+      "section7Body": "Untuk pertanyaan mengenai ketentuan ini, hubungi kami di "
+    },
+    "privacy": {
+      "section1Title": "1. Informasi yang Kami Kumpulkan",
+      "section1Body": "Kami mengumpulkan informasi yang Anda berikan secara langsung: nama, alamat email, nomor telepon, dan data terkait pengiriman yang diperlukan untuk menjalankan layanan.",
+      "section2Title": "2. Cara Kami Menggunakan Informasi Anda",
+      "section2Body": "Informasi Anda digunakan untuk menyediakan dan meningkatkan layanan kami, mengirim pemberitahuan penting tentang pengiriman Anda, dan menjaga keamanan akun Anda.",
+      "section3Title": "3. Berbagi Data",
+      "section3Body": "Kami tidak menjual informasi pribadi Anda. Kami dapat membagikan data kepada penyedia layanan yang membantu kami mengoperasikan platform, berdasarkan perjanjian kerahasiaan yang ketat.",
+      "section4Title": "4. Penyimpanan Data",
+      "section4Body": "Kami menyimpan data Anda selama akun Anda aktif atau selama diperlukan untuk menyediakan layanan. Anda dapat meminta penghapusan akun dan data terkait kapan saja.",
+      "section5Title": "5. Keamanan",
+      "section5Body": "Kami menerapkan langkah-langkah keamanan sesuai standar industri untuk melindungi informasi pribadi Anda dari akses, pengungkapan, atau kehilangan yang tidak sah.",
+      "section6Title": "6. Kontak",
+      "section6Body": "Untuk pertanyaan terkait privasi, hubungi kami di "
+    }
+  },
+  "forgotPassword": {
+    "title": "Lupa Kata Sandi?",
+    "subtitle": "Bantu Anda masuk kembali",
+    "step1": {
+      "title": "Reset Kata Sandi",
+      "description": "Masukkan email untuk token reset.",
+      "accountEmail": "EMAIL",
+      "emailPlaceholder": "Email",
+      "infoText": "Kami akan mengirimkan token reset 6 karakter ke email Anda. Token akan kedaluwarsa dalam 15 menit.",
+      "sendButton": "Kirim Token"
+    },
+    "step2": {
+      "title": "Buat Kata Sandi Baru",
+      "description": "Masukkan token & kata sandi baru.",
+      "tokenSentTo": "Token dikirim ke {{email}}",
+      "resetToken": "TOKEN",
+      "tokenPlaceholder": "Masukkan token",
+      "newPassword": "KATA SANDI BARU",
+      "newPasswordPlaceholder": "Kata Sandi Baru",
+      "confirmPassword": "KONFIRMASI",
+      "confirmPasswordPlaceholder": "Konfirmasi Kata Sandi",
+      "updateButton": "Perbarui"
+    },
+    "steps": {
+      "email": "Email",
+      "newPassword": "Kata Sandi Baru"
+    },
+    "rules": {
+      "minLength": "Min. 8 karakter",
+      "uppercase": "1 huruf besar",
+      "number": "1 angka (0-9)",
+      "specialChar": "1 simbol"
+    },
+    "rememberPassword": "Ingat kata sandi?",
+    "signIn": "Masuk →",
+    "passwordStrength": {
+      "tooWeak": "Sangat Lemah",
+      "weak": "Lemah",
+      "fair": "Cukup",
+      "strong": "Kuat",
+      "veryStrong": "Sangat Kuat"
+    },
+    "alerts": {
+      "emailRequiredTitle": "Email Wajib",
+      "emailRequiredMessage": "Masukkan email akun.",
+      "tokenSentTitle": "Token Terkirim ✓",
+      "tokenSentMessage": "Cek email untuk token 6 karakter.",
+      "unableToSendTitle": "Token Gagal Dikirim",
+      "unableToSendMessage": "Token reset gagal dikirim.",
+      "missingInfoTitle": "Data Belum Lengkap",
+      "missingInfoMessage": "Lengkapi semua kolom.",
+      "weakPasswordTitle": "Kata Sandi Lemah",
+      "weakPasswordMessage": "8+ karakter, 1 huruf besar, 1 angka & 1 simbol.",
+      "mismatchTitle": "Kata Sandi Tidak Cocok",
+      "mismatchMessage": "Kata sandi tidak cocok.",
+      "updatedTitle": "Kata Sandi Diperbarui ✓",
+      "updatedMessage": "Kata sandi berhasil direset.",
+      "resetFailedTitle": "Reset Gagal",
+      "resetFailedMessage": "Gagal reset kata sandi."
+    }
+  },
+  "profile": {
+    "guestGateMessage": "Masuk untuk akses profil & akun",
+    "user": "Pengguna",
+    "notAvailable": "N/A",
+    "notSet": "Belum diatur",
+    "customer": "Pelanggan",
+    "editProfile": "Edit Profil",
+    "profilePhoto": "Foto Profil",
+    "logOut": "Keluar",
+    "stats": {
+      "totalShipments": "Total Kiriman",
+      "inTransit": "Dalam Perjalanan",
+      "delivered": "Terkirim",
+      "pending": "Tertunda"
+    },
+    "menu": {
+      "myProfile": {
+        "title": "Profil Saya",
+        "subtitle": "Lihat & ubah data pribadi"
+      },
+      "addressBook": {
+        "title": "Buku Alamat",
+        "subtitle": "Kelola alamat tersimpan"
+      },
+      "language": {
+        "title": "Bahasa",
+        "subtitle": "Pilih bahasa pilihan"
+      },
+      "support": {
+        "title": "Bantuan & Dukungan",
+        "subtitle": "Dapatkan bantuan kapan saja"
+      }
+    },
+    "errors": {
+      "loadFailedTitle": "Kesalahan",
+      "loadFailedMessage": "Gagal memuat profil. Coba lagi."
+    }
+  },
+  "editProfile": {
+    "title": "Edit Profil",
+    "subtitle": "Kelola data pribadi",
+    "user": "Pengguna",
+    "roleBadge": "Pengguna Captain Cargo",
+    "fullName": "Nama Lengkap",
+    "fullNamePlaceholder": "Nama Lengkap",
+    "phoneNumber": "No. Telepon",
+    "phoneNumberPlaceholder": "No. Telepon",
+    "address": "Alamat",
+    "addressPlaceholder": "Masukkan alamat",
+    "yourLocation": "Lokasi Anda",
+    "tapToChangeLocation": "Ketuk untuk ubah lokasi",
+    "locationSelected": "Lokasi dipilih",
+    "saveChanges": "Simpan",
+    "decorationTop": "KARGO ANDA",
+    "decorationBottom": "PRIORITAS KAMI",
+    "nav": {
+      "home": "Beranda",
+      "enquiries": "Pertanyaan",
+      "track": "Lacak",
+      "profile": "Profil"
+    },
+    "errors": {
+      "requiredTitle": "Kesalahan",
+      "requiredMessage": "Nama & no. telepon wajib",
+      "updateSuccessTitle": "Berhasil",
+      "updateSuccessMessage": "Profil diperbarui",
+      "updateFailedTitle": "Kesalahan",
+      "updateFailedMessage": "Gagal memperbarui profil"
+    }
+  },
+  "history": {
+    "title": "Riwayat Kiriman",
+    "searchPlaceholder": "Cari Tracking ID...",
+    "totalCost": "Total Biaya:",
+    "emptyText": "Belum ada riwayat."
+  },
+  "notifications": {
+    "title": "Notifikasi",
+    "markAllRead": "Tandai semua dibaca",
+    "emptyText": "Belum ada notifikasi"
+  },
+  "mapPicker": {
+    "screenTitle": "Pilih Lokasi",
+    "tapHint": "Ketuk peta untuk pin",
+    "selectedLocation": "Lokasi Terpilih",
+    "noLocationSelected": "Belum pilih lokasi",
+    "tapAnywhereHint": "Ketuk peta untuk pilih titik",
+    "confirmLocation": "Konfirmasi Lokasi",
+    "alerts": {
+      "selectionRequiredTitle": "Pilihan Wajib",
+      "selectionRequiredMessage": "Pilih lokasi di peta.",
+      "updatedTitle": "Lokasi Diperbarui",
+      "updatedMessage": "Alamat tersimpan!",
+      "updateFailedTitle": "Gagal Memperbarui",
+      "updateFailedMessage": "Gagal ubah lokasi. Coba lagi."
+    }
+  },
+  "myRequests": {
+    "title": "Permintaan ",
+    "titleAccent": "Saya",
+    "subtitle": "Lihat & kelola permintaan kargo",
+    "yourCargoRequests": "Permintaan Kargo",
+    "requestsSubmitted_one": "{{count}} permintaan dikirim",
+    "requestsSubmitted_other": "{{count}} permintaan dikirim",
+    "cargoRequest": "Permintaan Kargo",
+    "dateUnavailable": "Tanggal tidak ada",
+    "pickup": "Pickup",
+    "dropoff": "Dropoff",
+    "pickupAddressUnavailable": "Alamat pickup tidak ada",
+    "dropoffAddressUnavailable": "Alamat dropoff tidak ada",
+    "cargoDescription": "Deskripsi Kargo",
+    "noCargoDescription": "Tanpa deskripsi",
+    "invoice": "Faktur",
+    "noInvoice": "Tanpa Faktur",
+    "paymentStatus": "Status Bayar",
+    "walletDiscount": "Diskon Wallet",
+    "totalAmount": "Total",
+    "payNow": "Bayar",
+    "loadingRequests": "Memuat...",
+    "noRequestsYet": "Belum Ada Permintaan",
+    "noRequestsDescription": "Belum ada permintaan kargo.",
+    "createRequest": "Buat Permintaan",
+    "errors": {
+      "loadFailedTitle": "Kesalahan",
+      "loadFailedMessage": "Gagal memuat permintaan"
+    }
+  },
+  "payment": {
+    "paymentSummary": "Ringkasan Bayar",
+    "selectPayment": "Pilih Pembayaran",
+    "noRequestSelectedTitle": "Belum pilih pembayaran",
+    "noRequestSelectedDescription": "Pilih permintaan untuk lanjut bayar.",
+    "manageMyRequests": "Kelola Permintaan",
+    "invoiceSummary": "Ringkasan Faktur",
+    "invoiceNumber": "No. Faktur",
+    "amountDue": "Jumlah Bayar",
+    "walletApplied": "Wallet Digunakan",
+    "payableNow": "Bayar Sekarang",
+    "useWalletBalance": "Gunakan Saldo Wallet",
+    "available": "Tersedia: ريال {{amount}}",
+    "useMax": "Gunakan Maks.",
+    "paymentMethod": "Metode Bayar",
+    "methods": {
+      "directCash": "Tunai",
+      "swipe": "Swipe",
+      "directBankTransfer": "Transfer Bank"
+    },
+    "scanAndTransfer": "Scan & Transfer",
+    "scanViaBankingApp": "Scan via banking app",
+    "bankName": "Nama Bank",
+    "bankNameValue": "Alrajhi Bank",
+    "accountNo": "No. Rek.",
+    "iban": "IBAN",
+    "bankTransferWarning": "Konfirmasi setelah transfer.",
+    "confirmSelection": "Konfirmasi",
+    "confirmTransferred": "Saya sudah transfer",
+    "alerts": {
+      "selectionRequiredTitle": "Pilihan Wajib",
+      "selectionRequiredMessage": "Silakan pilih metode pembayaran sebelum mengonfirmasi.",
+      "processedTitle": "Pembayaran Diproses",
+      "cashSwipeMessage": "{{method}} dipilih. Selesaikan dengan driver.",
+      "bankTransferMessage": "Notifikasi transfer diterima. Menunggu persetujuan bank.",
+      "failedTitle": "Pembayaran Gagal",
+      "failedMessage": "Gagal memproses pembayaran"
+    }
+  },
+  "rates": {
+    "unknownCountry": "Negara Tidak Diketahui",
+    "air": "Udara",
+    "sea": "Laut",
+    "perKg": "Per Kg",
+    "headerTitle": "Tarif Kiriman",
+    "headerSubtitle": "Lihat tarif kargo terbaru",
+    "searchPlaceholder": "Cari negara...",
+    "loadingRates": "Memuat tarif...",
+    "noRatesFound": "Tarif Tidak Ditemukan",
+    "noRatesDescription": "Tidak ada tarif untuk pencarian ini.",
+    "footerNote": "Harga dapat kena biaya BBM & pajak."
+  },
+  "support": {
+    "guestGateMessage": "Masuk untuk akses dukungan",
+    "helpTitlePrefix": "Bagaimana kami ",
+    "helpTitleAccent": "membantu?",
+    "helpSubtitle": "Tim kami siap 24/7.",
+    "callUs": "Hubungi Kami",
+    "emailUs": "Email Kami",
+    "chatOnWhatsapp": "Chat WhatsApp",
+    "mainOffice": "Kantor Utama",
+    "officeAddress": "Khalidiya Tower 4, Floor 16, Riyadh, Saudi Arabia",
+    "emailSubject": "Dukungan",
+    "whatsappGreeting": "Hai",
+    "faq": {
+      "tracking": {
+        "question": "Cara melacak kiriman?",
+        "answer": "Masukkan Tracking ID di tab Tracking untuk update real-time."
+      },
+      "prohibitedItems": {
+        "question": "Barang apa yang dilarang?",
+        "answer": "Cairan mudah terbakar, bahan peledak, dan zat ilegal dilarang keras."
+      },
+      "rateCalculation": {
+        "question": "Cara hitung tarif?",
+        "answer": "Tarif berdasarkan berat aktual/volumetrik yang lebih tinggi."
+      }
+    }
+  },
+  "tracking": {
+    "guestGateMessage": "Masuk untuk akses tracking",
+    "filters": {
+      "all": "Semua",
+      "processing": "Diproses",
+      "invoiceCreated": "Faktur Dibuat",
+      "completed": "Selesai",
+      "pending": "Tertunda",
+      "accepted": "Diterima",
+      "canceled": "Dibatalkan"
+    },
+    "titlePrefix": "Pengiriman ",
+    "titleAccent": "Saya",
+    "subtitle": "Pilih kiriman untuk dilacak",
+    "searchPlaceholder": "Cari kiriman, rute, tujuan...",
+    "shipment": "Kiriman",
+    "noInvoice": "Tanpa Faktur",
+    "pickupAddressUnavailable": "Alamat pickup tidak ada",
+    "dropoffAddressUnavailable": "Alamat dropoff tidak ada",
+    "trackCargo": "Lacak Kargo",
+    "noShipmentsTitle": "Belum ada kiriman",
+    "noShipmentsDescription": "Coba filter lain atau buat permintaan kargo.",
+    "detailsTitle": "Detail Tracking",
+    "detailsSubtitle": "Progress #{{id}}",
+    "updatedSuccessfully": "Berhasil diperbarui",
+    "pendingStep": "Langkah tertunda",
+    "timeline": {
+      "orderPlaced": "Pesanan Dibuat",
+      "processingAtHub": "Diproses di Hub",
+      "inTransit": "Dalam Perjalanan",
+      "delivered": "Terkirim",
+      "pending": "Tertunda"
+    }
+  },
+  "wallet": {
+    "myWallet": "Wallet",
+    "totalBalance": "Total Saldo",
+    "availableBalance": "Saldo Tersedia",
+    "lockedBalance": "Saldo Terkunci",
+    "cardLinked": "Kartu Terhubung",
+    "yes": "Ya",
+    "actions": {
+      "topUp": "Top Up",
+      "send": "Kirim",
+      "history": "Riwayat",
+      "more": "Lainnya"
+    },
+    "recentTransactions": "Transaksi Terbaru",
+    "viewAll": "Lihat Semua",
+    "user": "Pengguna",
+    "sampleTransactions": {
+      "topUp": "Top Up Wallet",
+      "sentTo": "Dikirim ke Abin",
+      "bookingPayment": "Bayar Pesanan",
+      "refund": "Refund"
+    }
+  },
+  "requestCargo": {
+    "headerTitle": "Permintaan Kargo Baru",
+    "headerSubtitle": "Kirim kargo dengan aman",
+    "shipmentDetails": "Detail Kiriman",
+    "shipmentDetailsSubtitle": "Tambah info pickup, tujuan & kargo",
+    "shipmentDetailsSubtext": "untuk buat permintaan.",
+    "route": "Rute",
+    "pickupLocation": "Lokasi Pickup",
+    "selectPickupFromMap": "Pilih pickup di peta",
+    "dropoffLocation": "Lokasi Dropoff",
+    "selectDropoffFromMap": "Pilih dropoff di peta",
+    "cargoDetails": "Detail Kargo",
+    "cargoDescriptionPlaceholder": "Deskripsi Kargo *",
+    "weight": "Berat",
+    "weightPlaceholder": "Masukkan berat",
+    "weightUnit": "kg",
+    "packages": "Paket",
+    "numberOfPackages": "Jumlah Paket",
+    "submitRequest": "Kirim",
+    "nav": {
+      "home": "Beranda",
+      "enquiries": "Pertanyaan",
+      "track": "Lacak",
+      "profile": "Profil"
+    },
+    "modal": {
+      "confirmPickup": "Konfirmasi Pickup",
+      "description": "Lokasi default dipakai untuk pickup. Bisa diubah.",
+      "pickupAddress": "Alamat Pickup",
+      "loadingSavedAddress": "Memuat alamat...",
+      "changeLocation": "Ubah Lokasi",
+      "confirmAndContinue": "Konfirmasi & Lanjut"
+    },
+    "loadingLocation": "Memuat lokasi...",
+    "alerts": {
+      "incompleteTitle": "Form Belum Lengkap",
+      "incompleteMessage": "Pickup, tujuan & deskripsi wajib",
+      "sentTitle": "Permintaan Terkirim",
+      "sentMessage": "Permintaan berhasil dikirim.",
+      "failedTitle": "Pengiriman Gagal",
+      "failedMessage": "Gagal mengirim permintaan"
+    }
+  },
+  "guestGate": {
+    "title": "Login Diperlukan",
+    "message": "Masuk untuk akses bagian ini",
+    "login": "Masuk",
+    "noAccount": "Belum punya akun? ",
+    "createOne": "Daftar"
+  },
+  "mapView": {
+    "searchPlaceholder": "Cari lokasi",
+    "missingApiKey": "GOOGLE_PLACES_API_KEY tidak ditemukan di .env",
+    "selectedLocation": "Lokasi Terpilih"
+  },
+  "alert": {
+    "defaultConfirm": "OK"
+  },
+  "statuses": {
+    "pending": "Tertunda",
+    "processing": "Diproses",
+    "accepted": "Diterima",
+    "invoiceCreated": "Faktur Dibuat",
+    "completed": "Selesai",
+    "canceled": "Dibatalkan"
+  }
+}

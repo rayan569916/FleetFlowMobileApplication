@@ -1,0 +1,620 @@
+{
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "done": "Done",
+    "close": "Close",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "searchPlaceholder": "Search...",
+    "loading": "Loading",
+    "retry": "Retry",
+    "ok": "OK",
+    "yes": "Yes",
+    "no": "No",
+    "error": "Error",
+    "success": "Success",
+    "comingSoonMessage": "This feature will be available soon.",
+    "networkError": "Network error, please try again",
+    "unknown": "Unknown",
+    "loginRequiredToast": "Please log in to continue",
+    "sessionExpiredToast": "Your session has expired. Please log in again."
+  },
+
+  "appUpdate": {
+    "title": "Update Available",
+    "message": "A new version of Captain Cargo is available. Update now for the latest features and fixes.",
+    "updateNow": "Update Now",
+    "later": "Later"
+  },
+
+  "home": {
+    "currentLocation": "Current Location",
+    "selectLocation": "Select Location",
+    "noLocationSelected": "No Location Selected",
+    "specialOffers": "Special Offers",
+    "newUpdates": "New Updates",
+    "ourServices": "Our Services",
+    "trackShipment": "Track Shipment",
+    "needHelp": "Need Help?",
+    "viewAll": "View All",
+    "allServices": "All Services",
+    "noActiveOffers": "No active offers at the moment.",
+    "connectionIssueTitle": "Connection Issue",
+    "connectionIssueMessage": "Could not connect to the server at {{apiUrl}}",
+    "guestGateMessage": "Login to access your home dashboard and cargo services",
+    "brand": {
+      "captain": "CAPTAIN",
+      "cargo": "CARGO",
+      "tagline": "YOUR CARGO OUR PRIORITY"
+    },
+    "quickActions": {
+      "offers": "Special Offers",
+      "updates": "New Updates",
+      "services": "Our Services",
+      "track": "Track Shipment",
+      "support": "Need Help?"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "Cargo Request",
+        "subtitle": "Book your cargo with ease"
+      },
+      "myRequests": {
+        "title": "My Requests",
+        "subtitle": "Request Status"
+      },
+      "payments": {
+        "title": "Payments",
+        "subtitle": "Manage payments"
+      },
+      "ratesDetails": {
+        "title": "Rates Details",
+        "subtitle": "Track your booking status"
+      }
+    },
+    "updateCard": {
+      "title": "New Updates",
+      "description": "Get instant offers, service alerts, and shipment news."
+    }
+  },
+
+  "services": {
+    "cargoRequest": "Cargo Request",
+    "cargoPickup": "Cargo Pickup",
+    "pickupRequest": "Pickup Request",
+    "trackShipment": "Track Shipment",
+    "description": "Book your cargo with ease",
+    "schedule": "Schedule your pickup",
+    "trackDescription": "Track your shipment",
+    "support": "We're here to help"
+  },
+
+  "updates": {
+    "title": "New Updates",
+    "description": "Get instant offers, service alerts, and shipment news."
+  },
+
+  "navigation": {
+    "home": "Home",
+    "requests": "Requests",
+    "shipments": "Shipments",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "settings": "Settings",
+    "track": "Track",
+    "myRequests": "My Requests",
+    "enquiries": "Enquiries"
+  },
+
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "selectLanguage": "Select Language",
+    "english": "English",
+    "arabic": "Arabic",
+    "urdu": "Urdu",
+    "hindi": "Hindi"
+  },
+
+  "intro": {
+    "title": "Logistics and Shipping",
+    "titleAccent": "Reimagined.",
+    "subtitle": "Fast, secure, and reliable shipping solutions for your global business needs.",
+    "getStarted": "Get Started",
+    "noAccount": "No account yet?",
+    "createOne": "Create One"
+  },
+
+  "login": {
+    "welcomeBack": "Welcome Back",
+    "loginToContinue": "Log in to continue",
+    "emailPlaceholder": "Email or Username",
+    "passwordPlaceholder": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot Password?",
+    "logIn": "Log In",
+    "or": "OR",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign Up",
+    "validation": {
+      "emailRequiredTitle": "Login",
+      "emailRequiredMessage": "Please enter your email address.",
+      "passwordRequiredMessage": "Please enter your password.",
+      "invalidEmailMessage": "Please enter a valid email address."
+    },
+    "welcomeBackAlertTitle": "Welcome back!",
+    "loginFailedTitle": "Login Failed"
+  },
+
+  "signup": {
+    "createAccount": "Create Account",
+    "joinUs": "Join us to continue",
+    "personalDetails": "Personal Details",
+    "fullNamePlaceholder": "Full Name",
+    "emailPlaceholder": "Email Address",
+    "phonePlaceholder": "Phone Number",
+    "security": "Security",
+    "passwordPlaceholder": "Password",
+    "confirmPasswordPlaceholder": "Confirm Password",
+    "deliveryLocation": "Delivery Location",
+    "tapToSetLocation": "Tap to set your location",
+    "locationSelected": "Location selected",
+    "setYourLocation": "Set your location",
+    "createAccountButton": "Create Account",
+    "termsPrefix": "By creating an account you agree to our ",
+    "termsOfService": "Terms of Service",
+    "termsAnd": " & ",
+    "privacyPolicy": "Privacy Policy",
+    "alreadyHaveAccount": "Already have an account?",
+    "signIn": "Sign In →",
+    "passwordStrength": {
+      "tooWeak": "Too weak",
+      "weak": "Weak",
+      "fair": "Fair",
+      "strong": "Strong",
+      "veryStrong": "Very strong"
+    },
+    "validation": {
+      "nameMinLength": "At least 2 characters required.",
+      "invalidEmail": "Enter a valid email address.",
+      "invalidPhone": "Enter a valid phone number.",
+      "weakPassword": "Use 8+ chars, uppercase, number & symbol.",
+      "passwordMismatch": "Passwords do not match.",
+      "locationRequiredTitle": "Location Required",
+      "locationRequiredMessage": "Please pick your location on the map."
+    },
+    "welcomeAboardTitle": "Welcome aboard! 🎉",
+    "welcomeAboardMessage": "Your account has been created successfully.",
+    "registrationFailedTitle": "Registration Failed",
+    "networkErrorMessage": "Network error, please try again.",
+    "gotIt": "Got it",
+    "terms": {
+      "section1Title": "1. Acceptance of Terms",
+      "section1Body": "By creating an account and using CargoApp, you agree to be bound by these Terms of Service. If you do not agree, please do not use our services.",
+      "section2Title": "2. Use of Service",
+      "section2Body": "CargoApp provides a platform for tracking and managing cargo shipments. You agree to use this service only for lawful purposes and in accordance with these terms.",
+      "section3Title": "3. Account Responsibility",
+      "section3Body": "You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.",
+      "section4Title": "4. Prohibited Activities",
+      "section4Body": "You may not use CargoApp to ship prohibited or illegal goods, engage in fraud, or attempt to gain unauthorized access to any part of our systems.",
+      "section5Title": "5. Limitation of Liability",
+      "section5Body": "Captain Cargo shall not be liable for any indirect, incidental, or consequential damages arising from your use of the service.",
+      "section6Title": "6. Changes to Terms",
+      "section6Body": "We reserve the right to update these terms at any time. Continued use of the app after changes constitutes acceptance of the new terms.",
+      "section7Title": "7. Contact",
+      "section7Body": "For questions about these terms, contact us at "
+    },
+    "privacy": {
+      "section1Title": "1. Information We Collect",
+      "section1Body": "We collect information you provide directly: name, email address, phone number, and shipment-related data necessary to operate the service.",
+      "section2Title": "2. How We Use Your Information",
+      "section2Body": "Your information is used to provide and improve our services, send important notifications about your shipments, and maintain the security of your account.",
+      "section3Title": "3. Data Sharing",
+      "section3Body": "We do not sell your personal information. We may share data with service providers who assist us in operating our platform, under strict confidentiality agreements.",
+      "section4Title": "4. Data Retention",
+      "section4Body": "We retain your data for as long as your account is active or as needed to provide services. You may request deletion of your account and associated data at any time.",
+      "section5Title": "5. Security",
+      "section5Body": "We implement industry-standard security measures to protect your personal information from unauthorized access, disclosure, or loss.",
+      "section6Title": "6. Contact",
+      "section6Body": "For privacy-related inquiries, contact us at "
+    }
+  },
+
+  "forgotPassword": {
+    "title": "Forgot Password?",
+    "subtitle": "Let's get you back in",
+    "step1": {
+      "title": "Reset Your Password",
+      "description": "Enter your email and we'll send you a secure reset token.",
+      "accountEmail": "ACCOUNT EMAIL",
+      "emailPlaceholder": "Email Address",
+      "infoText": "We'll send a 6-character reset token to your email. The token expires in 15 minutes.",
+      "sendButton": "Send Reset Token"
+    },
+    "step2": {
+      "title": "Create New Password",
+      "description": "Enter the token from your email and choose a new password.",
+      "tokenSentTo": "Token sent to {{email}}",
+      "resetToken": "RESET TOKEN",
+      "tokenPlaceholder": "Enter reset token",
+      "newPassword": "NEW PASSWORD",
+      "newPasswordPlaceholder": "New Password",
+      "confirmPassword": "CONFIRM PASSWORD",
+      "confirmPasswordPlaceholder": "Confirm New Password",
+      "updateButton": "Update Password"
+    },
+    "steps": {
+      "email": "Email",
+      "newPassword": "New Password"
+    },
+    "rules": {
+      "minLength": "At least 8 characters",
+      "uppercase": "One uppercase letter",
+      "number": "One number (0-9)",
+      "specialChar": "One special character"
+    },
+    "rememberPassword": "Remember your password?",
+    "signIn": "Sign In →",
+    "passwordStrength": {
+      "tooWeak": "Too weak",
+      "weak": "Weak",
+      "fair": "Fair",
+      "strong": "Strong",
+      "veryStrong": "Very strong"
+    },
+    "alerts": {
+      "emailRequiredTitle": "Email Required",
+      "emailRequiredMessage": "Please enter your account email.",
+      "tokenSentTitle": "Token Sent ✓",
+      "tokenSentMessage": "Check your email for the 6-character reset token.",
+      "unableToSendTitle": "Unable to Send Token",
+      "unableToSendMessage": "Failed to send reset token.",
+      "missingInfoTitle": "Missing Information",
+      "missingInfoMessage": "Please complete all fields.",
+      "weakPasswordTitle": "Weak Password",
+      "weakPasswordMessage": "Use 8+ characters, 1 uppercase letter, 1 number and 1 symbol.",
+      "mismatchTitle": "Password Mismatch",
+      "mismatchMessage": "The passwords you entered do not match.",
+      "updatedTitle": "Password Updated ✓",
+      "updatedMessage": "Your password has been reset successfully.",
+      "resetFailedTitle": "Reset Failed",
+      "resetFailedMessage": "Failed to reset password."
+    }
+  },
+
+  "profile": {
+    "guestGateMessage": "Login to access your profile and account settings",
+    "user": "User",
+    "notAvailable": "N/A",
+    "notSet": "Not set",
+    "customer": "Customer",
+    "editProfile": "Edit Profile",
+    "profilePhoto": "Profile Photo",
+    "logOut": "Log Out",
+    "stats": {
+      "totalShipments": "Total Shipments",
+      "inTransit": "In Transit",
+      "delivered": "Delivered",
+      "pending": "Pending"
+    },
+    "menu": {
+      "myProfile": { "title": "My Profile", "subtitle": "View and update your personal details" },
+      "addressBook": { "title": "Address Book", "subtitle": "Manage your saved addresses" },
+      "language": { "title": "Language", "subtitle": "Select your preferred language" },
+      "support": { "title": "Help & Support", "subtitle": "Get help when you need it" }
+    },
+    "errors": {
+      "loadFailedTitle": "Error",
+      "loadFailedMessage": "Failed to load profile data. Please try again later."
+    }
+  },
+
+  "editProfile": {
+    "title": "Edit Profile",
+    "subtitle": "Manage your personal information",
+    "user": "User",
+    "roleBadge": "Captain Cargo User",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Full Name",
+    "phoneNumber": "Phone Number",
+    "phoneNumberPlaceholder": "Phone Number",
+    "address": "Address",
+    "addressPlaceholder": "Enter your address",
+    "yourLocation": "Your Location",
+    "tapToChangeLocation": "Tap to change location",
+    "locationSelected": "Location selected",
+    "saveChanges": "Save Changes",
+    "decorationTop": "YOUR CARGO",
+    "decorationBottom": "OUR PRIORITY",
+    "nav": {
+      "home": "Home",
+      "enquiries": "Enquiries",
+      "track": "Track",
+      "profile": "Profile"
+    },
+    "errors": {
+      "requiredTitle": "Error",
+      "requiredMessage": "Name and phone are required",
+      "updateSuccessTitle": "Success",
+      "updateSuccessMessage": "Profile updated successfully",
+      "updateFailedTitle": "Error",
+      "updateFailedMessage": "Failed to update profile"
+    }
+  },
+
+  "history": {
+    "title": "Shipment History",
+    "searchPlaceholder": "Search by Tracking ID...",
+    "totalCost": "Total Cost:",
+    "emptyText": "No shipment history found."
+  },
+
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all as read",
+    "emptyText": "No new notifications"
+  },
+
+  "mapPicker": {
+    "screenTitle": "Pick Location",
+    "tapHint": "Tap the map to drop a pin",
+    "selectedLocation": "Selected Location",
+    "noLocationSelected": "No location selected",
+    "tapAnywhereHint": "Tap anywhere on the map to choose a point",
+    "confirmLocation": "Confirm Location",
+    "alerts": {
+      "selectionRequiredTitle": "Selection Required",
+      "selectionRequiredMessage": "Please select a location on the map first.",
+      "updatedTitle": "Location Updated",
+      "updatedMessage": "Your address has been saved successfully!",
+      "updateFailedTitle": "Update Failed",
+      "updateFailedMessage": "Failed to update location. Please try again."
+    }
+  },
+
+  "myRequests": {
+    "title": "My ",
+    "titleAccent": "Requests",
+    "subtitle": "View and manage your cargo requests",
+    "yourCargoRequests": "Your Cargo Requests",
+    "requestsSubmitted_one": "{{count}} request submitted",
+    "requestsSubmitted_other": "{{count}} requests submitted",
+    "cargoRequest": "Cargo Request",
+    "dateUnavailable": "Date unavailable",
+    "pickup": "Pickup",
+    "dropoff": "Dropoff",
+    "pickupAddressUnavailable": "Pickup address unavailable",
+    "dropoffAddressUnavailable": "Dropoff address unavailable",
+    "cargoDescription": "Cargo Description",
+    "noCargoDescription": "No cargo description",
+    "invoice": "Invoice",
+    "noInvoice": "No Invoice",
+    "paymentStatus": "Payment Status",
+    "walletDiscount": "Wallet Discount",
+    "totalAmount": "Total Amount",
+    "payNow": "Pay Now",
+    "loadingRequests": "Loading requests...",
+    "noRequestsYet": "No Requests Yet",
+    "noRequestsDescription": "You haven't made any cargo requests yet.",
+    "createRequest": "Create Request",
+    "errors": {
+      "loadFailedTitle": "Error",
+      "loadFailedMessage": "Failed to load your cargo requests"
+    }
+  },
+
+  "payment": {
+    "paymentSummary": "Payment Summary",
+    "selectPayment": "Select Payment",
+    "noRequestSelectedTitle": "No Pending Payment Selected",
+    "noRequestSelectedDescription": "You need to select a specific request from your list to proceed with its payment.",
+    "manageMyRequests": "Manage My Requests",
+    "invoiceSummary": "Invoice Summary",
+    "invoiceNumber": "Invoice Number",
+    "amountDue": "Amount Due",
+    "walletApplied": "Wallet Applied",
+    "payableNow": "Payable Now",
+    "useWalletBalance": "Use Wallet Balance",
+    "available": "Available: ريال {{amount}}",
+    "useMax": "Use Max",
+    "paymentMethod": "Payment Method",
+    "methods": {
+      "directCash": "Direct Cash",
+      "swipe": "Swipe",
+      "directBankTransfer": "Direct Bank Transfer"
+    },
+    "scanAndTransfer": "Scan & Transfer",
+    "scanViaBankingApp": "Scan via banking app",
+    "bankName": "Bank Name",
+    "bankNameValue": "Alrajhi Bank",
+    "accountNo": "Account No",
+    "iban": "IBAN",
+    "bankTransferWarning": "Please tap confirm only after you have transferred the amount.",
+    "confirmSelection": "Confirm Selection",
+    "confirmTransferred": "I Have Transferred the Amount",
+    "alerts": {
+      "selectionRequiredTitle": "Selection Required",
+      "selectionRequiredMessage": "Please select a payment method before confirming.",
+      "processedTitle": "Payment Processed",
+      "cashSwipeMessage": "You selected {{method}}. Please complete the payment with your assigned driver.",
+      "bankTransferMessage": "We have received your transfer notice. Your invoice is awaiting bank approval.",
+      "failedTitle": "Payment Failed",
+      "failedMessage": "Failed to process payment choice"
+    }
+  },
+
+  "rates": {
+    "unknownCountry": "Unknown Country",
+    "air": "Air",
+    "sea": "Sea",
+    "perKg": "Per Kg",
+    "headerTitle": "Shipping Rates",
+    "headerSubtitle": "Check our latest cargo rates",
+    "searchPlaceholder": "Search country...",
+    "loadingRates": "Loading rates...",
+    "noRatesFound": "No rates found",
+    "noRatesDescription": "No shipping rates are available for this search.",
+    "footerNote": "Prices are subject to fuel surcharges and applicable taxes."
+  },
+
+  "support": {
+    "guestGateMessage": "Login to access customer support",
+    "helpTitlePrefix": "How can we ",
+    "helpTitleAccent": "help?",
+    "helpSubtitle": "Our team is available 24/7 for your logistics needs.",
+    "callUs": "Call Us",
+    "emailUs": "Email Us",
+    "chatOnWhatsapp": "Chat On Whatsapp",
+    "mainOffice": "Main Office",
+    "officeAddress": "Khalidiya Tower 4, Floor 16, Riyadh, Saudi Arabia",
+    "emailSubject": "Support Request",
+    "whatsappGreeting": "Hi",
+    "faq": {
+      "tracking": {
+        "question": "How do I track my shipment?",
+        "answer": "Enter your Tracking ID in the 'Tracking' tab to see real-time updates."
+      },
+      "prohibitedItems": {
+        "question": "What are the prohibited items?",
+        "answer": "Flammable liquids, explosives, and illegal substances are strictly prohibited."
+      },
+      "rateCalculation": {
+        "question": "How is the shipping rate calculated?",
+        "answer": "Rates are based on the higher of actual weight or volumetric weight."
+      }
+    }
+  },
+
+  "tracking": {
+    "guestGateMessage": "Login to access shipment tracking",
+    "filters": {
+      "all": "All Shipments",
+      "processing": "Processing",
+      "invoiceCreated": "Invoice Created",
+      "completed": "Completed",
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "canceled": "Canceled"
+    },
+    "titlePrefix": "My ",
+    "titleAccent": "Shipments",
+    "subtitle": "Select a shipment below to view tracking",
+    "searchPlaceholder": "Search shipment, route or destination...",
+    "shipment": "Shipment",
+    "noInvoice": "No Invoice",
+    "pickupAddressUnavailable": "Pickup address unavailable",
+    "dropoffAddressUnavailable": "Dropoff address unavailable",
+    "trackCargo": "Track Cargo",
+    "noShipmentsTitle": "No shipments to track",
+    "noShipmentsDescription": "Try another filter or create a cargo request first.",
+    "detailsTitle": "Tracking Details",
+    "detailsSubtitle": "Shipment progress for #{{id}}",
+    "updatedSuccessfully": "Updated successfully",
+    "pendingStep": "Pending step",
+    "timeline": {
+      "orderPlaced": "Order Placed",
+      "processingAtHub": "Processing at Hub",
+      "inTransit": "In Transit",
+      "delivered": "Delivered",
+      "pending": "Pending"
+    }
+  },
+
+  "wallet": {
+    "myWallet": "My Wallet",
+    "totalBalance": "Total Balance",
+    "availableBalance": "Available Balance",
+    "lockedBalance": "Locked Balance",
+    "cardLinked": "Card Linked",
+    "yes": "Yes",
+    "actions": {
+      "topUp": "Top Up",
+      "send": "Send",
+      "history": "History",
+      "more": "More"
+    },
+    "recentTransactions": "Recent Transactions",
+    "viewAll": "View All",
+    "user": "User",
+    "sampleTransactions": {
+      "topUp": "Wallet Top Up",
+      "sentTo": "Sent to Abin",
+      "bookingPayment": "Cargo Booking Payment",
+      "refund": "Refund"
+    }
+  },
+
+  "requestCargo": {
+    "headerTitle": "New Cargo Request",
+    "headerSubtitle": "Send your cargo with confidence",
+    "shipmentDetails": "Shipment Details",
+    "shipmentDetailsSubtitle": "Add pickup, destination, and cargo information",
+    "shipmentDetailsSubtext": "to create a new request.",
+    "route": "Route",
+    "pickupLocation": "Pickup Location",
+    "selectPickupFromMap": "Select pickup from map",
+    "dropoffLocation": "Dropoff Location",
+    "selectDropoffFromMap": "Select dropoff from map",
+    "cargoDetails": "Cargo Details",
+    "cargoDescriptionPlaceholder": "Cargo Description *",
+    "weight": "Weight",
+    "weightPlaceholder": "Enter weight",
+    "weightUnit": "kg",
+    "packages": "Packages",
+    "numberOfPackages": "Number of Packages",
+    "submitRequest": "Submit Request",
+    "nav": {
+      "home": "Home",
+      "enquiries": "Enquiries",
+      "track": "Track",
+      "profile": "Profile"
+    },
+    "modal": {
+      "confirmPickup": "Confirm Pickup",
+      "description": "We'll use your default location for pickup. You can change it if needed.",
+      "pickupAddress": "Pickup Address",
+      "loadingSavedAddress": "Loading saved address...",
+      "changeLocation": "Change Location",
+      "confirmAndContinue": "Confirm & Continue"
+    },
+    "loadingLocation": "Loading your location...",
+    "alerts": {
+      "incompleteTitle": "Form Incomplete",
+      "incompleteMessage": "Pickup, Dropoff, and Description are required",
+      "sentTitle": "Request Sent",
+      "sentMessage": "Your transportation request has been submitted successfully.",
+      "failedTitle": "Submission Failed",
+      "failedMessage": "Failed to submit request"
+    }
+  },
+
+  "guestGate": {
+    "title": "Login Required",
+    "message": "Login to access this section",
+    "login": "Login",
+    "noAccount": "No account? ",
+    "createOne": "Create One"
+  },
+
+  "mapView": {
+    "searchPlaceholder": "Search location",
+    "missingApiKey": "Missing GOOGLE_PLACES_API_KEY in .env",
+    "selectedLocation": "Selected Location"
+  },
+
+  "alert": {
+    "defaultConfirm": "OK"
+  },
+
+  "statuses": {
+    "pending": "Pending",
+    "processing": "Processing",
+    "accepted": "Accepted",
+    "invoiceCreated": "Invoice Created",
+    "completed": "Completed",
+    "canceled": "Canceled"
+  }
+}

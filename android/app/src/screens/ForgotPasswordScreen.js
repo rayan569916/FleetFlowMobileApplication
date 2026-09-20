@@ -1,4 +1,7 @@
+// screens/ForgotPasswordScreen.js
+
 import React, { useState } from 'react';
+
 import {
   StyleSheet,
   View,
@@ -11,389 +14,1565 @@ import {
   StatusBar,
   ActivityIndicator,
   Dimensions,
+  Image,
+  ImageBackground,
 } from 'react-native';
+
 import { useNavigation } from '@react-navigation/native';
 import Icon from 'react-native-vector-icons/Ionicons';
 import axios from 'axios';
+import { useTranslation } from 'react-i18next';
+
 import { API_URL } from '@env';
-import { COLORS } from '../constants/theme';
 import { useAlert } from '../context/AlertContext';
 
-const { width } = Dimensions.get('window');
+const { width, height } = Dimensions.get('window');
 
-// ─── Theme ────────────────────────────────────────────────────────────────────────
-const PURPLE = '#6C3483';
-const YELLOW = '#F59E0B';
+/* ============================================================
+   DUMMY ASSETS
+   ------------------------------------------------------------
+   Replace these URLs with your actual assets later.
+
+   Example:
+   const LOGO_IMAGE = require('../assets/icons/app-logo.png');
+   const BACKGROUND_IMAGE = require('../assets/icons/bg-new.png');
+   ============================================================ */
+
+const LOGO_IMAGE = require('../assets/icons/app-logo.png');
+
+const BACKGROUND_IMAGE = require('../assets/icons/bg-new.png');
+
+/* ============================================================
+   DESIGN
+   ============================================================ */
+
+const PURPLE = '#6421B5';
+const PURPLE_DARK = '#401B69';
+const PURPLE_DEEP = '#32105F';
+
+const GOLD = '#F2D21B';
+
 const WHITE = '#FFFFFF';
-const SLATE = '#1E293B';
-const MUTED = '#94A3B8';
+
+const TEXT = '#24134F';
+const MUTED = '#817A91';
+
+const INPUT_BG = 'rgba(235,228,249,0.84)';
+
 const BORDER = '#E2E8F0';
-const BG = '#F8FAFC';
 
-// ─── Password Validators ─────────────────────────────────────────────────────────
+/* ============================================================
+   SCALE
+   ============================================================ */
+
+const DESIGN_WIDTH = 440;
+const scale = Math.min(width / DESIGN_WIDTH, 1);
+
+const s = value => Math.round(value * scale);
+const fs = (value, min = 9) => Math.max(s(value), min);
+
+/* ============================================================
+   PASSWORD STRENGTH
+   ============================================================ */
+
 const getPasswordStrength = password => {
-  if (!password) return { score: 0, label: '', color: 'transparent' };
+  if (!password) {
+    return {
+      score: 0,
+      labelKey: '',
+      color: 'transparent',
+    };
+  }
+
   let score = 0;
-  if (password.length >= 8)            score++;
-  if (password.length >= 12)           score++;
-  if (/[A-Z]/.test(password))         score++;
-  if (/[0-9]/.test(password))         score++;
-  if (/[^A-Za-z0-9]/.test(password))  score++;
-  if (score <= 1) return { score, label: 'Too weak',    color: '#EF4444' };
-  if (score === 2) return { score, label: 'Weak',        color: '#F97316' };
-  if (score === 3) return { score, label: 'Fair',        color: '#F59E0B' };
-  if (score === 4) return { score, label: 'Strong',      color: '#84CC16' };
-  return              { score, label: 'Very strong',  color: '#10B981' };
+
+  if (password.length >= 8) score++;
+  if (password.length >= 12) score++;
+  if (/[A-Z]/.test(password)) score++;
+  if (/[0-9]/.test(password)) score++;
+  if (/[^A-Za-z0-9]/.test(password)) score++;
+
+  if (score <= 1) {
+    return {
+      score,
+      labelKey: 'forgotPassword.passwordStrength.tooWeak',
+      color: '#EF4444',
+    };
+  }
+
+  if (score === 2) {
+    return {
+      score,
+      labelKey: 'forgotPassword.passwordStrength.weak',
+      color: '#F97316',
+    };
+  }
+
+  if (score === 3) {
+    return {
+      score,
+      labelKey: 'forgotPassword.passwordStrength.fair',
+      color: '#F59E0B',
+    };
+  }
+
+  if (score === 4) {
+    return {
+      score,
+      labelKey: 'forgotPassword.passwordStrength.strong',
+      color: '#84CC16',
+    };
+  }
+
+  return {
+    score,
+    labelKey: 'forgotPassword.passwordStrength.veryStrong',
+    color: '#10B981',
+  };
 };
-const isStrongPassword = p => getPasswordStrength(p).score >= 3;
 
-// ─── Step Indicator ──────────────────────────────────────────────────────────────
-const StepIndicator = ({ step }) => (
-  <View style={si.row}>
-    {[1, 2].map(n => (
-      <View key={n} style={si.item}>
-        <View style={[si.dot, { backgroundColor: step >= n ? YELLOW : 'rgba(255,255,255,0.25)' }]}>
-          {step > n
-            ? <Icon name="checkmark" size={11} color={PURPLE} />
-            : <Text style={[si.num, { color: step === n ? PURPLE : 'rgba(255,255,255,0.6)' }]}>{n}</Text>
-          }
-        </View>
-        <Text style={[si.label, { color: step >= n ? YELLOW : 'rgba(255,255,255,0.45)' }]}>
-          {n === 1 ? 'Request Token' : 'Set Password'}
-        </Text>
-        {n < 2 && <View style={[si.line, { backgroundColor: step > n ? YELLOW : 'rgba(255,255,255,0.2)' }]} />}
+const isStrongPassword = password =>
+  getPasswordStrength(password).score >= 3;
+
+/* ============================================================
+   INPUT
+   ============================================================ */
+
+const InputField = ({
+  icon,
+  placeholder,
+  value,
+  onChangeText,
+  keyboardType = 'default',
+  autoCapitalize = 'none',
+  secure = false,
+  showSecure = false,
+  onToggleSecure,
+}) => {
+  return (
+    <View style={styles.inputContainer}>
+
+      <View style={styles.inputIcon}>
+        <Icon
+          name={icon}
+          size={s(20)}
+          color={PURPLE}
+        />
       </View>
-    ))}
-  </View>
-);
 
-const si = StyleSheet.create({
-  row: { flexDirection: 'row', justifyContent: 'center', alignItems: 'flex-start', marginBottom: 24, gap: 0 },
-  item: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  dot: { width: 26, height: 26, borderRadius: 13, justifyContent: 'center', alignItems: 'center' },
-  num: { fontSize: 11, fontWeight: '800' },
-  label: { fontSize: 11, fontWeight: '700', letterSpacing: 0.3 },
-  line: { width: 30, height: 2, marginHorizontal: 6, borderRadius: 1 },
-});
+      <TextInput
+        style={styles.input}
+        value={value}
+        onChangeText={onChangeText}
+        placeholder={placeholder}
+        placeholderTextColor="#9992AB"
+        keyboardType={keyboardType}
+        autoCapitalize={autoCapitalize}
+        autoCorrect={false}
+        secureTextEntry={secure && !showSecure}
+      />
 
-// ─── Simple Input Field ───────────────────────────────────────────────────────────
-const InputField = ({ icon, placeholder, value, onChangeText, keyboardType = 'default', autoCapitalize = 'none', secure, showSecure, onToggleSecure }) => (
-  <View style={inf.wrapper}>
-    <View style={inf.iconBox}>
-      <Icon name={icon} size={18} color={MUTED} />
+      {secure && (
+        <TouchableOpacity
+          onPress={onToggleSecure}
+          style={styles.eyeButton}
+          hitSlop={{
+            top: 10,
+            bottom: 10,
+            left: 10,
+            right: 10,
+          }}
+        >
+          <Icon
+            name={
+              showSecure
+                ? 'eye-off-outline'
+                : 'eye-outline'
+            }
+            size={s(21)}
+            color={PURPLE}
+          />
+        </TouchableOpacity>
+      )}
+
     </View>
-    <TextInput
-      style={inf.input}
-      value={value}
-      onChangeText={onChangeText}
-      placeholder={placeholder}
-      placeholderTextColor={MUTED}
-      keyboardType={keyboardType}
-      autoCapitalize={autoCapitalize}
-      autoCorrect={false}
-      secureTextEntry={secure && !showSecure}
-    />
-    {secure && (
-      <TouchableOpacity onPress={onToggleSecure} style={inf.eye} hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}>
-        <Icon name={showSecure ? 'eye-off-outline' : 'eye-outline'} size={18} color={MUTED} />
-      </TouchableOpacity>
-    )}
-  </View>
-);
+  );
+};
 
-const inf = StyleSheet.create({
-  wrapper: {
-    flexDirection: 'row', alignItems: 'center',
-    backgroundColor: WHITE, borderRadius: 14, height: 56,
-    borderWidth: 1.5, borderColor: BORDER, marginBottom: 14,
-    shadowColor: '#000', shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.04, shadowRadius: 6, elevation: 2,
-  },
-  iconBox: { paddingHorizontal: 14 },
-  input: { flex: 1, color: SLATE, fontSize: 15 },
-  eye: { paddingHorizontal: 14 },
-});
+/* ============================================================
+   RESET TOKEN INPUT
+   ============================================================ */
 
-// ─── Token Input ──────────────────────────────────────────────────────────────────
-const TokenInput = ({ value, onChangeText }) => (
-  <View style={ti.container}>
-    <TextInput
-      value={value}
-      onChangeText={onChangeText}
-      style={ti.input}
-      placeholder="Enter reset token"
-      placeholderTextColor={MUTED}
-      autoCapitalize="none"
-      autoCorrect={false}
-    />
-    <View style={ti.badge}><Icon name="key-outline" size={15} color={PURPLE} /></View>
-  </View>
-);
+const TokenInput = ({
+  value,
+  onChangeText,
+}) => {
+  const { t } = useTranslation();
 
-const ti = StyleSheet.create({
-  container: {
-    flexDirection: 'row', alignItems: 'center',
-    backgroundColor: '#F5F0FF', borderRadius: 14, borderWidth: 2,
-    borderColor: PURPLE, marginBottom: 16, overflow: 'hidden',
-    height: 56,
-    shadowColor: PURPLE, shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.15, shadowRadius: 10, elevation: 4,
-  },
-  input: { flex: 1, color: PURPLE, fontSize: 18, fontWeight: '700', letterSpacing: 2, paddingHorizontal: 16 },
-  badge: { width: 44, justifyContent: 'center', alignItems: 'center' },
-});
+  return (
+    <View style={styles.tokenContainer}>
 
-// ─── Main Component ───────────────────────────────────────────────────────────────
+      <View style={styles.tokenIcon}>
+        <Icon
+          name="key-outline"
+          size={s(20)}
+          color={PURPLE}
+        />
+      </View>
+
+      <TextInput
+        value={value}
+        onChangeText={onChangeText}
+        style={styles.tokenInput}
+        placeholder={t('forgotPassword.step2.tokenPlaceholder')}
+        placeholderTextColor="#9992AB"
+        autoCapitalize="none"
+        autoCorrect={false}
+        maxLength={6}
+      />
+
+    </View>
+  );
+};
+
+/* ============================================================
+   STEP INDICATOR
+   ============================================================ */
+
+const StepIndicator = ({ step }) => {
+  const { t } = useTranslation();
+
+  return (
+    <View style={styles.stepContainer}>
+
+      {/* STEP 1 */}
+
+      <View style={styles.stepItem}>
+
+        <View
+          style={[
+            styles.stepCircle,
+            step >= 1 && styles.stepCircleActive,
+          ]}
+        >
+          {step > 1 ? (
+            <Icon
+              name="checkmark"
+              size={s(13)}
+              color={WHITE}
+            />
+          ) : (
+            <Text
+              style={[
+                styles.stepNumber,
+                step === 1 &&
+                  styles.stepNumberActive,
+              ]}
+            >
+              1
+            </Text>
+          )}
+        </View>
+
+        <Text
+          style={[
+            styles.stepText,
+            step >= 1 &&
+              styles.stepTextActive,
+          ]}
+        >
+          {t('forgotPassword.steps.email')}
+        </Text>
+
+      </View>
+
+      <View
+        style={[
+          styles.stepLine,
+          step > 1 &&
+            styles.stepLineActive,
+        ]}
+      />
+
+      {/* STEP 2 */}
+
+      <View style={styles.stepItem}>
+
+        <View
+          style={[
+            styles.stepCircle,
+            step >= 2 &&
+              styles.stepCircleActive,
+          ]}
+        >
+          <Text
+            style={[
+              styles.stepNumber,
+              step === 2 &&
+                styles.stepNumberActive,
+            ]}
+          >
+            2
+          </Text>
+        </View>
+
+        <Text
+          style={[
+            styles.stepText,
+            step >= 2 &&
+              styles.stepTextActive,
+          ]}
+        >
+          {t('forgotPassword.steps.newPassword')}
+        </Text>
+
+      </View>
+
+    </View>
+  );
+};
+
+/* ============================================================
+   MAIN SCREEN
+   ============================================================ */
+
 export default function ForgotPasswordScreen() {
+
   const navigation = useNavigation();
+  const { t } = useTranslation();
   const { showAlert } = useAlert();
 
   const [step, setStep] = useState(1);
+
   const [email, setEmail] = useState('');
   const [token, setToken] = useState('');
+
   const [newPassword, setNewPassword] = useState('');
-  const [confirmPassword, setConfirmPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] =
+    useState('');
+
   const [showPass, setShowPass] = useState(false);
-  const [showConfirm, setShowConfirm] = useState(false);
+  const [showConfirm, setShowConfirm] =
+    useState(false);
+
   const [loading, setLoading] = useState(false);
 
-  const showRules = newPassword.length > 0 && !isStrongPassword(newPassword);
-  const pwStrength = getPasswordStrength(newPassword);
+  const pwStrength =
+    getPasswordStrength(newPassword);
+
+  const showRules =
+    newPassword.length > 0 &&
+    !isStrongPassword(newPassword);
+
+  /* ============================================================
+     REQUEST TOKEN
+     ============================================================ */
 
   const handleRequestToken = async () => {
-    if (!email) {
-      showAlert({ title: 'Error', message: 'Email is required', type: 'error' });
+
+    if (!email.trim()) {
+
+      showAlert({
+        title: t('forgotPassword.alerts.emailRequiredTitle'),
+        message: t('forgotPassword.alerts.emailRequiredMessage'),
+        type: 'error',
+      });
+
       return;
     }
+
     setLoading(true);
+
     try {
-      await axios.post(`${API_URL}/api/mobile/auth_mobile/forgot-password`, { email });
-      showAlert({ title: 'Token Sent ✓', message: 'Check your email for the 6-character reset token.', type: 'success' });
+
+      await axios.post(
+        `${API_URL}/api/mobile/auth_mobile/forgot-password`,
+        {
+          email: email.trim().toLowerCase(),
+        }
+      );
+
+      showAlert({
+        title: t('forgotPassword.alerts.tokenSentTitle'),
+        message: t('forgotPassword.alerts.tokenSentMessage'),
+        type: 'success',
+      });
+
       setStep(2);
-    } catch (e) {
-      showAlert({ title: 'Error', message: e.response?.data?.message || 'Failed to send token', type: 'error' });
+
+    } catch (error) {
+
+      showAlert({
+        title: t('forgotPassword.alerts.unableToSendTitle'),
+        message:
+          error.response?.data?.message ||
+          t('forgotPassword.alerts.unableToSendMessage'),
+        type: 'error',
+      });
+
     } finally {
+
       setLoading(false);
+
     }
   };
+
+  /* ============================================================
+     RESET PASSWORD
+     ============================================================ */
 
   const handleResetPassword = async () => {
-    if (!token || !newPassword || !confirmPassword) {
-      showAlert({ title: 'Error', message: 'All fields are required', type: 'error' });
+
+    if (
+      !token ||
+      !newPassword ||
+      !confirmPassword
+    ) {
+
+      showAlert({
+        title: t('forgotPassword.alerts.missingInfoTitle'),
+        message:
+          t('forgotPassword.alerts.missingInfoMessage'),
+        type: 'error',
+      });
+
       return;
     }
+
     if (!isStrongPassword(newPassword)) {
-      showAlert({ title: 'Weak Password', message: 'Use ≥8 chars, 1 uppercase, 1 number & 1 symbol.', type: 'error' });
+
+      showAlert({
+        title: t('forgotPassword.alerts.weakPasswordTitle'),
+        message:
+          t('forgotPassword.alerts.weakPasswordMessage'),
+        type: 'error',
+      });
+
       return;
     }
+
     if (newPassword !== confirmPassword) {
-      showAlert({ title: 'Error', message: 'Passwords do not match', type: 'error' });
+
+      showAlert({
+        title: t('forgotPassword.alerts.mismatchTitle'),
+        message:
+          t('forgotPassword.alerts.mismatchMessage'),
+        type: 'error',
+      });
+
       return;
     }
+
     setLoading(true);
+
     try {
-      await axios.post(`${API_URL}/api/mobile/auth_mobile/reset-password`, { email, token, new_password: newPassword });
-      showAlert({ title: 'Success!', message: 'Password reset successfully', type: 'success', onConfirm: () => navigation.navigate('Login') });
-    } catch (e) {
-      showAlert({ title: 'Error', message: e.response?.data?.message || 'Failed to reset password', type: 'error' });
+
+      await axios.post(
+        `${API_URL}/api/mobile/auth_mobile/reset-password`,
+        {
+          email: email.trim().toLowerCase(),
+          token,
+          new_password: newPassword,
+        }
+      );
+
+      showAlert({
+        title: t('forgotPassword.alerts.updatedTitle'),
+        message:
+          t('forgotPassword.alerts.updatedMessage'),
+        type: 'success',
+
+        onConfirm: () =>
+          navigation.navigate('Login'),
+      });
+
+    } catch (error) {
+
+      showAlert({
+        title: t('forgotPassword.alerts.resetFailedTitle'),
+        message:
+          error.response?.data?.message ||
+          t('forgotPassword.alerts.resetFailedMessage'),
+        type: 'error',
+      });
+
     } finally {
+
       setLoading(false);
+
     }
   };
 
+  /* ============================================================
+     RENDER
+     ============================================================ */
+
   return (
-    <View style={s.root}>
-      <StatusBar barStyle="light-content" backgroundColor="transparent" translucent />
-      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : 'height'} style={{ flex: 1 }}>
-        <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+    <View style={styles.root}>
 
-          {/* ── Hero ── */}
-          <View style={s.hero}>
-            <View style={s.orb1} /><View style={s.orb2} /><View style={s.orb3} />
+      <StatusBar
+        translucent
+        backgroundColor="transparent"
+        barStyle="dark-content"
+      />
 
-            {/* Nav */}
-            <View style={s.navRow}>
-              <TouchableOpacity onPress={() => step === 2 ? setStep(1) : navigation.goBack()} style={s.backBtn}>
-                <Icon name="arrow-back" size={18} color={WHITE} />
-              </TouchableOpacity>
-              <View style={s.badge}>
-                <Icon name="cube-outline" size={12} color={YELLOW} />
-                <Text style={s.badgeText}>CargoApp</Text>
+      <ImageBackground
+        source={BACKGROUND_IMAGE}
+        style={styles.background}
+        resizeMode="cover"
+      >
+
+        <View style={styles.backgroundOverlay} />
+
+        <KeyboardAvoidingView
+          behavior={
+            Platform.OS === 'ios'
+              ? 'padding'
+              : 'height'
+          }
+          style={styles.keyboard}
+        >
+
+          <ScrollView
+            showsVerticalScrollIndicator={false}
+            keyboardShouldPersistTaps="handled"
+            contentContainerStyle={styles.scroll}
+          >
+
+            {/* ==================================================
+                TOP WELCOME
+            ================================================== */}
+
+            <View style={styles.topWelcome}>
+
+              <Text style={styles.topWelcomeTitle}>
+                {t('forgotPassword.title')}
+              </Text>
+
+              <Text style={styles.topWelcomeSub}>
+                {t('forgotPassword.subtitle')}
+              </Text>
+
+            </View>
+
+            {/* ==================================================
+                BRANDING
+            ================================================== */}
+
+            <View style={styles.brandSection}>
+
+              <View style={styles.logoContainer}>
+
+                <Image
+                  source={LOGO_IMAGE}
+                  style={styles.logo}
+                  resizeMode="contain"
+                />
+
               </View>
+
+              <Text style={styles.brandTitle}>
+                {t('home.brand.captain')}
+              </Text>
+
+              <View style={styles.cargoRow}>
+
+                <View style={styles.goldLine} />
+
+                <Text style={styles.cargoText}>
+                  {t('home.brand.cargo')}
+                </Text>
+
+                <View style={styles.goldLine} />
+
+              </View>
+
+              <Text style={styles.tagline}>
+                {t('home.brand.tagline')}
+              </Text>
+
             </View>
 
-            {/* Icon */}
-            <View style={s.heroIcon}>
-              <Icon name="lock-open-outline" size={28} color={WHITE} />
-            </View>
-            <Text style={s.heroTitle}>Reset Password</Text>
-            <Text style={s.heroSub}>
-              {step === 1 ? 'Enter your email to receive a reset token' : `Token sent to ${email}`}
-            </Text>
+            {/* ==================================================
+                MAIN CARD
+            ================================================== */}
 
-            <StepIndicator step={step} />
-          </View>
+            <View style={styles.card}>
 
-          {/* ── Form Card ── */}
-          <View style={s.card}>
-            {step === 1 ? (
-              <>
-                <View style={s.sectionRow}>
-                  <View style={s.sectionDot}><Icon name="mail" size={11} color={WHITE} /></View>
-                  <Text style={s.sectionLabel}>ACCOUNT EMAIL</Text>
-                </View>
+              <Text style={styles.cardTitle}>
+                {step === 1
+                  ? t('forgotPassword.step1.title')
+                  : t('forgotPassword.step2.title')}
+              </Text>
 
-                <InputField
-                  icon="mail-outline" placeholder="Your account email"
-                  value={email} onChangeText={setEmail}
-                  keyboardType="email-address"
-                />
+              <Text style={styles.cardDescription}>
+                {step === 1
+                  ? t('forgotPassword.step1.description')
+                  : t('forgotPassword.step2.description')}
+              </Text>
 
-                <View style={s.infoBox}>
-                  <Icon name="information-circle-outline" size={16} color={PURPLE} />
-                  <Text style={s.infoText}>We'll send a 6-character token to your email. It expires in 15 minutes.</Text>
-                </View>
+              {/* ==================================================
+                  STEP INDICATOR
+              ================================================== */}
 
-                <TouchableOpacity style={[s.submitBtn, loading && { opacity: 0.75 }]} onPress={handleRequestToken} disabled={loading} activeOpacity={0.85}>
-                  {loading
-                    ? <ActivityIndicator color={WHITE} size="small" />
-                    : <><Icon name="send-outline" size={18} color={WHITE} style={{ marginRight: 10 }} /><Text style={s.submitText}>Send Reset Token</Text></>
-                  }
-                </TouchableOpacity>
-              </>
-            ) : (
-              <>
-                <View style={s.sectionRow}>
-                  <View style={s.sectionDot}><Icon name="key" size={11} color={WHITE} /></View>
-                  <Text style={s.sectionLabel}>ENTER TOKEN & NEW PASSWORD</Text>
-                </View>
+              <StepIndicator step={step} />
 
-                <Text style={s.fieldLabel}>Reset Token</Text>
-                <TokenInput value={token} onChangeText={setToken} />
+              {/* ==================================================
+                  STEP 1
+              ================================================== */}
 
-                <Text style={s.fieldLabel}>New Password</Text>
-                <InputField
-                  icon="lock-closed-outline" placeholder="New password"
-                  value={newPassword} onChangeText={setNewPassword}
-                  secure showSecure={showPass} onToggleSecure={() => setShowPass(v => !v)}
-                />
+              {step === 1 ? (
 
-                {/* Strength Meter */}
-                {newPassword.length > 0 && (
-                  <View style={s.strengthWrap}>
-                    <View style={s.strengthBars}>
-                      {[1, 2, 3, 4, 5].map(i => (
-                        <View key={i} style={[s.strengthBar, { backgroundColor: i <= pwStrength.score ? pwStrength.color : BORDER }]} />
-                      ))}
-                    </View>
-                    <Text style={[s.strengthLabel, { color: pwStrength.color }]}>{pwStrength.label}</Text>
+                <>
+
+                  <Text style={styles.fieldLabel}>
+                    {t('forgotPassword.step1.accountEmail')}
+                  </Text>
+
+                  <InputField
+                    icon="mail-outline"
+                    placeholder={t('forgotPassword.step1.emailPlaceholder')}
+                    value={email}
+                    onChangeText={setEmail}
+                    keyboardType="email-address"
+                  />
+
+                  {/* INFO */}
+
+                  <View style={styles.infoBox}>
+
+                    <Icon
+                      name="information-circle-outline"
+                      size={s(18)}
+                      color={PURPLE}
+                    />
+
+                    <Text style={styles.infoText}>
+                      {t('forgotPassword.step1.infoText')}
+                    </Text>
+
                   </View>
-                )}
 
-                {/* Rules */}
-                {showRules && (
-                  <View style={s.rulesCard}>
-                    {[
-                      { ok: newPassword.length >= 8, label: 'At least 8 characters' },
-                      { ok: /[A-Z]/.test(newPassword), label: 'One uppercase letter' },
-                      { ok: /[0-9]/.test(newPassword), label: 'One number (0-9)' },
-                      { ok: /[^A-Za-z0-9]/.test(newPassword), label: 'One special character' },
-                    ].map((r, i) => (
-                      <View key={i} style={s.ruleRow}>
-                        <View style={[s.ruleDot, { backgroundColor: r.ok ? '#10B981' : BORDER }]}>
-                          {r.ok && <Icon name="checkmark" size={9} color={WHITE} />}
-                        </View>
-                        <Text style={[s.ruleText, r.ok && s.ruleTextOk]}>{r.label}</Text>
+                  {/* BUTTON */}
+
+                  <TouchableOpacity
+                    style={[
+                      styles.primaryButton,
+                      loading &&
+                        styles.buttonDisabled,
+                    ]}
+                    onPress={handleRequestToken}
+                    disabled={loading}
+                    activeOpacity={0.88}
+                  >
+
+                    {loading ? (
+
+                      <ActivityIndicator
+                        color={WHITE}
+                        size="small"
+                      />
+
+                    ) : (
+
+                      <>
+                        <Text style={styles.primaryButtonText}>
+                          {t('forgotPassword.step1.sendButton')}
+                        </Text>
+
+                        <Icon
+                          name="arrow-forward"
+                          size={s(22)}
+                          color={WHITE}
+                          style={styles.buttonArrow}
+                        />
+                      </>
+
+                    )}
+
+                  </TouchableOpacity>
+
+                </>
+
+              ) : (
+
+                /* ==================================================
+                   STEP 2
+                ================================================== */
+
+                <>
+
+                  <View style={styles.tokenInfo}>
+
+                    <Icon
+                      name="mail-outline"
+                      size={s(16)}
+                      color={PURPLE}
+                    />
+
+                    <Text
+                      style={styles.tokenInfoText}
+                      numberOfLines={1}
+                    >
+                      {t('forgotPassword.step2.tokenSentTo', { email })}
+                    </Text>
+
+                  </View>
+
+                  <Text style={styles.fieldLabel}>
+                    {t('forgotPassword.step2.resetToken')}
+                  </Text>
+
+                  <TokenInput
+                    value={token}
+                    onChangeText={setToken}
+                  />
+
+                  <Text style={styles.fieldLabel}>
+                    {t('forgotPassword.step2.newPassword')}
+                  </Text>
+
+                  <InputField
+                    icon="lock-closed-outline"
+                    placeholder={t('forgotPassword.step2.newPasswordPlaceholder')}
+                    value={newPassword}
+                    onChangeText={setNewPassword}
+                    secure
+                    showSecure={showPass}
+                    onToggleSecure={() =>
+                      setShowPass(
+                        current => !current
+                      )
+                    }
+                  />
+
+                  {/* PASSWORD STRENGTH */}
+
+                  {newPassword.length > 0 && (
+
+                    <View style={styles.strengthWrap}>
+
+                      <View style={styles.strengthBars}>
+
+                        {[1, 2, 3, 4, 5].map(
+                          index => (
+
+                            <View
+                              key={index}
+                              style={[
+                                styles.strengthBar,
+                                {
+                                  backgroundColor:
+                                    index <=
+                                    pwStrength.score
+                                      ? pwStrength.color
+                                      : '#DED8EB',
+                                },
+                              ]}
+                            />
+
+                          )
+                        )}
+
                       </View>
-                    ))}
-                  </View>
-                )}
 
-                <Text style={s.fieldLabel}>Confirm Password</Text>
-                <InputField
-                  icon="lock-closed-outline" placeholder="Confirm new password"
-                  value={confirmPassword} onChangeText={setConfirmPassword}
-                  secure showSecure={showConfirm} onToggleSecure={() => setShowConfirm(v => !v)}
-                />
+                      <Text
+                        style={[
+                          styles.strengthLabel,
+                          {
+                            color:
+                              pwStrength.color,
+                          },
+                        ]}
+                      >
+                        {pwStrength.labelKey ? t(pwStrength.labelKey) : ''}
+                      </Text>
 
-                <TouchableOpacity style={[s.submitBtn, loading && { opacity: 0.75 }]} onPress={handleResetPassword} disabled={loading} activeOpacity={0.85}>
-                  {loading
-                    ? <ActivityIndicator color={WHITE} size="small" />
-                    : <><Icon name="checkmark-circle-outline" size={18} color={WHITE} style={{ marginRight: 10 }} /><Text style={s.submitText}>Update Password</Text></>
+                    </View>
+
+                  )}
+
+                  {/* PASSWORD RULES */}
+
+                  {showRules && (
+
+                    <View style={styles.rulesCard}>
+
+                      {[
+                        {
+                          ok:
+                            newPassword.length >=
+                            8,
+                          label:
+                            t('forgotPassword.rules.minLength'),
+                        },
+                        {
+                          ok:
+                            /[A-Z]/.test(
+                              newPassword
+                            ),
+                          label:
+                            t('forgotPassword.rules.uppercase'),
+                        },
+                        {
+                          ok:
+                            /[0-9]/.test(
+                              newPassword
+                            ),
+                          label:
+                            t('forgotPassword.rules.number'),
+                        },
+                        {
+                          ok:
+                            /[^A-Za-z0-9]/.test(
+                              newPassword
+                            ),
+                          label:
+                            t('forgotPassword.rules.specialChar'),
+                        },
+                      ].map((rule, index) => (
+
+                        <View
+                          key={index}
+                          style={styles.ruleRow}
+                        >
+
+                          <View
+                            style={[
+                              styles.ruleDot,
+                              {
+                                backgroundColor:
+                                  rule.ok
+                                    ? '#10B981'
+                                    : '#DED8EB',
+                              },
+                            ]}
+                          >
+
+                            {rule.ok && (
+                              <Icon
+                                name="checkmark"
+                                size={s(9)}
+                                color={WHITE}
+                              />
+                            )}
+
+                          </View>
+
+                          <Text
+                            style={[
+                              styles.ruleText,
+                              rule.ok &&
+                                styles.ruleTextOk,
+                            ]}
+                          >
+                            {rule.label}
+                          </Text>
+
+                        </View>
+
+                      ))}
+
+                    </View>
+
+                  )}
+
+                  <Text style={styles.fieldLabel}>
+                    {t('forgotPassword.step2.confirmPassword')}
+                  </Text>
+
+                  <InputField
+                    icon="lock-closed-outline"
+                    placeholder={t('forgotPassword.step2.confirmPasswordPlaceholder')}
+                    value={confirmPassword}
+                    onChangeText={
+                      setConfirmPassword
+                    }
+                    secure
+                    showSecure={showConfirm}
+                    onToggleSecure={() =>
+                      setShowConfirm(
+                        current => !current
+                      )
+                    }
+                  />
+
+                  {/* BUTTON */}
+
+                  <TouchableOpacity
+                    style={[
+                      styles.primaryButton,
+                      loading &&
+                        styles.buttonDisabled,
+                    ]}
+                    onPress={handleResetPassword}
+                    disabled={loading}
+                    activeOpacity={0.88}
+                  >
+
+                    {loading ? (
+
+                      <ActivityIndicator
+                        color={WHITE}
+                        size="small"
+                      />
+
+                    ) : (
+
+                      <>
+                        <Text style={styles.primaryButtonText}>
+                          {t('forgotPassword.step2.updateButton')}
+                        </Text>
+
+                        <Icon
+                          name="arrow-forward"
+                          size={s(22)}
+                          color={WHITE}
+                          style={styles.buttonArrow}
+                        />
+                      </>
+
+                    )}
+
+                  </TouchableOpacity>
+
+                </>
+
+              )}
+
+              {/* ==================================================
+                  BOTTOM LOGIN
+              ================================================== */}
+
+              <View style={styles.loginRow}>
+
+                <Text style={styles.loginText}>
+                  {t('forgotPassword.rememberPassword')}
+                </Text>
+
+                <TouchableOpacity
+                  onPress={() =>
+                    navigation.navigate('Login')
                   }
+                >
+                  <Text style={styles.loginLink}>
+                    {t('forgotPassword.signIn')}
+                  </Text>
                 </TouchableOpacity>
-              </>
-            )}
 
-            <View style={s.bottomRow}>
-              <Text style={s.bottomNote}>Remember your password?  </Text>
-              <TouchableOpacity onPress={() => navigation.navigate('Login')}>
-                <Text style={s.bottomLink}>Sign In →</Text>
-              </TouchableOpacity>
+              </View>
+
             </View>
-          </View>
 
-        </ScrollView>
-      </KeyboardAvoidingView>
+            <View style={styles.bottomSpacer} />
+
+          </ScrollView>
+
+        </KeyboardAvoidingView>
+
+      </ImageBackground>
+
     </View>
   );
 }
 
-const s = StyleSheet.create({
-  root: { flex: 1, backgroundColor: PURPLE },
-  scroll: { flexGrow: 1 },
+/* ============================================================
+   STYLES
+   ============================================================ */
 
-  hero: { paddingTop: 52, paddingBottom: 32, paddingHorizontal: 24, position: 'relative', overflow: 'hidden' },
-  orb1: { position: 'absolute', width: 200, height: 200, borderRadius: 100, backgroundColor: 'rgba(255,255,255,0.07)', top: -60, right: -50 },
-  orb2: { position: 'absolute', width: 130, height: 130, borderRadius: 65, backgroundColor: 'rgba(245,158,11,0.14)', bottom: 0, left: -35 },
-  orb3: { position: 'absolute', width: 60, height: 60, borderRadius: 30, backgroundColor: 'rgba(255,255,255,0.05)', top: 70, right: 80 },
+const styles = StyleSheet.create({
 
-  navRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 26 },
-  backBtn: { width: 36, height: 36, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.15)', justifyContent: 'center', alignItems: 'center' },
-  badge: { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(255,255,255,0.1)', paddingHorizontal: 12, paddingVertical: 6, borderRadius: 20, gap: 5 },
-  badgeText: { color: WHITE, fontSize: 11, fontWeight: '700' },
+  root: {
+    flex: 1,
+    backgroundColor: '#ECE8FF',
+  },
 
-  heroIcon: { width: 64, height: 64, borderRadius: 20, backgroundColor: 'rgba(255,255,255,0.15)', justifyContent: 'center', alignItems: 'center', marginBottom: 14, borderWidth: 1, borderColor: 'rgba(255,255,255,0.2)' },
-  heroTitle: { fontSize: 28, fontWeight: '900', color: WHITE, letterSpacing: -0.5, marginBottom: 6 },
-  heroSub: { fontSize: 13, color: 'rgba(255,255,255,0.6)', fontWeight: '500', marginBottom: 24 },
+  background: {
+    flex: 1,
+    width: '100%',
+    minHeight: height,
+  },
+
+  backgroundOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor:
+      'rgba(245,241,255,0.16)',
+  },
+
+  keyboard: {
+    flex: 1,
+  },
+
+  scroll: {
+    flexGrow: 1,
+    paddingTop: s(25),
+    paddingHorizontal: s(22),
+    paddingBottom: s(35),
+  },
+
+  /* ==========================================================
+     TOP WELCOME
+     ========================================================== */
+
+  topWelcome: {
+    alignItems: 'flex-end',
+    paddingRight: s(5),
+    marginBottom: s(22),
+  },
+
+  topWelcomeTitle: {
+    color: PURPLE_DEEP,
+    fontSize: fs(17, 15),
+    fontWeight: '900',
+  },
+
+  topWelcomeSub: {
+    color: '#513B76',
+    fontSize: fs(13, 11),
+    fontWeight: '500',
+    marginTop: s(4),
+  },
+
+  /* ==========================================================
+     BRANDING
+     ========================================================== */
+
+  brandSection: {
+    alignItems: 'center',
+    marginBottom: s(22),
+  },
+
+  logoContainer: {
+    width: s(105),
+    height: s(105),
+    borderRadius: s(26),
+
+    justifyContent: 'center',
+    alignItems: 'center',
+
+    shadowColor: GOLD,
+    shadowOffset: {
+      width: 0,
+      height: s(7),
+    },
+    shadowOpacity: 0.28,
+    shadowRadius: s(14),
+    elevation: 9,
+  },
+
+  logo: {
+    width: s(100),
+    height: s(100),
+    borderRadius: s(25),
+  },
+
+  brandTitle: {
+    color: PURPLE_DARK,
+    fontSize: fs(34, 29),
+    fontWeight: '900',
+    letterSpacing: 1.5,
+    marginTop: s(8),
+  },
+
+  cargoRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+
+  goldLine: {
+    width: s(25),
+    height: s(2),
+    borderRadius: 2,
+    backgroundColor: GOLD,
+    marginHorizontal: s(7),
+  },
+
+  cargoText: {
+    color: '#D89F00',
+    fontSize: fs(25, 21),
+    fontWeight: '900',
+    letterSpacing: 1,
+  },
+
+  tagline: {
+    color: PURPLE_DARK,
+    fontSize: fs(10, 8),
+    fontWeight: '700',
+    letterSpacing: 2.5,
+    marginTop: s(8),
+  },
+
+  /* ==========================================================
+     MAIN CARD
+     ========================================================== */
 
   card: {
-    flex: 1, backgroundColor: BG, borderTopLeftRadius: 36, borderTopRightRadius: 36,
-    paddingHorizontal: 24, paddingTop: 30, paddingBottom: 48,
-    shadowColor: '#000', shadowOffset: { width: 0, height: -6 }, shadowOpacity: 0.08, shadowRadius: 16, elevation: 14,
+    width: '100%',
+
+    backgroundColor:
+      'rgba(255,255,255,0.84)',
+
+    borderRadius: s(30),
+
+    borderWidth: 1,
+    borderColor:
+      'rgba(255,255,255,0.90)',
+
+    paddingHorizontal: s(24),
+    paddingTop: s(25),
+    paddingBottom: s(25),
+
+    shadowColor: PURPLE,
+
+    shadowOffset: {
+      width: 0,
+      height: s(8),
+    },
+
+    shadowOpacity: 0.14,
+    shadowRadius: s(22),
+
+    elevation: 8,
   },
 
-  sectionRow: { flexDirection: 'row', alignItems: 'center', marginBottom: 20 },
-  sectionDot: { width: 24, height: 24, borderRadius: 8, backgroundColor: PURPLE, justifyContent: 'center', alignItems: 'center', marginRight: 10 },
-  sectionLabel: { fontSize: 11, fontWeight: '800', color: SLATE, letterSpacing: 1.2 },
-
-  infoBox: { flexDirection: 'row', alignItems: 'flex-start', backgroundColor: '#EDE9FE', borderRadius: 12, padding: 12, marginBottom: 20, gap: 8 },
-  infoText: { flex: 1, fontSize: 12, color: PURPLE, fontWeight: '500', lineHeight: 18 },
-
-  fieldLabel: { fontSize: 12, fontWeight: '700', color: SLATE, marginBottom: 6, marginLeft: 2 },
-
-  submitBtn: {
-    backgroundColor: PURPLE, height: 56, borderRadius: 16, flexDirection: 'row',
-    justifyContent: 'center', alignItems: 'center', marginTop: 4,
-    shadowColor: PURPLE, shadowOffset: { width: 0, height: 8 }, shadowOpacity: 0.35, shadowRadius: 16, elevation: 8,
+  cardTitle: {
+    color: '#24104D',
+    fontSize: fs(25, 22),
+    fontWeight: '900',
+    letterSpacing: -0.5,
   },
-  submitText: { color: WHITE, fontSize: 16, fontWeight: '800', letterSpacing: 0.4 },
 
-  strengthWrap: { flexDirection: 'row', alignItems: 'center', marginTop: -6, marginBottom: 14 },
-  strengthBars: { flexDirection: 'row', flex: 1, gap: 4, marginRight: 10 },
-  strengthBar: { flex: 1, height: 5, borderRadius: 3 },
-  strengthLabel: { fontSize: 11, fontWeight: '800', minWidth: 72, textAlign: 'right' },
+  cardDescription: {
+    color: '#817A91',
+    fontSize: fs(13, 11),
+    lineHeight: s(19),
+    fontWeight: '500',
+    marginTop: s(5),
+    marginBottom: s(18),
+  },
+
+  /* ==========================================================
+     STEPS
+     ========================================================== */
+
+  stepContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+
+    marginBottom: s(20),
+  },
+
+  stepItem: {
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  stepCircle: {
+    width: s(28),
+    height: s(28),
+    borderRadius: s(14),
+
+    backgroundColor:
+      'rgba(100,33,181,0.10)',
+
+    justifyContent: 'center',
+    alignItems: 'center',
+
+    borderWidth: 1,
+    borderColor:
+      'rgba(100,33,181,0.16)',
+  },
+
+  stepCircleActive: {
+    backgroundColor: PURPLE,
+    borderColor: PURPLE,
+  },
+
+  stepNumber: {
+    color: '#948AA4',
+    fontSize: fs(11, 9),
+    fontWeight: '800',
+  },
+
+  stepNumberActive: {
+    color: WHITE,
+  },
+
+  stepText: {
+    color: '#9992AB',
+    fontSize: fs(9, 8),
+    fontWeight: '700',
+    marginTop: s(4),
+  },
+
+  stepTextActive: {
+    color: PURPLE,
+  },
+
+  stepLine: {
+    width: s(45),
+    height: s(2),
+
+    backgroundColor:
+      'rgba(100,33,181,0.12)',
+
+    marginHorizontal: s(7),
+    marginBottom: s(18),
+  },
+
+  stepLineActive: {
+    backgroundColor: PURPLE,
+  },
+
+  /* ==========================================================
+     FIELD LABEL
+     ========================================================== */
+
+  fieldLabel: {
+    color: PURPLE_DARK,
+    fontSize: fs(10, 8),
+    fontWeight: '900',
+    letterSpacing: 0.9,
+    marginLeft: s(3),
+    marginBottom: s(7),
+  },
+
+  /* ==========================================================
+     INPUT
+     ========================================================== */
+
+  inputContainer: {
+    height: s(58),
+    width: '100%',
+
+    flexDirection: 'row',
+    alignItems: 'center',
+
+    backgroundColor: INPUT_BG,
+
+    borderRadius: s(16),
+
+    marginBottom: s(12),
+
+    paddingHorizontal: s(14),
+
+    borderWidth: 1,
+    borderColor:
+      'rgba(255,255,255,0.45)',
+  },
+
+  inputIcon: {
+    width: s(34),
+    alignItems: 'flex-start',
+    justifyContent: 'center',
+  },
+
+  input: {
+    flex: 1,
+
+    height: '100%',
+
+    color: TEXT,
+
+    fontSize: fs(14, 12),
+    fontWeight: '500',
+
+    paddingVertical: 0,
+  },
+
+  eyeButton: {
+    width: s(32),
+    height: '100%',
+
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+
+  /* ==========================================================
+     TOKEN
+     ========================================================== */
+
+  tokenContainer: {
+    height: s(58),
+
+    flexDirection: 'row',
+    alignItems: 'center',
+
+    backgroundColor:
+      'rgba(235,228,249,0.84)',
+
+    borderRadius: s(16),
+
+    borderWidth: 1.5,
+    borderColor:
+      'rgba(100,33,181,0.32)',
+
+    marginBottom: s(12),
+
+    paddingHorizontal: s(14),
+  },
+
+  tokenIcon: {
+    width: s(34),
+    justifyContent: 'center',
+    alignItems: 'flex-start',
+  },
+
+  tokenInput: {
+    flex: 1,
+
+    color: PURPLE,
+
+    fontSize: fs(17, 15),
+    fontWeight: '800',
+
+    letterSpacing: 2,
+
+    paddingVertical: 0,
+  },
+
+  /* ==========================================================
+     INFO
+     ========================================================== */
+
+  infoBox: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+
+    backgroundColor:
+      'rgba(237,233,254,0.88)',
+
+    borderRadius: s(13),
+
+    padding: s(12),
+
+    marginBottom: s(16),
+
+    borderWidth: 1,
+    borderColor:
+      'rgba(100,33,181,0.08)',
+  },
+
+  infoText: {
+    flex: 1,
+
+    color: PURPLE,
+
+    fontSize: fs(10.5, 9),
+    lineHeight: s(16),
+
+    fontWeight: '500',
+
+    marginLeft: s(8),
+  },
+
+  /* ==========================================================
+     TOKEN INFO
+     ========================================================== */
+
+  tokenInfo: {
+    flexDirection: 'row',
+    alignItems: 'center',
+
+    backgroundColor:
+      'rgba(237,233,254,0.88)',
+
+    borderRadius: s(12),
+
+    paddingHorizontal: s(12),
+    paddingVertical: s(10),
+
+    marginBottom: s(16),
+  },
+
+  tokenInfoText: {
+    flex: 1,
+
+    color: PURPLE,
+
+    fontSize: fs(10.5, 9),
+    fontWeight: '600',
+
+    marginLeft: s(7),
+  },
+
+  /* ==========================================================
+     PASSWORD STRENGTH
+     ========================================================== */
+
+  strengthWrap: {
+    flexDirection: 'row',
+    alignItems: 'center',
+
+    marginTop: -s(3),
+    marginBottom: s(12),
+  },
+
+  strengthBars: {
+    flexDirection: 'row',
+
+    flex: 1,
+
+    gap: s(4),
+
+    marginRight: s(9),
+  },
+
+  strengthBar: {
+    flex: 1,
+    height: s(4),
+    borderRadius: s(3),
+  },
+
+  strengthLabel: {
+    minWidth: s(65),
+
+    textAlign: 'right',
+
+    fontSize: fs(9, 8),
+    fontWeight: '800',
+  },
+
+  /* ==========================================================
+     RULES
+     ========================================================== */
 
   rulesCard: {
-    backgroundColor: WHITE, borderRadius: 14, padding: 14, marginBottom: 14,
-    borderWidth: 1, borderColor: BORDER, flexDirection: 'row', flexWrap: 'wrap', gap: 8,
-  },
-  ruleRow: { flexDirection: 'row', alignItems: 'center', width: '46%' },
-  ruleDot: { width: 16, height: 16, borderRadius: 8, justifyContent: 'center', alignItems: 'center', marginRight: 6 },
-  ruleText: { fontSize: 11, color: MUTED, fontWeight: '500' },
-  ruleTextOk: { color: '#10B981', fontWeight: '600' },
+    backgroundColor:
+      'rgba(255,255,255,0.76)',
 
-  bottomRow: { flexDirection: 'row', justifyContent: 'center', alignItems: 'center', marginTop: 24 },
-  bottomNote: { color: MUTED, fontSize: 13, fontWeight: '500' },
-  bottomLink: { color: PURPLE, fontWeight: '800', fontSize: 13 },
+    borderRadius: s(14),
+
+    padding: s(13),
+
+    marginTop: -s(2),
+    marginBottom: s(13),
+
+    borderWidth: 1,
+    borderColor:
+      'rgba(100,33,181,0.10)',
+
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+
+    gap: s(8),
+  },
+
+  ruleRow: {
+    width: '46%',
+
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+
+  ruleDot: {
+    width: s(16),
+    height: s(16),
+    borderRadius: s(8),
+
+    justifyContent: 'center',
+    alignItems: 'center',
+
+    marginRight: s(6),
+  },
+
+  ruleText: {
+    flex: 1,
+
+    color: '#9992AB',
+
+    fontSize: fs(9.5, 8),
+    fontWeight: '500',
+  },
+
+  ruleTextOk: {
+    color: '#10B981',
+    fontWeight: '700',
+  },
+
+  /* ==========================================================
+     PRIMARY BUTTON
+     ========================================================== */
+
+  primaryButton: {
+    height: s(58),
+
+    borderRadius: s(30),
+
+    backgroundColor: PURPLE,
+
+    flexDirection: 'row',
+
+    justifyContent: 'center',
+    alignItems: 'center',
+
+    marginTop: s(3),
+
+    shadowColor: PURPLE,
+
+    shadowOffset: {
+      width: 0,
+      height: s(8),
+    },
+
+    shadowOpacity: 0.38,
+    shadowRadius: s(14),
+
+    elevation: 8,
+  },
+
+  buttonDisabled: {
+    opacity: 0.72,
+  },
+
+  primaryButtonText: {
+    color: WHITE,
+
+    fontSize: fs(15.5, 14),
+
+    fontWeight: '900',
+
+    letterSpacing: 0.2,
+  },
+
+  buttonArrow: {
+    marginLeft: s(15),
+  },
+
+  /* ==========================================================
+     BOTTOM LOGIN
+     ========================================================== */
+
+  loginRow: {
+    flexDirection: 'row',
+
+    justifyContent: 'center',
+    alignItems: 'center',
+
+    marginTop: s(19),
+  },
+
+  loginText: {
+    color: '#675E78',
+
+    fontSize: fs(11, 9),
+
+    fontWeight: '500',
+  },
+
+  loginLink: {
+    color: PURPLE,
+
+    fontSize: fs(12, 10),
+
+    fontWeight: '900',
+
+    marginLeft: s(5),
+  },
+
+  bottomSpacer: {
+    height: s(30),
+  },
+
 });

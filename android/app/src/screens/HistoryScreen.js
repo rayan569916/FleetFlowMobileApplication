@@ -7,12 +7,14 @@ import {
   TouchableOpacity,
 } from 'react-native';
 import Icon from 'react-native-vector-icons/Ionicons';
+import { useTranslation } from 'react-i18next';
 import { COLORS, FONTS, SPACING, RADIUS, SHADOW } from '../constants/theme';
 import { SHIPMENT_HISTORY } from '../constants/dummyData';
 import SearchBar from '../components/SearchBar';
 import StatusBadge from '../components/StatusBadge';
 
 const HistoryScreen = () => {
+  const { t } = useTranslation();
   const [searchQuery, setSearchQuery] = useState('');
 
   // Filter by tracking ID
@@ -36,7 +38,7 @@ const HistoryScreen = () => {
       </View>
 
       <View style={styles.cardFooter}>
-        <Text style={styles.priceLabel}>Total Cost:</Text>
+        <Text style={styles.priceLabel}>{t('history.totalCost')}</Text>
         <Text style={styles.priceValue}>{item.price}</Text>
       </View>
     </TouchableOpacity>
@@ -46,9 +48,9 @@ const HistoryScreen = () => {
     <View style={styles.container}>
       {/* Header + Search */}
       <View style={styles.topSection}>
-        <Text style={styles.title}>Shipment History</Text>
+        <Text style={styles.title}>{t('history.title')}</Text>
         <SearchBar
-          placeholder="Search by Tracking ID..."
+          placeholder={t('history.searchPlaceholder')}
           value={searchQuery}
           onChangeText={setSearchQuery}
         />
@@ -63,7 +65,7 @@ const HistoryScreen = () => {
         ListEmptyComponent={
           <View style={styles.emptyContainer}>
             <Icon name="file-tray-outline" size={60} color="#ccc" />
-            <Text style={styles.emptyText}>No shipment history found.</Text>
+            <Text style={styles.emptyText}>{t('history.emptyText')}</Text>
           </View>
         }
       />

@@ -1,11 +1,14 @@
 import React, { useRef, useState } from 'react';
-import { StyleSheet, View, Text } from 'react-native';
+import { StyleSheet, View, Text, } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import MapView, { Marker, Callout } from 'react-native-maps';
 import { GooglePlacesAutocomplete } from 'react-native-google-places-autocomplete';
 import { MAPS_API_KEY } from '@env';
+import { useTranslation } from 'react-i18next';
 
 import { COLORS, FONTS, RADIUS, SPACING } from '../constants/theme';
+
+
 
 const DEFAULT_REGION = {
   latitude: 24.7136,
@@ -24,6 +27,7 @@ const GoogleMapView = ({
   onMapReady,
   onLocationSelect,
 }) => {
+  const { t } = useTranslation();
   const mapRef = useRef(null);
   const [selectedLocation, setSelectedLocation] = useState(null);
   const insets = useSafeAreaInsets();
@@ -64,7 +68,7 @@ const handlePlaceSelect = (data, details = null) => {
     <View style={[styles.container, style]}>
       {placesApiKey ? (
         <GooglePlacesAutocomplete
-          placeholder="Search location"
+          placeholder={t('mapView.searchPlaceholder')}
           fetchDetails
           onPress={handlePlaceSelect}
           query={{
@@ -93,12 +97,13 @@ const handlePlaceSelect = (data, details = null) => {
             row: styles.searchRow,
             description: styles.searchDescription,
             separator: styles.searchSeparator,
+
           }}
         />
       ) : (
         <View style={styles.missingKeyBanner}>
           <Text style={styles.missingKeyText}>
-            Missing GOOGLE_PLACES_API_KEY in .env
+            {t('mapView.missingApiKey')}
           </Text>
         </View>
       )}
@@ -140,7 +145,7 @@ const handlePlaceSelect = (data, details = null) => {
           <Marker coordinate={selectedLocation} pinColor={COLORS.accent}>
             <Callout>
               <View style={styles.callout}>
-                <Text style={styles.calloutTitle}>Selected Location</Text>
+                <Text style={styles.calloutTitle}>{t('mapView.selectedLocation')}</Text>
                 <Text style={styles.calloutDesc}>
                   {selectedLocation.latitude.toFixed(5)}, {selectedLocation.longitude.toFixed(5)}
                 </Text>

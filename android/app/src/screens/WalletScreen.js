@@ -1,177 +1,357 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import {
-  View,
-  Text,
-  StyleSheet,
-  TouchableOpacity,
-  ScrollView,
   Dimensions,
-  FlatList,
+  ImageBackground,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View,
 } from 'react-native';
-import Icon from 'react-native-vector-icons/Ionicons';
-import { COLORS, FONTS, SPACING, RADIUS, SHADOW } from '../constants/theme';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import axios from 'axios';
 import { API_URL } from '@env';
-import AppBackground from '../components/AppBackground';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import Icon from 'react-native-vector-icons/Ionicons';
+import { useTranslation } from 'react-i18next';
+import { COLORS } from '../constants/theme';
+import { useFocusEffect } from '@react-navigation/native';
 
 const { width } = Dimensions.get('window');
+const DESIGN_WIDTH = 440;
+const scale = Math.min(width / DESIGN_WIDTH, 1);
+const s = value => Math.round(value * scale);
+const fs = (value, min = 9) => Math.max(s(value), min);
+const CONTENT_WIDTH = Math.min(width - s(36), s(400));
+const PAGE_PADDING = Math.max((width - CONTENT_WIDTH) / 2, s(18));
 
-// Dummy transactions for a premium look
-// const RECENT_TRANSACTIONS = [
-//   { id: '1', title: 'Cargo Shipment #1204', date: '2 hours ago', amount: '-450.00', type: 'debit', icon: 'cube-outline' },
-//   { id: '2', title: 'Wallet Top Up', date: 'Yesterday', amount: '+1000.00', type: 'credit', icon: 'add-circle-outline' },
-//   { id: '3', title: 'Cargo Shipment #1198', date: '3 days ago', amount: '-120.00', type: 'debit', icon: 'cube-outline' },
-//   { id: '4', title: 'Refund #9022', date: 'Oct 12', amount: '+45.00', type: 'credit', icon: 'refresh-circle-outline' },
-// ];
-const RECENT_TRANSACTIONS = [];
+const walletBg = require('../assets/figma_wallet/wallet_screen_bg.png');
+const walletCard = require('../assets/figma_wallet/wallet_balance_card.png');
+const actionTile = require('../assets/figma_wallet/wallet_action_tile.png');
+const securityBanner = require('../assets/figma_wallet/wallet_security_banner.png');
+
+const formatTransactionDate = isoDate => {
+  if (!isoDate) return '';
+  const date = new Date(isoDate);
+  return date.toLocaleDateString(undefined, {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
+};
+
+const formatBalance = value => {
+  const amount = Number.parseFloat(value);
+  if (Number.isNaN(amount)) return '0.00';
+  return amount.toLocaleString(undefined, {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
+};
+
+const fallbackTransactions = [
+  {
+    id: 'sample-1',
+    titleKey: 'wallet.sampleTransactions.topUp',
+    date: '13 Sep 2025    02:15 PM',
+    amount: '1,000.00',
+    type: 'credit',
+    icon: 'wallet-outline',
+  },
+  {
+    id: 'sample-2',
+    titleKey: 'wallet.sampleTransactions.sentTo',
+    date: '13 Sep 2025    02:15 PM',
+    amount: '500.00',
+    type: 'debit',
+    icon: 'paper-plane',
+  },
+  {
+    id: 'sample-3',
+    titleKey: 'wallet.sampleTransactions.bookingPayment',
+    date: '13 Sep 2025    02:15 PM',
+    amount: '750.00',
+    type: 'credit',
+    icon: 'cube-outline',
+  },
+  {
+    id: 'sample-4',
+    titleKey: 'wallet.sampleTransactions.refund',
+    date: '13 Sep 2025    02:15 PM',
+    amount: '250.00',
+    type: 'credit',
+    icon: 'cash-outline',
+  },
+];
+
+const actionItems = [
+  { labelKey: 'wallet.actions.topUp', matchLabel: 'Top Up', icon: 'add' },
+  { labelKey: 'wallet.actions.send', matchLabel: 'Send', icon: 'paper-plane' },
+  { labelKey: 'wallet.actions.history', matchLabel: 'History', icon: 'document-text' },
+  { labelKey: 'wallet.actions.more', matchLabel: 'More', icon: 'ellipsis-horizontal' },
+];
+
 const WalletScreen = ({ navigation }) => {
+  const { t } = useTranslation();
   const insets = useSafeAreaInsets();
-  const [userData, setUserData] = useState({ name: 'User', balance: '0.00' });
+  const [userData, setUserData] = useState({ name: t('wallet.user'), balance: '0.00' });
+  const [transactions, setTransactions] = useState([]);
 
-  useEffect(() => {
+useFocusEffect(
+  React.useCallback(() => {
     fetchUserData();
-  }, []);
+    fetchTransactions();
+  }, [])
+);
 
-  const fetchUserData = async () => {
+  const fetchTransactions = async () => {
     try {
       const token = await AsyncStorage.getItem('token');
-      const res = await axios.get(`${API_URL}/api/mobile/auth_mobile/profile`, {
-        headers: { Authorization: `Bearer ${token}` }
+      const res = await axios.get(`${API_URL}/api/mobile/wallet/transactions`, {
+        headers: { Authorization: `Bearer ${token}` },
       });
-      setUserData({
-          name: res.data?.name || 'User',
-          balance: res.data?.wallet_balance ? parseFloat(res.data.wallet_balance).toFixed(2) : '0.00'
-      });
+      const items = (res.data?.items || []).map(t => ({
+        id: String(t.id),
+        title: t.title,
+        date: formatTransactionDate(t.date),
+        amount: parseFloat(t.amount).toFixed(2),
+        type: t.type,
+        icon: t.icon || 'wallet-outline',
+      }));
+      setTransactions(items);
     } catch (err) {
-      console.log('Error fetching user data for wallet', err);
+      console.log('Error fetching wallet transactions', err);
     }
   };
 
-  const renderTransaction = ({ item }) => (
-    <View style={styles.transactionItem}>
-      <View style={[styles.transactionIconBg, { backgroundColor: item.type === 'credit' ? COLORS.success + '15' : COLORS.primary + '15' }]}>
-        <Icon name={item.icon} size={22} color={item.type === 'credit' ? COLORS.success : COLORS.primary} />
-      </View>
-      <View style={styles.transactionInfo}>
-        <Text style={styles.transactionTitle}>{item.title}</Text>
-        <Text style={styles.transactionDate}>{item.date}</Text>
-      </View>
-      <Text style={[styles.transactionAmount, { color: item.type === 'credit' ? COLORS.success : COLORS.text }]}>
-        {item.amount}
-      </Text>
-    </View>
-  );
+const fetchUserData = async () => {
+  try {
+    const token = await AsyncStorage.getItem('token');
 
-  return (
-    <View style={styles.container}>
-      <AppBackground />
-      {/* Header */}
-      <View style={[styles.header, { paddingTop: insets.top + 20 }]}>
-        <View style={styles.headerTop}>
-            <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backBtn}>
-                <Icon name="arrow-back" size={24} color={COLORS.white} />
-            </TouchableOpacity>
-            <Text style={styles.headerTitle}>My Wallet</Text>
-            <TouchableOpacity style={styles.notifBtn}>
-                <Icon name="notifications-outline" size={24} color={COLORS.white} />
-            </TouchableOpacity>
-        </View>
-      </View>
+    if (!token) {
+      setUserData({
+        name: t('wallet.user'),
+        balance: '0.00',
+      });
+      return;
+    }
 
-      <ScrollView 
-        contentContainerStyle={styles.scrollContent}
-        showsVerticalScrollIndicator={false}
+    const res = await axios.get(
+      `${API_URL}/api/mobile/auth_mobile/profile`,
+      {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      }
+    );
+
+    setUserData({
+      name: res.data?.name || t('wallet.user'),
+      balance:
+        res.data?.wallet_balance !== null &&
+        res.data?.wallet_balance !== undefined
+          ? parseFloat(res.data.wallet_balance).toFixed(2)
+          : '0.00',
+    });
+
+  } catch (err) {
+    console.log(
+      'Error fetching latest user data for wallet:',
+      err
+    );
+  }
+};
+
+  const visibleTransactions = transactions.length
+    ? transactions.slice(0, 4)
+    : fallbackTransactions;
+
+  const renderTransaction = (item, index) => {
+    const isCredit = item.type === 'credit';
+
+    return (
+      <View
+        key={item.id}
+        style={[
+          styles.transactionItem,
+          index === visibleTransactions.length - 1 &&
+            styles.lastTransactionItem,
+        ]}
       >
-        
-        {/* The Premium Virtual Card */}
-        <View style={styles.cardContainer}>
-          <View style={styles.cardBg}>
-            {/* Background Decorations */}
-            <View style={styles.cardGraphic1} />
-            <View style={styles.cardGraphic2} />
-            <View style={styles.cardGraphic3} />
-            
-            <View style={styles.cardHeader}>
-                <View>
-                    <View style={styles.cardBrandRow}>
-                        <Icon name="medal" size={12} color={COLORS.accent} />
-                        <Text style={styles.cardBrandText}>PREMIUM MEMBER</Text>
-                    </View>
-                    <Text style={styles.cardLabel}>Available Balance</Text>
-                    <View style={styles.balanceContainer}>
-                        <Text style={styles.currencyCode}>SAR</Text>
-                        <Text style={styles.balanceAmount}>{parseFloat(userData.balance).toLocaleString()}</Text>
-                    </View>
-                </View>
-                <Icon name="wifi-outline" size={28} color="rgba(255,255,255,0.7)" style={{ transform: [{ rotate: '90deg' }] }} />
-            </View>
-            
-            <View style={styles.cardFooter}>
-                <View>
-                    <Text style={styles.cardFooterLabel}>Card Holder</Text>
-                    <Text style={styles.cardFooterValue}>{userData.name.toUpperCase()}</Text>
-                </View>
-                <View style={styles.cardChipContainer}>
-                    <View style={styles.cardChip} />
-                    <View style={styles.cardLogo}>
-                        <View style={[styles.logoCircle, { backgroundColor: 'rgba(255,255,255,0.2)' }]} />
-                        <View style={[styles.logoCircle, { backgroundColor: COLORS.accent + '88', marginLeft: -10 }]} />
-                    </View>
-                </View>
-            </View>
+        <View
+          style={[
+            styles.transactionIconOuter,
+            isCredit ? styles.creditOuter : styles.debitOuter,
+          ]}
+        >
+          <View
+            style={[
+              styles.transactionIconInner,
+              isCredit ? styles.creditInner : styles.debitInner,
+            ]}
+          >
+            <Icon name={item.icon} size={s(18)} color={COLORS.white} />
           </View>
         </View>
 
-        {/* Improved Action Buttons */}
-        <View style={styles.actionsRow}>
-            <TouchableOpacity style={styles.actionBtn}>
-                <View style={styles.actionIconBg}>
-                    <Icon name="add" size={28} color={COLORS.primary} />
-                </View>
-                <Text style={styles.actionBtnText}>Top Up</Text>
-            </TouchableOpacity>
-            <TouchableOpacity style={styles.actionBtn}>
-                <View style={styles.actionIconBg}>
-                    <Icon name="send-outline" size={24} color={COLORS.primary} />
-                </View>
-                <Text style={styles.actionBtnText}>Send</Text>
-            </TouchableOpacity>
-            <TouchableOpacity style={styles.actionBtn}>
-                <View style={styles.actionIconBg}>
-                    <Icon name="receipt-outline" size={24} color={COLORS.primary} />
-                </View>
-                <Text style={styles.actionBtnText}>History</Text>
-            </TouchableOpacity>
-            <TouchableOpacity style={styles.actionBtn}>
-                <View style={styles.actionIconBg}>
-                    <Icon name="ellipsis-horizontal" size={24} color={COLORS.primary} />
-                </View>
-                <Text style={styles.actionBtnText}>More</Text>
-            </TouchableOpacity>
+        <View style={styles.transactionInfo}>
+          <Text style={styles.transactionTitle} numberOfLines={1}>
+            {item.titleKey ? t(item.titleKey) : item.title}
+          </Text>
+          <Text style={styles.transactionDate} numberOfLines={1}>
+            {item.date}
+          </Text>
         </View>
 
-        {/* Transaction History Section */}
-        <View style={styles.transactionsSection}>
-            <View style={styles.sectionHeader}>
-                <Text style={styles.sectionTitle}>Recent Activity</Text>
-                <TouchableOpacity>
-                    <Text style={styles.seeAllText}>View All</Text>
-                </TouchableOpacity>
+        <View style={styles.transactionAmountWrap}>
+          <Text style={styles.transactionSign}>{isCredit ? '+' : '-'}</Text>
+          <Text style={styles.transactionCurrency}>ريال</Text>
+          <Text style={styles.transactionAmount}>{item.amount}</Text>
+        </View>
+      </View>
+    );
+  };
+
+  return (
+    <View style={styles.container}>
+      <ImageBackground
+        source={walletBg}
+        style={styles.background}
+        resizeMode="cover"
+      >
+        <View
+          style={[
+            styles.header,
+            {
+              height: insets.top + s(87),
+              paddingTop: insets.top + s(6),
+            },
+          ]}
+        >
+          <TouchableOpacity
+            onPress={() => navigation.goBack()}
+            style={styles.headerIconButton}
+          >
+            <Icon name="arrow-back" size={s(25)} color={COLORS.white} />
+          </TouchableOpacity>
+          <Text style={styles.headerTitle}>{t('wallet.myWallet')}</Text>
+          <TouchableOpacity style={styles.headerIconButton}>
+            <Icon
+              name="notifications-outline"
+              size={s(22)}
+              color={COLORS.white}
+            />
+          </TouchableOpacity>
+        </View>
+
+        <ScrollView
+          contentContainerStyle={[
+            styles.scrollContent,
+            { paddingBottom: insets.bottom + s(118) },
+          ]}
+          showsVerticalScrollIndicator={false}
+        >
+          <ImageBackground
+            source={walletCard}
+            style={styles.balanceCard}
+            imageStyle={styles.balanceCardImage}
+            resizeMode="stretch"
+          >
+            <View style={styles.balanceTopRow}>
+              <Icon name="wallet-outline" size={s(16)} color={COLORS.accent} />
+              <Text style={styles.balanceLabel}>{t('wallet.totalBalance')}</Text>
             </View>
-            
-            <View style={styles.transactionsList}>
-                {RECENT_TRANSACTIONS.map((item) => (
-                    <View key={item.id}>
-                        {renderTransaction({ item })}
+
+            <View style={styles.totalRow}>
+              <Text style={styles.currency}>ريال</Text>
+              <Text style={styles.totalBalance} numberOfLines={1}>
+                {formatBalance(userData.balance)}
+              </Text>
+            </View>
+
+            <Text style={styles.availableLabel}>{t('wallet.availableBalance')}</Text>
+
+            <View style={styles.cardBottomRow}>
+              <View style={styles.statBlock}>
+                <View style={styles.statIcon}>
+                  <Text style={styles.statIconText}>S</Text>
+                </View>
+                <View>
+                  <Text style={styles.statLabel}>{t('wallet.lockedBalance')}</Text>
+                  <Text style={styles.statValue}>ريال 0.00</Text>
+                </View>
+              </View>
+
+              <View style={styles.statDivider} />
+
+              <View style={styles.statBlock}>
+                <View style={styles.statIcon}>
+                  <Icon
+                    name="card-outline"
+                    size={s(12)}
+                    color={COLORS.accent}
+                  />
+                </View>
+                <View>
+                  <Text style={styles.statLabel}>{t('wallet.cardLinked')}</Text>
+                  <Text style={styles.statValue}>{t('wallet.yes')}</Text>
+                </View>
+              </View>
+            </View>
+          </ImageBackground>
+
+          <View style={styles.actionsRow}>
+            {actionItems.map(item => {
+              const isPrimary = item.matchLabel === 'Top Up';
+
+              return (
+                <TouchableOpacity
+                  key={item.matchLabel}
+                  activeOpacity={0.85}
+                  style={styles.actionButton}
+                  onPress={
+                    item.matchLabel === 'History' ? fetchTransactions : undefined
+                  }
+                >
+                  <ImageBackground
+                    source={actionTile}
+                    style={styles.actionTile}
+                    imageStyle={styles.actionTileImage}
+                    resizeMode="stretch"
+                  >
+                    <View
+                      style={[
+                        styles.actionIconCircle,
+                        isPrimary && styles.actionIconCirclePrimary,
+                      ]}
+                    >
+                      <Icon
+                        name={item.icon}
+                        size={item.matchLabel === 'More' ? s(20) : s(25)}
+                        color={isPrimary ? COLORS.white : '#6421B5'}
+                      />
                     </View>
-                ))}
-                {RECENT_TRANSACTIONS.length === 0 && <Text style={styles.noTransactions}>No transactions yet</Text>}
-            </View>
-        </View>
+                  </ImageBackground>
 
-      </ScrollView>
+                  <Text style={styles.actionLabel}>{t(item.labelKey)}</Text>
+                </TouchableOpacity>
+              );
+            })}
+          </View>
+
+          <View style={styles.sectionHeader}>
+            <Text style={styles.sectionTitle}>{t('wallet.recentTransactions')}</Text>
+            <TouchableOpacity style={styles.viewAllButton}>
+              <Text style={styles.viewAllText}>{t('wallet.viewAll')}</Text>
+              <Icon name="arrow-forward" size={s(12)} color="#3D1379" />
+            </TouchableOpacity>
+          </View>
+
+          <View style={styles.transactionsList}>
+            {visibleTransactions.map(renderTransaction)}
+          </View>
+        </ScrollView>
+      </ImageBackground>
     </View>
   );
 };
@@ -179,118 +359,403 @@ const WalletScreen = ({ navigation }) => {
 export default WalletScreen;
 
 const styles = StyleSheet.create({
-  container: { flex: 1, },
-  header: {
-    backgroundColor: COLORS.primary,
-    padding: SPACING.lg,
-    paddingBottom: 20,
-    borderBottomLeftRadius: RADIUS.xxl,
-    borderBottomRightRadius: RADIUS.xxl,
-  },
-  headerTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  headerTitle: { color: COLORS.white, fontSize: 20, fontWeight: 'bold' },
-  backBtn: { width: 40, height: 40, justifyContent: 'center' },
-  notifBtn: { width: 40, height: 40, justifyContent: 'center', alignItems: 'flex-end' },
-  
-  scrollContent: { paddingHorizontal: SPACING.lg, paddingBottom: SPACING.xl, marginTop: 25 },
-  
-  cardContainer: {
-    width: '100%',
-    height: 210,
-    borderRadius: RADIUS.xl,
-    overflow: 'hidden',
-    ...SHADOW.glow,
-    marginBottom: SPACING.xl,
-  },
-  cardBg: {
+  container: {
     flex: 1,
-    backgroundColor: '#2D1437', // Deep Elegant Magenta/Purple
-    padding: SPACING.xl,
-    justifyContent: 'space-between',
-  },
-  cardGraphic1: {
-      position: 'absolute',
-      width: 240, height: 240,
-      borderRadius: 120,
-      backgroundColor: 'rgba(255,255,255,0.03)',
-      top: -60, right: -60,
-  },
-  cardGraphic2: {
-      position: 'absolute',
-      width: 180, height: 180,
-      borderRadius: 90,
-      backgroundColor: 'rgba(255,255,255,0.05)',
-      bottom: -40, left: -50,
-  },
-  cardGraphic3: {
-      position: 'absolute',
-      width: 300, height: 300,
-      borderRadius: 150,
-      backgroundColor: COLORS.accent + '08', // Low opacity yellow flare
-      top: -100, left: -100,
-  },
-  cardHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' },
-  cardBrandRow: { flexDirection: 'row', alignItems: 'center', marginBottom: 8, gap: 5 },
-  cardBrandText: { color: COLORS.accent, fontSize: 10, fontWeight: '800', letterSpacing: 1.5, textShadowColor: 'rgba(0,0,0,0.3)', textShadowRadius: 2 },
-  cardLabel: { color: 'rgba(255,255,255,0.6)', fontSize: 12, fontWeight: '600', textTransform: 'uppercase', letterSpacing: 1 },
-  
-  balanceContainer: { flexDirection: 'row', alignItems: 'flex-start', marginTop: 4 },
-  currencyCode: { color: COLORS.accent, fontSize: 18, fontWeight: 'bold', marginTop: 8, marginRight: 6 },
-  balanceAmount: { color: COLORS.white, fontSize: 40, fontWeight: 'bold' },
-  
-  cardFooter: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' },
-  cardFooterLabel: { color: 'rgba(255,255,255,0.5)', fontSize: 10, textTransform: 'uppercase', marginBottom: 4, letterSpacing: 0.5 },
-  cardFooterValue: { color: COLORS.white, fontSize: 15, fontWeight: '700', letterSpacing: 1.5 },
-  cardChipContainer: { flexDirection: 'row', alignItems: 'center', gap: 15 },
-  cardChip: { 
-      width: 38, height: 28, 
-      backgroundColor: COLORS.accent,
-      borderRadius: 5,
-      opacity: 0.9,
-      ...SHADOW.soft,
-  },
-  cardLogo: { flexDirection: 'row', marginBottom: -5 },
-  logoCircle: { width: 30, height: 30, borderRadius: 15 },
-  
-  actionsRow: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: SPACING.xl, paddingHorizontal: 5 },
-  actionBtn: { alignItems: 'center' },
-  actionIconBg: {
-    width: 62, height: 62,
-    borderRadius: 22,
     backgroundColor: COLORS.white,
-    justifyContent: 'center', alignItems: 'center',
-    marginBottom: 10,
-    ...SHADOW.soft,
   },
-  actionBtnText: { color: COLORS.text, fontSize: 13, fontWeight: '700' },
+  background: {
+    flex: 1,
+  },
+  header: {
+    paddingHorizontal: PAGE_PADDING,
+    paddingBottom: s(16),
+    borderBottomLeftRadius: s(30),
+    borderBottomRightRadius: s(30),
+    backgroundColor: 'rgba(64,15,120,0.22)',
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    overflow: 'hidden',
+  },
+  headerTitle: {
+    color: COLORS.white,
+    fontSize: fs(24, 18),
+    fontWeight: '600',
+  },
+  headerIconButton: {
+    width: s(42),
+    height: s(42),
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  scrollContent: {
+    paddingTop: s(36),
+    paddingHorizontal: PAGE_PADDING,
+  },
+  balanceCard: {
+    width: CONTENT_WIDTH,
+    height: s(270),
+    paddingHorizontal: s(55),
+    paddingTop: s(55),
+    marginBottom: s(21),
+    overflow: 'hidden',
+  },
+  balanceCardImage: {
+    borderRadius: s(29),
+  },
+  balanceTopRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  balanceLabel: {
+    color: '#CBBAF6',
+    fontSize: fs(14, 11),
+    fontWeight: '600',
+    marginLeft: s(8),
+  },
+  totalRow: {
+    flexDirection: 'row',
+    alignItems: 'flex-end',
+    marginTop: s(4),
+  },
+  currency: {
+    color: COLORS.white,
+    fontSize: fs(17, 13),
+    fontWeight: '800',
+    marginRight: s(8),
+    marginBottom: s(5),
+  },
+  totalBalance: {
+    flexShrink: 1,
+    color: COLORS.white,
+    fontSize: fs(32, 24),
+    lineHeight: fs(38, 29),
+    fontWeight: '800',
+  },
+  availableLabel: {
+    color: '#CBBAF6',
+    fontSize: fs(12, 10),
+    fontWeight: '600',
+    marginTop: s(1),
+  },
+  cardBottomRow: {
+    position: 'absolute',
+    left: s(55),
+    right: s(26),
+    bottom: s(45),
+    height: s(32),
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  statBlock: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  statIcon: {
+    width: s(25),
+    height: s(25),
+    borderRadius: s(13),
+    borderWidth: 1,
+    borderColor: COLORS.accent,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: s(9),
+  },
+  statIconText: {
+    color: COLORS.accent,
+    fontSize: fs(10, 8),
+    fontWeight: '800',
+  },
+  statLabel: {
+    color: '#CBBAF6',
+    fontSize: fs(11, 8),
+    fontWeight: '600',
+  },
+  statValue: {
+    color: COLORS.white,
+    fontSize: fs(12, 9),
+    fontWeight: '800',
+    marginTop: s(1),
+  },
+  statDivider: {
+    width: 1,
+    height: s(27),
+    backgroundColor: 'rgba(203,186,246,0.42)',
+    marginHorizontal: s(18),
+  },
+  actionsRow: {
+    width: CONTENT_WIDTH,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginBottom: s(31),
+  },
 
-  transactionsSection: { marginTop: 10 },
-  sectionHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: SPACING.lg },
-  sectionTitle: { fontSize: 20, fontWeight: 'bold', color: COLORS.text },
-  seeAllText: { color: COLORS.primary, fontWeight: '700', fontSize: 14 },
-  
-  transactionsList: {
-      backgroundColor: COLORS.white,
-      borderRadius: RADIUS.lg,
-      padding: SPACING.md,
-      ...SHADOW.soft,
+  actionButton: {
+    width: s(76),
+    alignItems: 'center',
   },
-  transactionItem: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      paddingVertical: 15,
-      borderBottomWidth: 1,
-      borderBottomColor: COLORS.borderLight,
+
+  /* Small glassmorphism rectangle */
+  actionTile: {
+    width: s(68),
+    height: s(58),
+
+    alignItems: 'center',
+    justifyContent: 'center',
+
+    borderRadius: s(16),
+
+    backgroundColor: 'rgba(255, 255, 255, 0.58)',
+
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.85)',
+
+    overflow: 'hidden',
+
+    shadowColor: '#6421B5',
+    shadowOffset: {
+      width: 0,
+      height: 5,
+    },
+    shadowOpacity: 0.1,
+    shadowRadius: 10,
+    elevation: 4,
   },
-  transactionIconBg: {
-      width: 48, height: 48,
-      borderRadius: 14,
-      justifyContent: 'center',
-      alignItems: 'center',
-      marginRight: 15,
+
+  /*
+   * IMPORTANT:
+   * Keep the yellow decorative image.
+   * This is applied to the actionTile ImageBackground.
+   */
+  actionTileImage: {
+    borderRadius: s(16),
   },
-  transactionInfo: { flex: 1 },
-  transactionTitle: { fontSize: 16, fontWeight: '700', color: COLORS.text, marginBottom: 4 },
-  transactionDate: { fontSize: 12, color: COLORS.textMuted },
-  transactionAmount: { fontSize: 16, fontWeight: 'bold' },
+
+  actionIconCircle: {
+    width: s(40),
+    height: s(40),
+
+    borderRadius: s(20),
+
+    backgroundColor: 'rgba(234, 223, 245, 0.92)',
+
+    alignItems: 'center',
+    justifyContent: 'center',
+
+    marginTop: -s(2),
+
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.75)',
+
+    shadowColor: '#6421B5',
+    shadowOffset: {
+      width: 0,
+      height: 3,
+    },
+    shadowOpacity: 0.12,
+    shadowRadius: 6,
+    elevation: 3,
+  },
+
+  actionIconCirclePrimary: {
+    backgroundColor: '#6421B5',
+
+    borderColor: 'rgba(255, 255, 255, 0.9)',
+
+    shadowColor: '#6421B5',
+    shadowOffset: {
+      width: 0,
+      height: 4,
+    },
+    shadowOpacity: 0.25,
+    shadowRadius: 7,
+    elevation: 4,
+  },
+
+  actionLabel: {
+    color: '#4D1290',
+    fontSize: fs(13, 10),
+    fontWeight: '700',
+    marginTop: s(5),
+  },
+  sectionHeader: {
+    width: CONTENT_WIDTH,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: s(12),
+  },
+  sectionTitle: {
+    color: '#4D1290',
+    fontSize: fs(21, 17),
+    fontWeight: '800',
+  },
+  viewAllButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: s(4),
+    paddingVertical: s(6),
+  },
+  viewAllText: {
+    color: '#3D1379',
+    fontSize: fs(10, 9),
+    fontWeight: '600',
+    marginRight: s(4),
+  },
+transactionsList: {
+  width: CONTENT_WIDTH,
+
+  minHeight: s(248),
+
+  paddingHorizontal: 0,
+  paddingVertical: s(2),
+
+  marginBottom: s(21),
+
+  backgroundColor: 'transparent',
+},
+
+transactionItem: {
+  minHeight: s(58),
+
+  flexDirection: 'row',
+  alignItems: 'center',
+
+  marginBottom: s(8),
+
+  paddingHorizontal: s(10),
+
+  borderRadius: s(16),
+
+  // Glassmorphism
+  backgroundColor: 'rgba(255, 255, 255, 0.58)',
+
+  borderWidth: 1,
+  borderColor: 'rgba(255, 255, 255, 0.85)',
+
+  shadowColor: '#7E55A8',
+  shadowOffset: {
+    width: 0,
+    height: s(3),
+  },
+  shadowOpacity: 0.13,
+  shadowRadius: s(7),
+
+},
+
+lastTransactionItem: {
+  marginBottom: 0,
+},
+
+/* Outer icon glass circle */
+transactionIconOuter: {
+  width: s(40),
+  height: s(40),
+
+  borderRadius: s(20),
+
+  alignItems: 'center',
+  justifyContent: 'center',
+
+  marginRight: s(9),
+
+  borderWidth: 1,
+  borderColor: 'rgba(255, 255, 255, 0.8)',
+},
+
+creditOuter: {
+  backgroundColor: 'rgba(234, 223, 245, 0.88)',
+},
+
+debitOuter: {
+  backgroundColor: 'rgba(255, 243, 190, 0.90)',
+},
+
+transactionIconInner: {
+  width: s(31),
+  height: s(31),
+
+  borderRadius: s(15.5),
+
+  alignItems: 'center',
+  justifyContent: 'center',
+
+  shadowColor: '#5B218E',
+  shadowOffset: {
+    width: 0,
+    height: s(2),
+  },
+  shadowOpacity: 0.16,
+  shadowRadius: s(4),
+
+  elevation: 2,
+},
+
+creditInner: {
+  backgroundColor: '#6421B5',
+},
+
+debitInner: {
+  backgroundColor: '#FFC319',
+},
+
+transactionInfo: {
+  flex: 1,
+  minWidth: 0,
+
+  paddingRight: s(6),
+},
+
+transactionTitle: {
+  color: '#54149E',
+
+  fontSize: fs(11, 9),
+  fontWeight: '800',
+
+  marginBottom: s(3),
+},
+
+transactionDate: {
+  color: 'rgba(0, 0, 0, 0.28)',
+
+  fontSize: fs(8, 7),
+  fontWeight: '500',
+},
+
+transactionAmountWrap: {
+  minWidth: s(70),
+
+  flexDirection: 'row',
+  alignItems: 'center',
+  justifyContent: 'flex-end',
+},
+
+transactionSign: {
+  color: '#13624F',
+
+  fontSize: fs(13, 11),
+  fontWeight: '800',
+
+  marginRight: s(3),
+},
+
+transactionCurrency: {
+  color: '#13624F',
+
+  fontSize: fs(14, 12),
+  fontWeight: '800',
+
+  marginRight: s(3),
+},
+
+transactionAmount: {
+  color: '#13624F',
+
+  fontSize: fs(13, 11),
+  fontWeight: '800',
+},
+
+
+
 });

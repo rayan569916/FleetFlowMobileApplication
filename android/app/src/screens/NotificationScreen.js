@@ -7,10 +7,12 @@ import {
   TouchableOpacity,
 } from 'react-native';
 import Icon from 'react-native-vector-icons/Ionicons';
+import { useTranslation } from 'react-i18next';
 import { COLORS, FONTS, SPACING, RADIUS } from '../constants/theme';
 import { NOTIFICATIONS, NOTIFICATION_ICONS } from '../constants/dummyData';
 
 const NotificationScreen = () => {
+  const { t } = useTranslation();
   const [notifications, setNotifications] = useState(NOTIFICATIONS);
 
   const getIcon = (type) => NOTIFICATION_ICONS[type] || NOTIFICATION_ICONS.update;
@@ -46,9 +48,9 @@ const NotificationScreen = () => {
     <View style={styles.container}>
       {/* Top Header Section */}
       <View style={styles.header}>
-        <Text style={styles.headerTitle}>Notifications</Text>
+        <Text style={styles.headerTitle}>{t('notifications.title')}</Text>
         <TouchableOpacity onPress={handleMarkAllRead}>
-          <Text style={styles.markReadText}>Mark all as read</Text>
+          <Text style={styles.markReadText}>{t('notifications.markAllRead')}</Text>
         </TouchableOpacity>
       </View>
 
@@ -61,7 +63,7 @@ const NotificationScreen = () => {
         ListEmptyComponent={
           <View style={styles.emptyContainer}>
             <Icon name="notifications-off-outline" size={80} color="#ccc" />
-            <Text style={styles.emptyText}>No new notifications</Text>
+            <Text style={styles.emptyText}>{t('notifications.emptyText')}</Text>
           </View>
         }
       />

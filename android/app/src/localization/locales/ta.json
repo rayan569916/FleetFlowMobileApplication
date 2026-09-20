@@ -1,0 +1,598 @@
+{
+  "common": {
+    "cancel": "ரத்து செய்",
+    "save": "சேமி",
+    "done": "முடிந்தது",
+    "close": "மூடு",
+    "continue": "தொடர",
+    "back": "பின்",
+    "next": "அடுத்து",
+    "search": "தேடு",
+    "searchPlaceholder": "தேடுக...",
+    "loading": "ஏற்றுகிறது",
+    "retry": "மீண்டும் முயற்சி",
+    "ok": "சரி",
+    "yes": "ஆம்",
+    "no": "இல்லை",
+    "error": "பிழை",
+    "success": "வெற்றி",
+    "comingSoonMessage": "இந்த அம்சம் விரைவில் வரும்.",
+    "networkError": "நெட்வொர்க் பிழை, மீண்டும் முயற்சி",
+    "unknown": "தெரியவில்லை"
+  },
+  "home": {
+    "currentLocation": "தற்போதைய இருப்பிடம்",
+    "selectLocation": "இருப்பிடம் தேர்வு",
+    "noLocationSelected": "இருப்பிடம் தேர்வு இல்லை",
+    "specialOffers": "சலுகைகள்",
+    "newUpdates": "புதுப்பிப்புகள்",
+    "ourServices": "சேவைகள்",
+    "trackShipment": "சரக்கு கண்காணிப்பு",
+    "needHelp": "உதவி தேவையா?",
+    "viewAll": "அனைத்தும்",
+    "allServices": "சேவைகள்",
+    "noActiveOffers": "செயலில் சலுகைகள் இல்லை.",
+    "connectionIssueTitle": "இணைப்பு சிக்கல்",
+    "connectionIssueMessage": "{{apiUrl}} இல் உள்ள சேவையகத்துடன் இணைக்க முடியவில்லை",
+    "guestGateMessage": "முகப்பு & சரக்கு சேவைகளுக்கு உள்நுழையவும்",
+    "brand": {
+      "captain": "CAPTAIN",
+      "cargo": "CARGO",
+      "tagline": "உங்கள் சரக்கு, எங்கள் முன்னுரிமை"
+    },
+    "quickActions": {
+      "offers": "சலுகைகள்",
+      "updates": "புதுப்பிப்புகள்",
+      "services": "சேவைகள்",
+      "track": "சரக்கு கண்காணிப்பு",
+      "support": "உதவி தேவையா?"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "சரக்கு கோரிக்கை",
+        "subtitle": "சரக்கை எளிதாக முன்பதிவு செய்யுங்கள்"
+      },
+      "myRequests": {
+        "title": "என் கோரிக்கைகள்",
+        "subtitle": "கோரிக்கை நிலை"
+      },
+      "payments": {
+        "title": "கொடுப்பனவுகள்",
+        "subtitle": "கொடுப்பனவுகள் நிர்வகிக்கவும்"
+      },
+      "ratesDetails": {
+        "title": "கட்டணங்கள்",
+        "subtitle": "முன்பதிவு நிலை காண்க"
+      }
+    },
+    "updateCard": {
+      "title": "புதுப்பிப்புகள்",
+      "description": "சலுகைகள், சேவை எச்சரிக்கைகள் & சரக்கு செய்திகள்."
+    }
+  },
+  "services": {
+    "cargoRequest": "சரக்கு கோரிக்கை",
+    "cargoPickup": "சரக்கு சேகரிப்பு",
+    "pickupRequest": "சேகரிப்பு கோரிக்கை",
+    "trackShipment": "சரக்கு கண்காணிப்பு",
+    "description": "சரக்கை எளிதாக முன்பதிவு செய்யுங்கள்",
+    "schedule": "சேகரிப்பை திட்டமிடுங்கள்",
+    "trackDescription": "சரக்கு கண்காணிப்பு",
+    "support": "நாங்கள் உதவ இங்கே உள்ளோம்"
+  },
+  "updates": {
+    "title": "புதுப்பிப்புகள்",
+    "description": "சலுகைகள், சேவை எச்சரிக்கைகள் & சரக்கு செய்திகள்."
+  },
+  "navigation": {
+    "home": "முகப்பு",
+    "requests": "கோரிக்கைகள்",
+    "shipments": "சரக்குகள்",
+    "notifications": "அறிவிப்புகள்",
+    "profile": "சுயவிவரம்",
+    "settings": "அமைப்புகள்",
+    "track": "டிராக்",
+    "myRequests": "என் கோரிக்கைகள்",
+    "enquiries": "விசாரணை"
+  },
+  "settings": {
+    "title": "அமைப்புகள்",
+    "language": "மொழி",
+    "selectLanguage": "மொழி தேர்வு",
+    "english": "ஆங்கிலம்",
+    "arabic": "அரபு",
+    "urdu": "உருது",
+    "hindi": "இந்தி"
+  },
+  "intro": {
+    "title": "தளவாடங்கள் & ஷிப்பிங்",
+    "titleAccent": "புதிய பரிமாணத்தில்.",
+    "subtitle": "உங்கள் வணிகத்திற்கான வேகமான, பாதுகாப்பான ஷிப்பிங்.",
+    "getStarted": "தொடங்கு",
+    "noAccount": "கணக்கு இல்லையா?",
+    "createOne": "கணக்கு உருவாக்கு"
+  },
+  "login": {
+    "welcomeBack": "மீண்டும் வரவேற்பு",
+    "loginToContinue": "தொடர உள்நுழையவும்",
+    "emailPlaceholder": "மின்னஞ்சல் / பயனர்பெயர்",
+    "passwordPlaceholder": "கடவுச்சொல்",
+    "rememberMe": "என்னை நினைவில் கொள்",
+    "forgotPassword": "கடவுச்சொல் மறந்ததா?",
+    "logIn": "உள்நுழை",
+    "or": "அல்லது",
+    "noAccount": "கணக்கு இல்லையா?",
+    "signUp": "பதிவு செய்",
+    "validation": {
+      "emailRequiredTitle": "உள்நுழைவு",
+      "emailRequiredMessage": "மின்னஞ்சல் உள்ளிடவும்.",
+      "passwordRequiredMessage": "கடவுச்சொல் உள்ளிடவும்.",
+      "invalidEmailMessage": "சரியான மின்னஞ்சல் உள்ளிடவும்."
+    },
+    "welcomeBackAlertTitle": "மீண்டும் வரவேற்கிறோம்!",
+    "loginFailedTitle": "உள்நுழைவு தோல்வி"
+  },
+  "signup": {
+    "createAccount": "கணக்கு உருவாக்கு",
+    "joinUs": "தொடர எங்களுடன் இணையுங்கள்",
+    "personalDetails": "தனிப்பட்ட விவரங்கள்",
+    "fullNamePlaceholder": "முழுப் பெயர்",
+    "emailPlaceholder": "மின்னஞ்சல்",
+    "phonePlaceholder": "தொலைபேசி",
+    "security": "பாதுகாப்பு",
+    "passwordPlaceholder": "கடவுச்சொல்",
+    "confirmPasswordPlaceholder": "கடவுச்சொல் உறுதிப்படுத்து",
+    "deliveryLocation": "விநியோக இடம்",
+    "tapToSetLocation": "இருப்பிடத்திற்கு தட்டவும்",
+    "locationSelected": "இருப்பிடம் தேர்வு",
+    "setYourLocation": "இருப்பிடம் அமை",
+    "createAccountButton": "கணக்கு உருவாக்கு",
+    "termsPrefix": "கணக்கை உருவாக்குவதன் மூலம் நீங்கள் எங்கள் ",
+    "termsOfService": "சேவை விதிமுறைகளை",
+    "termsAnd": " மற்றும் ",
+    "privacyPolicy": "தனியுரிமைக் கொள்கையை",
+    "alreadyHaveAccount": "கணக்கு உள்ளதா?",
+    "signIn": "உள்நுழை →",
+    "passwordStrength": {
+      "tooWeak": "மிகவும் பலவீனம்",
+      "weak": "பலவீனம்",
+      "fair": "மிதமானது",
+      "strong": "வலுவானது",
+      "veryStrong": "மிகவும் வலுவானது"
+    },
+    "validation": {
+      "nameMinLength": "குறைந்தது 2 எழுத்துகள்.",
+      "invalidEmail": "சரியான மின்னஞ்சல் உள்ளிடவும்.",
+      "invalidPhone": "சரியான தொலைபேசி உள்ளிடவும்.",
+      "weakPassword": "8+ எழுத்துகள், பெரிய எழுத்து, எண், குறியீடு.",
+      "passwordMismatch": "கடவுச்சொற்கள் பொருந்தவில்லை.",
+      "locationRequiredTitle": "இருப்பிடம் தேவை",
+      "locationRequiredMessage": "வரைபடத்தில் இருப்பிடம் தேர்வு."
+    },
+    "welcomeAboardTitle": "வரவேற்கிறோம்! 🎉",
+    "welcomeAboardMessage": "கணக்கு உருவாக்கப்பட்டது.",
+    "registrationFailedTitle": "பதிவு தோல்வி",
+    "networkErrorMessage": "நெட்வொர்க் பிழை, மீண்டும் முயற்சி",
+    "gotIt": "சரி",
+    "terms": {
+      "section1Title": "1. விதிமுறைகளை ஏற்றுக்கொள்வது",
+      "section1Body": "கணக்கை உருவாக்கி CargoApp-ஐ பயன்படுத்துவதன் மூலம், இந்த சேவை விதிமுறைகளுக்கு நீங்கள் கட்டுப்பட ஒப்புக்கொள்கிறீர்கள். நீங்கள் ஒப்புக்கொள்ளவில்லை என்றால், எங்கள் சேவைகளைப் பயன்படுத்த வேண்டாம்.",
+      "section2Title": "2. சேவையைப் பயன்படுத்துதல்",
+      "section2Body": "CargoApp சரக்கு ஏற்றுமதி மற்றும் போக்குவரத்தைக் கண்காணித்து நிர்வகிக்க ஒரு தளத்தை வழங்குகிறது. இந்த சேவையை சட்டபூர்வமான நோக்கங்களுக்காகவும், இந்த விதிமுறைகளுக்கு இணங்கவும் மட்டுமே பயன்படுத்த ஒப்புக்கொள்கிறீர்கள்.",
+      "section3Title": "3. கணக்குப் பொறுப்பு",
+      "section3Body": "உங்கள் கணக்கு உள்நுழைவு விவரங்களின் ரகசியத்தன்மையையும், உங்கள் கணக்கின் கீழ் நடைபெறும் அனைத்து செயல்பாடுகளையும் பாதுகாப்பது உங்கள் பொறுப்பு.",
+      "section4Title": "4. தடைசெய்யப்பட்ட செயல்பாடுகள்",
+      "section4Body": "தடைசெய்யப்பட்ட அல்லது சட்டவிரோதமான பொருட்களை அனுப்ப CargoApp-ஐ பயன்படுத்தக்கூடாது. மோசடி செய்யவோ அல்லது எங்கள் அமைப்புகளின் எந்தப் பகுதிக்கும் அங்கீகரிக்கப்படாத அணுகலைப் பெற முயற்சிக்கவோ கூடாது.",
+      "section5Title": "5. பொறுப்பின் வரம்பு",
+      "section5Body": "சேவையைப் பயன்படுத்துவதால் ஏற்படும் எந்தவொரு மறைமுக, தற்செயலான அல்லது தொடர்ச்சியான சேதங்களுக்கும் Captain Cargo பொறுப்பல்ல.",
+      "section6Title": "6. விதிமுறைகளில் மாற்றங்கள்",
+      "section6Body": "இந்த விதிமுறைகளை எந்த நேரத்திலும் புதுப்பிக்கும் உரிமையை நாங்கள் வைத்திருக்கிறோம். மாற்றங்களுக்குப் பிறகும் பயன்பாட்டைத் தொடர்வது புதிய விதிமுறைகளை ஏற்றுக்கொண்டதாகக் கருதப்படும்.",
+      "section7Title": "7. தொடர்பு",
+      "section7Body": "இந்த விதிமுறைகள் தொடர்பான கேள்விகளுக்கு எங்களைத் தொடர்பு கொள்ளவும் "
+    },
+    "privacy": {
+      "section1Title": "1. நாங்கள் சேகரிக்கும் தகவல்கள்",
+      "section1Body": "நீங்கள் நேரடியாக வழங்கும் பெயர், மின்னஞ்சல் முகவரி, தொலைபேசி எண் மற்றும் சேவையை இயக்கத் தேவையான சரக்கு தொடர்பான தரவுகளை நாங்கள் சேகரிக்கிறோம்.",
+      "section2Title": "2. உங்கள் தகவல்களை எவ்வாறு பயன்படுத்துகிறோம்",
+      "section2Body": "உங்கள் தகவல்கள் எங்கள் சேவைகளை வழங்கவும் மேம்படுத்தவும், உங்கள் சரக்குகள் தொடர்பான முக்கிய அறிவிப்புகளை அனுப்பவும், உங்கள் கணக்கின் பாதுகாப்பைப் பராமரிக்கவும் பயன்படுத்தப்படுகின்றன.",
+      "section3Title": "3. தரவுப் பகிர்வு",
+      "section3Body": "உங்கள் தனிப்பட்ட தகவல்களை நாங்கள் விற்பனை செய்வதில்லை. எங்கள் தளத்தை இயக்க உதவும் சேவை வழங்குநர்களுடன், கடுமையான ரகசியத்தன்மை ஒப்பந்தங்களின் கீழ் தரவைப் பகிரலாம்.",
+      "section4Title": "4. தரவு சேமிப்பு",
+      "section4Body": "உங்கள் கணக்கு செயலில் இருக்கும் வரை அல்லது சேவைகளை வழங்கத் தேவையான காலம் வரை உங்கள் தரவை நாங்கள் வைத்திருப்போம். உங்கள் கணக்கு மற்றும் அதனுடன் தொடர்புடைய தரவை எப்போது வேண்டுமானாலும் நீக்கக் கோரலாம்.",
+      "section5Title": "5. பாதுகாப்பு",
+      "section5Body": "அங்கீகரிக்கப்படாத அணுகல், வெளிப்படுத்தல் அல்லது இழப்பிலிருந்து உங்கள் தனிப்பட்ட தகவல்களைப் பாதுகாக்க தொழில்துறை தரநிலைகளுக்கு ஏற்ப பாதுகாப்பு நடவடிக்கைகளை நாங்கள் செயல்படுத்துகிறோம்.",
+      "section6Title": "6. தொடர்பு",
+      "section6Body": "தனியுரிமை தொடர்பான கேள்விகளுக்கு எங்களைத் தொடர்பு கொள்ளவும் "
+    }
+  },
+  "forgotPassword": {
+    "title": "கடவுச்சொல் மறந்ததா?",
+    "subtitle": "கணக்கிற்கு திரும்புவோம்",
+    "step1": {
+      "title": "கடவுச்சொல் மீட்டமை",
+      "description": "மின்னஞ்சல் உள்ளிடுங்கள்; டோக்கன் அனுப்புவோம்.",
+      "accountEmail": "கணக்கு மின்னஞ்சல்",
+      "emailPlaceholder": "மின்னஞ்சல்",
+      "infoText": "6 எழுத்து டோக்கன் அனுப்பப்படும்; 15 நிமிடங்களில் காலாவதி.",
+      "sendButton": "டோக்கன் அனுப்பவும்"
+    },
+    "step2": {
+      "title": "புதிய கடவுச்சொல்",
+      "description": "டோக்கன் உள்ளிட்டு புதிய கடவுச்சொல் தேர்வு.",
+      "tokenSentTo": "{{email}} க்கு டோக்கன் அனுப்பப்பட்டது",
+      "resetToken": "மீட்டமைப்பு டோக்கன்",
+      "tokenPlaceholder": "டோக்கன் உள்ளிடவும்",
+      "newPassword": "புதிய கடவுச்சொல்",
+      "newPasswordPlaceholder": "புதிய கடவுச்சொல்",
+      "confirmPassword": "கடவுச்சொல் உறுதிப்படுத்து",
+      "confirmPasswordPlaceholder": "புதிய கடவுச்சொல் உறுதிப்படுத்து",
+      "updateButton": "கடவுச்சொல் புதுப்பி"
+    },
+    "steps": {
+      "email": "மின்னஞ்சல்",
+      "newPassword": "புதிய கடவுச்சொல்"
+    },
+    "rules": {
+      "minLength": "8+ எழுத்துகள்",
+      "uppercase": "ஒரு பெரிய எழுத்து",
+      "number": "ஒரு எண் (0-9)",
+      "specialChar": "ஒரு குறியீடு"
+    },
+    "rememberPassword": "கடவுச்சொல் நினைவிலா?",
+    "signIn": "உள்நுழை →",
+    "passwordStrength": {
+      "tooWeak": "மிகவும் பலவீனம்",
+      "weak": "பலவீனம்",
+      "fair": "மிதமானது",
+      "strong": "வலுவானது",
+      "veryStrong": "மிகவும் வலுவானது"
+    },
+    "alerts": {
+      "emailRequiredTitle": "மின்னஞ்சல் தேவை",
+      "emailRequiredMessage": "கணக்கு மின்னஞ்சல் உள்ளிடவும்.",
+      "tokenSentTitle": "டோக்கன் அனுப்பப்பட்டது ✓",
+      "tokenSentMessage": "6 எழுத்து டோக்கனுக்கு மின்னஞ்சலைப் பாருங்கள்.",
+      "unableToSendTitle": "டோக்கன் அனுப்ப முடியவில்லை",
+      "unableToSendMessage": "டோக்கன் அனுப்ப முடியவில்லை.",
+      "missingInfoTitle": "தகவல் இல்லை",
+      "missingInfoMessage": "அனைத்து புலங்களையும் நிரப்பவும்.",
+      "weakPasswordTitle": "பலவீன கடவுச்சொல்",
+      "weakPasswordMessage": "8+ எழுத்துகள், பெரிய எழுத்து, எண், குறியீடு.",
+      "mismatchTitle": "கடவுச்சொற்கள் பொருந்தவில்லை",
+      "mismatchMessage": "கடவுச்சொற்கள் பொருந்தவில்லை.",
+      "updatedTitle": "கடவுச்சொல் புதுப்பிப்பு ✓",
+      "updatedMessage": "கடவுச்சொல் மீட்டமைக்கப்பட்டது.",
+      "resetFailedTitle": "மீட்டமைப்பு தோல்வி",
+      "resetFailedMessage": "கடவுச்சொல் மீட்டமைக்க முடியவில்லை."
+    }
+  },
+  "profile": {
+    "guestGateMessage": "சுயவிவரம் & கணக்கு அமைப்புகளுக்கு உள்நுழை",
+    "user": "பயனர்",
+    "notAvailable": "கிடைக்கவில்லை",
+    "notSet": "அமைக்கப்படவில்லை",
+    "customer": "வாடிக்கையாளர்",
+    "editProfile": "சுயவிவரம் திருத்து",
+    "profilePhoto": "சுயவிவரப் படம்",
+    "logOut": "வெளியேறு",
+    "stats": {
+      "totalShipments": "மொத்த சரக்குகள்",
+      "inTransit": "போக்குவரத்தில்",
+      "delivered": "வழங்கப்பட்டது",
+      "pending": "நிலுவையில்"
+    },
+    "menu": {
+      "myProfile": {
+        "title": "எனது சுயவிவரம்",
+        "subtitle": "தனிப்பட்ட விவரங்கள் காண்க / புதுப்பி"
+      },
+      "addressBook": {
+        "title": "முகவரிகள்",
+        "subtitle": "சேமித்த முகவரிகள்"
+      },
+      "language": {
+        "title": "மொழி",
+        "subtitle": "விருப்ப மொழி தேர்வு"
+      },
+      "support": {
+        "title": "உதவி & ஆதரவு",
+        "subtitle": "தேவைப்பட்டால் உதவி"
+      }
+    },
+    "errors": {
+      "loadFailedTitle": "பிழை",
+      "loadFailedMessage": "சுயவிவரம் ஏற்றவில்லை. மீண்டும் முயற்சி."
+    }
+  },
+  "editProfile": {
+    "title": "சுயவிவரம் திருத்து",
+    "subtitle": "தனிப்பட்ட தகவல் நிர்வகி",
+    "user": "பயனர்",
+    "roleBadge": "Captain Cargo பயனர்",
+    "fullName": "முழுப் பெயர்",
+    "fullNamePlaceholder": "முழுப் பெயர்",
+    "phoneNumber": "தொலைபேசி",
+    "phoneNumberPlaceholder": "தொலைபேசி",
+    "address": "முகவரி",
+    "addressPlaceholder": "முகவரி உள்ளிடவும்",
+    "yourLocation": "உங்கள் இருப்பிடம்",
+    "tapToChangeLocation": "இருப்பிடம் மாற்ற தட்டவும்",
+    "locationSelected": "இருப்பிடம் தேர்வு",
+    "saveChanges": "மாற்றங்களைச் சேமி",
+    "decorationTop": "உங்கள் சரக்கு",
+    "decorationBottom": "எங்கள் முன்னுரிமை",
+    "nav": {
+      "home": "முகப்பு",
+      "enquiries": "விசாரணை",
+      "track": "டிராக்",
+      "profile": "சுயவிவரம்"
+    },
+    "errors": {
+      "requiredTitle": "பிழை",
+      "requiredMessage": "பெயர் & தொலைபேசி அவசியம்",
+      "updateSuccessTitle": "வெற்றி",
+      "updateSuccessMessage": "சுயவிவரம் புதுப்பிக்கப்பட்டது",
+      "updateFailedTitle": "பிழை",
+      "updateFailedMessage": "சுயவிவரம் புதுப்பிக்க முடியவில்லை"
+    }
+  },
+  "history": {
+    "title": "சரக்கு வரலாறு",
+    "searchPlaceholder": "Tracking ID மூலம் தேடவும்...",
+    "totalCost": "மொத்த செலவு:",
+    "emptyText": "சரக்கு வரலாறு இல்லை."
+  },
+  "notifications": {
+    "title": "அறிவிப்புகள்",
+    "markAllRead": "அனைத்தையும் படித்ததாகக் குறி",
+    "emptyText": "புதிய அறிவிப்புகள் இல்லை"
+  },
+  "mapPicker": {
+    "screenTitle": "இருப்பிடம் தேர்வு",
+    "tapHint": "பின் வைக்க வரைபடத்தில் தட்டவும்",
+    "selectedLocation": "தேர்ந்த இடம்",
+    "noLocationSelected": "இருப்பிடம் தேர்வு இல்லை",
+    "tapAnywhereHint": "இடம் தேர்வுக்கு வரைபடத்தில் தட்டவும்",
+    "confirmLocation": "இடம் உறுதிப்படுத்து",
+    "alerts": {
+      "selectionRequiredTitle": "தேர்வு தேவை",
+      "selectionRequiredMessage": "முதலில் வரைபடத்தில் இடம் தேர்வு.",
+      "updatedTitle": "இடம் புதுப்பிக்கப்பட்டது",
+      "updatedMessage": "முகவரி சேமிக்கப்பட்டது!",
+      "updateFailedTitle": "புதுப்பிப்பு தோல்வி",
+      "updateFailedMessage": "இடம் புதுப்பிக்கவில்லை. மீண்டும் முயற்சி."
+    }
+  },
+  "myRequests": {
+    "title": "எனது ",
+    "titleAccent": "கோரிக்கைகள்",
+    "subtitle": "சரக்கு கோரிக்கைகள் காண்க / நிர்வகி",
+    "yourCargoRequests": "உங்கள் சரக்கு கோரிக்கைகள்",
+    "requestsSubmitted_one": "{{count}} கோரிக்கை சமர்ப்பிக்கப்பட்டது",
+    "requestsSubmitted_other": "{{count}} கோரிக்கைகள் சமர்ப்பிக்கப்பட்டன",
+    "cargoRequest": "சரக்கு கோரிக்கை",
+    "dateUnavailable": "தேதி இல்லை",
+    "pickup": "சேகரிப்பு",
+    "dropoff": "இறக்குமிடம்",
+    "pickupAddressUnavailable": "சேகரிப்பு முகவரி இல்லை",
+    "dropoffAddressUnavailable": "இறக்குமிட முகவரி இல்லை",
+    "cargoDescription": "சரக்கு விவரம்",
+    "noCargoDescription": "விவரம் இல்லை",
+    "invoice": "விலைப்பட்டியல்",
+    "noInvoice": "விலைப்பட்டியல் இல்லை",
+    "paymentStatus": "கொடுப்பனவு நிலை",
+    "walletDiscount": "வாலட் தள்ளுபடி",
+    "totalAmount": "மொத்தம்",
+    "payNow": "இப்போது செலுத்து",
+    "loadingRequests": "கோரிக்கைகள் ஏற்றுகிறது...",
+    "noRequestsYet": "இன்னும் கோரிக்கைகள் இல்லை",
+    "noRequestsDescription": "இன்னும் சரக்கு கோரிக்கை இல்லை.",
+    "createRequest": "கோரிக்கை உருவாக்கு",
+    "errors": {
+      "loadFailedTitle": "பிழை",
+      "loadFailedMessage": "சரக்கு கோரிக்கைகள் ஏற்றவில்லை"
+    }
+  },
+  "payment": {
+    "paymentSummary": "கொடுப்பனவு சுருக்கம்",
+    "selectPayment": "கொடுப்பனவு தேர்வு",
+    "noRequestSelectedTitle": "நிலுவை கொடுப்பனவு இல்லை",
+    "noRequestSelectedDescription": "தொடர கோரிக்கை தேர்வு செய்யவும்.",
+    "manageMyRequests": "என் கோரிக்கைகள்",
+    "invoiceSummary": "விலைப்பட்டியல் சுருக்கம்",
+    "invoiceNumber": "விலைப்பட்டியல் எண்",
+    "amountDue": "செலுத்த வேண்டியது",
+    "walletApplied": "வாலட் பயன்பாடு",
+    "payableNow": "இப்போது செலுத்த வேண்டியது",
+    "useWalletBalance": "வாலட் இருப்பைப் பயன்படுத்து",
+    "available": "கிடைக்கும்: ريال {{amount}}",
+    "useMax": "அதிகபட்சம்",
+    "paymentMethod": "கொடுப்பனவு முறை",
+    "methods": {
+      "directCash": "நேரடி பணம்",
+      "swipe": "ஸ்வைப்",
+      "directBankTransfer": "வங்கி பரிமாற்றம்"
+    },
+    "scanAndTransfer": "ஸ்கேன் & பரிமாற்றம்",
+    "scanViaBankingApp": "வங்கி ஆப்பில் ஸ்கேன்",
+    "bankName": "வங்கி",
+    "bankNameValue": "Alrajhi Bank",
+    "accountNo": "கணக்கு எண்",
+    "iban": "IBAN",
+    "bankTransferWarning": "தொகை பரிமாற்றத்திற்குப் பின் உறுதிப்படுத்து.",
+    "confirmSelection": "தேர்வை உறுதிப்படுத்து",
+    "confirmTransferred": "தொகை பரிமாற்றம் செய்தேன்",
+    "alerts": {
+      "selectionRequiredTitle": "தேர்வு தேவை",
+      "selectionRequiredMessage": "கொடுப்பனவு முறை தேர்வு செய்யவும்.",
+      "processedTitle": "கொடுப்பனவு முடிந்தது",
+      "cashSwipeMessage": "{{method}} தேர்வு. ஓட்டுநரிடம் பணம் செலுத்தவும்.",
+      "bankTransferMessage": "பரிமாற்ற அறிவிப்பு கிடைத்தது. வங்கி ஒப்புதல் நிலுவை.",
+      "failedTitle": "கொடுப்பனவு தோல்வி",
+      "failedMessage": "கொடுப்பனவை செயல்படுத்த முடியவில்லை"
+    }
+  },
+  "rates": {
+    "unknownCountry": "தெரியாத நாடு",
+    "air": "விமானம்",
+    "sea": "கடல்",
+    "perKg": "ஒரு கிலோ",
+    "headerTitle": "ஷிப்பிங் கட்டணங்கள்",
+    "headerSubtitle": "சமீபத்திய சரக்கு கட்டணங்கள்",
+    "searchPlaceholder": "நாடு தேடவும்...",
+    "loadingRates": "கட்டணங்கள் ஏற்றுகிறது...",
+    "noRatesFound": "கட்டணங்கள் இல்லை",
+    "noRatesDescription": "இந்த தேடலுக்கு கட்டணங்கள் இல்லை.",
+    "footerNote": "விலையில் எரிபொருள் கட்டணம்/வரி இருக்கலாம்."
+  },
+  "support": {
+    "guestGateMessage": "வாடிக்கையாளர் ஆதரவுக்கு உள்நுழை",
+    "helpTitlePrefix": "நாங்கள் எப்படி ",
+    "helpTitleAccent": "உதவலாம்?",
+    "helpSubtitle": "எங்கள் குழு 24/7 கிடைக்கிறது.",
+    "callUs": "அழைக்கவும்",
+    "emailUs": "மின்னஞ்சல்",
+    "chatOnWhatsapp": "WhatsApp அரட்டை",
+    "mainOffice": "தலைமை அலுவலகம்",
+    "officeAddress": "Khalidiya Tower 4, Floor 16, Riyadh, Saudi Arabia",
+    "emailSubject": "ஆதரவு கோரிக்கை",
+    "whatsappGreeting": "வணக்கம்",
+    "faq": {
+      "tracking": {
+        "question": "சரக்கை எப்படி கண்காணிப்பது?",
+        "answer": "'Tracking'ல் Tracking ID உள்ளிடவும்."
+      },
+      "prohibitedItems": {
+        "question": "தடைசெய்யப்பட்ட பொருட்கள்?",
+        "answer": "எரியக்கூடிய திரவங்கள், வெடிபொருட்கள் & சட்டவிரோத பொருட்கள் தடை."
+      },
+      "rateCalculation": {
+        "question": "ஷிப்பிங் கட்டணம் எப்படி கணக்கிடப்படுகிறது?",
+        "answer": "உண்மை அல்லது கன அளவு எடையில் அதிகமானதன் அடிப்படையில்."
+      }
+    }
+  },
+  "tracking": {
+    "guestGateMessage": "சரக்கு கண்காணிப்புக்கு உள்நுழை",
+    "filters": {
+      "all": "அனைத்து சரக்குகள்",
+      "processing": "செயலாக்கம்",
+      "invoiceCreated": "விலைப்பட்டியல் உருவாக்கப்பட்டது",
+      "completed": "நிறைவடைந்தது",
+      "pending": "நிலுவையில்",
+      "accepted": "ஏற்றுக்கொள்ளப்பட்டது",
+      "canceled": "ரத்து"
+    },
+    "titlePrefix": "எனது ",
+    "titleAccent": "சரக்குகள்",
+    "subtitle": "கண்காணிக்க சரக்கு தேர்வு",
+    "searchPlaceholder": "சரக்கு, வழித்தடம் அல்லது இலக்கு தேடவும்...",
+    "shipment": "சரக்கு",
+    "noInvoice": "விலைப்பட்டியல் இல்லை",
+    "pickupAddressUnavailable": "சேகரிப்பு முகவரி இல்லை",
+    "dropoffAddressUnavailable": "இறக்குமிட முகவரி இல்லை",
+    "trackCargo": "சரக்கு கண்காணிப்பு",
+    "noShipmentsTitle": "கண்காணிக்க சரக்கு இல்லை",
+    "noShipmentsDescription": "வடிகட்டி மாற்றவும் அல்லது சரக்கு கோரிக்கை உருவாக்கவும்.",
+    "detailsTitle": "கண்காணிப்பு விவரங்கள்",
+    "detailsSubtitle": "#{{id}} சரக்கு முன்னேற்றம்",
+    "updatedSuccessfully": "புதுப்பிக்கப்பட்டது",
+    "pendingStep": "நிலுவை படி",
+    "timeline": {
+      "orderPlaced": "ஆர்டர்",
+      "processingAtHub": "மைய செயலாக்கம்",
+      "inTransit": "போக்குவரத்தில்",
+      "delivered": "வழங்கப்பட்டது",
+      "pending": "நிலுவையில்"
+    }
+  },
+  "wallet": {
+    "myWallet": "என் வாலட்",
+    "totalBalance": "மொத்த இருப்பு",
+    "availableBalance": "கிடைக்கும் இருப்பு",
+    "lockedBalance": "பூட்டிய இருப்பு",
+    "cardLinked": "அட்டை இணைப்பு",
+    "yes": "ஆம்",
+    "actions": {
+      "topUp": "டாப் அப்",
+      "send": "அனுப்பவும்",
+      "history": "வரலாறு",
+      "more": "மேலும்"
+    },
+    "recentTransactions": "சமீபத்திய பரிவர்த்தனைகள்",
+    "viewAll": "அனைத்தும்",
+    "user": "பயனர்",
+    "sampleTransactions": {
+      "topUp": "வாலட் டாப் அப்",
+      "sentTo": "அனுப்பப்பட்டது",
+      "bookingPayment": "சரக்கு முன்பதிவு",
+      "refund": "பணத்திருப்பம்"
+    }
+  },
+  "requestCargo": {
+    "headerTitle": "புதிய சரக்கு கோரிக்கை",
+    "headerSubtitle": "நம்பிக்கையுடன் சரக்கு அனுப்புங்கள்",
+    "shipmentDetails": "சரக்கு விவரங்கள்",
+    "shipmentDetailsSubtitle": "சேகரிப்பு, இலக்கு & சரக்கு தகவல் சேர்க்கவும்",
+    "shipmentDetailsSubtext": "புதிய கோரிக்கைக்கு.",
+    "route": "வழித்தடம்",
+    "pickupLocation": "சேகரிப்பு இடம்",
+    "selectPickupFromMap": "வரைபடத்தில் சேகரிப்பு இடம் தேர்வு",
+    "dropoffLocation": "இறக்குமிட இடம்",
+    "selectDropoffFromMap": "வரைபடத்தில் இறக்குமிடம் தேர்வு",
+    "cargoDetails": "சரக்கு விவரங்கள்",
+    "cargoDescriptionPlaceholder": "சரக்கு விளக்கம் *",
+    "weight": "எடை",
+    "weightPlaceholder": "எடை உள்ளிடவும்",
+    "weightUnit": "கிலோ",
+    "packages": "பொதிகள்",
+    "numberOfPackages": "பொதிகள் எண்ணிக்கை",
+    "submitRequest": "கோரிக்கை சமர்ப்பி",
+    "nav": {
+      "home": "முகப்பு",
+      "enquiries": "விசாரணை",
+      "track": "டிராக்",
+      "profile": "சுயவிவரம்"
+    },
+    "modal": {
+      "confirmPickup": "சேகரிப்பு உறுதிப்படுத்து",
+      "description": "இயல்புநிலை சேகரிப்பு இடம் பயன்படுத்தப்படும்; தேவைப்பட்டால் மாற்றவும்.",
+      "pickupAddress": "சேகரிப்பு முகவரி",
+      "loadingSavedAddress": "சேமித்த முகவரி ஏற்றுகிறது...",
+      "changeLocation": "இடம் மாற்று",
+      "confirmAndContinue": "உறுதிப்படுத்து & தொடர"
+    },
+    "loadingLocation": "இருப்பிடம் ஏற்றுகிறது...",
+    "alerts": {
+      "incompleteTitle": "படிவம் முழுமையில்லை",
+      "incompleteMessage": "சேகரிப்பு, இறக்குமிடம் & விவரம் அவசியம்",
+      "sentTitle": "கோரிக்கை அனுப்பப்பட்டது",
+      "sentMessage": "போக்குவரத்து கோரிக்கை சமர்ப்பிக்கப்பட்டது.",
+      "failedTitle": "சமர்ப்பிப்பு தோல்வி",
+      "failedMessage": "கோரிக்கை சமர்ப்பிக்க முடியவில்லை"
+    }
+  },
+  "guestGate": {
+    "title": "உள்நுழைவு தேவை",
+    "message": "இந்தப் பகுதிக்கு உள்நுழை",
+    "login": "உள்நுழைவு",
+    "noAccount": "கணக்கு இல்லையா? ",
+    "createOne": "கணக்கு உருவாக்கு"
+  },
+  "mapView": {
+    "searchPlaceholder": "இருப்பிடம் தேடவும்",
+    "missingApiKey": ".envல் GOOGLE_PLACES_API_KEY இல்லை",
+    "selectedLocation": "தேர்ந்த இடம்"
+  },
+  "alert": {
+    "defaultConfirm": "சரி"
+  },
+  "statuses": {
+    "pending": "நிலுவையில்",
+    "processing": "செயலாக்கம்",
+    "accepted": "ஏற்றுக்கொள்ளப்பட்டது",
+    "invoiceCreated": "விலைப்பட்டியல் உருவாக்கப்பட்டது",
+    "completed": "நிறைவடைந்தது",
+    "canceled": "ரத்து"
+  }
+}

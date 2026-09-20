@@ -1,0 +1,598 @@
+{
+  "common": {
+    "cancel": "Kansela",
+    "save": "I-save",
+    "done": "Tapos",
+    "close": "Isara",
+    "continue": "Ituloy",
+    "back": "Balik",
+    "next": "Next",
+    "search": "Search",
+    "searchPlaceholder": "Search...",
+    "loading": "Naglo-load",
+    "retry": "Subukan muli",
+    "ok": "OK",
+    "yes": "Oo",
+    "no": "Hindi",
+    "error": "Error",
+    "success": "Tagumpay",
+    "comingSoonMessage": "Feature na ito ay paparating.",
+    "networkError": "Network error, subukan muli",
+    "unknown": "Hindi alam"
+  },
+  "home": {
+    "currentLocation": "Kasalukuyang Lokasyon",
+    "selectLocation": "Piliin ang Lokasyon",
+    "noLocationSelected": "Walang Lokasyon",
+    "specialOffers": "Mga Alok",
+    "newUpdates": "Mga Update",
+    "ourServices": "Mga Serbisyo",
+    "trackShipment": "Track Shipment",
+    "needHelp": "Kailangan ng Tulong?",
+    "viewAll": "Tingnan Lahat",
+    "allServices": "Lahat ng Serbisyo",
+    "noActiveOffers": "Walang aktibong alok.",
+    "connectionIssueTitle": "Problema sa Koneksyon",
+    "connectionIssueMessage": "Hindi makakonekta sa server.",
+    "guestGateMessage": "Login para sa home at cargo services",
+    "brand": {
+      "captain": "CAPTAIN",
+      "cargo": "CARGO",
+      "tagline": "IYONG CARGO, AMING PRAYORIDAD"
+    },
+    "quickActions": {
+      "offers": "Mga Alok",
+      "updates": "Mga Update",
+      "services": "Mga Serbisyo",
+      "track": "Track Shipment",
+      "support": "Kailangan ng Tulong?"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "Cargo Request",
+        "subtitle": "Madaling cargo booking"
+      },
+      "myRequests": {
+        "title": "My Requests",
+        "subtitle": "Request Status"
+      },
+      "payments": {
+        "title": "Bayad",
+        "subtitle": "Pamahalaan ang bayad"
+      },
+      "ratesDetails": {
+        "title": "Rate Details",
+        "subtitle": "Booking status"
+      }
+    },
+    "updateCard": {
+      "title": "Mga Update",
+      "description": "Mga alok, alert, at shipment news."
+    }
+  },
+  "services": {
+    "cargoRequest": "Cargo Request",
+    "cargoPickup": "Cargo Pickup",
+    "pickupRequest": "Pickup Request",
+    "trackShipment": "Track Shipment",
+    "description": "Madaling cargo booking",
+    "schedule": "I-schedule ang pickup",
+    "trackDescription": "I-track ang shipment",
+    "support": "Nandito kami para tumulong"
+  },
+  "updates": {
+    "title": "Mga Update",
+    "description": "Mga alok, alert, at shipment news."
+  },
+  "navigation": {
+    "home": "Home",
+    "requests": "Requests",
+    "shipments": "Shipments",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "settings": "Settings",
+    "track": "Track",
+    "myRequests": "My Requests",
+    "enquiries": "Enquiries"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Wika",
+    "selectLanguage": "Piliin ang Wika",
+    "english": "English",
+    "arabic": "Arabic",
+    "urdu": "Urdu",
+    "hindi": "Hindi"
+  },
+  "intro": {
+    "title": "Logistics at Shipping",
+    "titleAccent": "Redesigned.",
+    "subtitle": "Mabilis, ligtas na shipping para sa negosyo.",
+    "getStarted": "Magsimula",
+    "noAccount": "Wala pang account?",
+    "createOne": "Gumawa ng Account"
+  },
+  "login": {
+    "welcomeBack": "Maligayang Balik",
+    "loginToContinue": "Login para magpatuloy",
+    "emailPlaceholder": "Email / Username",
+    "passwordPlaceholder": "Password",
+    "rememberMe": "Tandaan ako",
+    "forgotPassword": "Nakalimutan ang Password?",
+    "logIn": "Login",
+    "or": "O",
+    "noAccount": "Wala ka pang account?",
+    "signUp": "Sign Up",
+    "validation": {
+      "emailRequiredTitle": "Login",
+      "emailRequiredMessage": "Ilagay ang email.",
+      "passwordRequiredMessage": "Ilagay ang password.",
+      "invalidEmailMessage": "Ilagay ang tamang email."
+    },
+    "welcomeBackAlertTitle": "Maligayang balik!",
+    "loginFailedTitle": "Login Failed"
+  },
+  "signup": {
+    "createAccount": "Gumawa ng Account",
+    "joinUs": "Sumali para magpatuloy",
+    "personalDetails": "Personal na Detalye",
+    "fullNamePlaceholder": "Buong Pangalan",
+    "emailPlaceholder": "Email",
+    "phonePlaceholder": "Phone",
+    "security": "Security",
+    "passwordPlaceholder": "Password",
+    "confirmPasswordPlaceholder": "Kumpirmahin ang Password",
+    "deliveryLocation": "Delivery Location",
+    "tapToSetLocation": "I-tap para itakda ang lokasyon",
+    "locationSelected": "Lokasyon napili",
+    "setYourLocation": "Itakda ang lokasyon",
+    "createAccountButton": "Gumawa ng Account",
+    "termsPrefix": "Sa paggawa ng account, sumasang-ayon ka sa ",
+    "termsOfService": "Terms of Service",
+    "termsAnd": " at ",
+    "privacyPolicy": "Privacy Policy",
+    "alreadyHaveAccount": "May account na?",
+    "signIn": "Sign In →",
+    "passwordStrength": {
+      "tooWeak": "Napakahina",
+      "weak": "Mahina",
+      "fair": "Katamtaman",
+      "strong": "Malakas",
+      "veryStrong": "Napakalakas"
+    },
+    "validation": {
+      "nameMinLength": "Hindi bababa sa 2 character.",
+      "invalidEmail": "Ilagay ang tamang email.",
+      "invalidPhone": "Ilagay ang tamang phone.",
+      "weakPassword": "8+ chars, uppercase, number, symbol.",
+      "passwordMismatch": "Magkaiba ang password.",
+      "locationRequiredTitle": "Lokasyon Required",
+      "locationRequiredMessage": "Piliin ang lokasyon sa mapa."
+    },
+    "welcomeAboardTitle": "Maligayang Pagdating! 🎉",
+    "welcomeAboardMessage": "Account created.",
+    "registrationFailedTitle": "Registration Failed",
+    "networkErrorMessage": "Network error, subukan muli.",
+    "gotIt": "OK",
+    "terms": {
+      "section1Title": "1. Pagtanggap sa Mga Tuntunin",
+      "section1Body": "Sa paggawa ng account at paggamit ng CargoApp, sumasang-ayon kang sumunod sa Terms of Service na ito. Kung hindi ka sumasang-ayon, mangyaring huwag gamitin ang aming mga serbisyo.",
+      "section2Title": "2. Paggamit ng Serbisyo",
+      "section2Body": "Nagbibigay ang CargoApp ng platform para sa pagsubaybay at pamamahala ng mga cargo shipment. Sumasang-ayon kang gamitin ang serbisyong ito para lamang sa mga legal na layunin at alinsunod sa mga tuntuning ito.",
+      "section3Title": "3. Responsibilidad sa Account",
+      "section3Body": "Responsibilidad mong panatilihing kumpidensyal ang iyong account credentials at ang lahat ng aktibidad na nagaganap sa ilalim ng iyong account.",
+      "section4Title": "4. Mga Ipinagbabawal na Aktibidad",
+      "section4Body": "Hindi mo maaaring gamitin ang CargoApp upang magpadala ng ipinagbabawal o ilegal na mga produkto, gumawa ng panloloko, o subukang makakuha ng hindi awtorisadong access sa anumang bahagi ng aming mga system.",
+      "section5Title": "5. Limitasyon ng Pananagutan",
+      "section5Body": "Hindi mananagot ang Captain Cargo para sa anumang indirect, incidental, o consequential damages na nagmumula sa paggamit mo ng serbisyo.",
+      "section6Title": "6. Mga Pagbabago sa Mga Tuntunin",
+      "section6Body": "Nakalaan sa amin ang karapatang i-update ang mga tuntuning ito anumang oras. Ang patuloy na paggamit ng app pagkatapos ng mga pagbabago ay nangangahulugang tinatanggap mo ang mga bagong tuntunin.",
+      "section7Title": "7. Pakikipag-ugnayan",
+      "section7Body": "Para sa mga tanong tungkol sa mga tuntuning ito, makipag-ugnayan sa amin sa "
+    },
+    "privacy": {
+      "section1Title": "1. Impormasyong Kinokolekta Namin",
+      "section1Body": "Kinokolekta namin ang impormasyong direktang ibinibigay mo: pangalan, email address, numero ng telepono, at data na nauugnay sa shipment na kinakailangan upang mapatakbo ang serbisyo.",
+      "section2Title": "2. Paano Namin Ginagamit ang Iyong Impormasyon",
+      "section2Body": "Ginagamit ang iyong impormasyon upang maibigay at mapabuti ang aming mga serbisyo, magpadala ng mahahalagang notification tungkol sa iyong mga shipment, at mapanatili ang seguridad ng iyong account.",
+      "section3Title": "3. Pagbabahagi ng Data",
+      "section3Body": "Hindi namin ibinebenta ang iyong personal na impormasyon. Maaari kaming magbahagi ng data sa mga service provider na tumutulong sa pagpapatakbo ng aming platform, sa ilalim ng mahigpit na confidentiality agreements.",
+      "section4Title": "4. Pagpapanatili ng Data",
+      "section4Body": "Pinapanatili namin ang iyong data hangga't aktibo ang iyong account o hangga't kinakailangan upang maibigay ang mga serbisyo. Maaari kang humiling na tanggalin ang iyong account at kaugnay na data anumang oras.",
+      "section5Title": "5. Security",
+      "section5Body": "Gumagamit kami ng mga security measure na naaayon sa industry standards upang protektahan ang iyong personal na impormasyon laban sa hindi awtorisadong access, disclosure, o pagkawala.",
+      "section6Title": "6. Pakikipag-ugnayan",
+      "section6Body": "Para sa mga katanungan tungkol sa privacy, makipag-ugnayan sa amin sa "
+    }
+  },
+  "forgotPassword": {
+    "title": "Nakalimutan ang Password?",
+    "subtitle": "Tulungan ka naming makabalik",
+    "step1": {
+      "title": "I-reset ang Iyong Password",
+      "description": "Ilagay ang iyong email at magpapadala kami ng secure reset token.",
+      "accountEmail": "EMAIL NG ACCOUNT",
+      "emailPlaceholder": "Email",
+      "infoText": "Magpapadala kami ng 6-character reset token sa iyong email. Mag-e-expire ang token pagkatapos ng 15 minuto.",
+      "sendButton": "Ipadala ang Reset Token"
+    },
+    "step2": {
+      "title": "Gumawa ng Bagong Password",
+      "description": "Ilagay ang token mula sa iyong email at pumili ng bagong password.",
+      "tokenSentTo": "Ipinadala ang token sa {{email}}",
+      "resetToken": "RESET TOKEN",
+      "tokenPlaceholder": "Ilagay ang reset token",
+      "newPassword": "BAGONG PASSWORD",
+      "newPasswordPlaceholder": "Bagong Password",
+      "confirmPassword": "KUMPIRMAHIN ANG PASSWORD",
+      "confirmPasswordPlaceholder": "Kumpirmahin ang Bagong Password",
+      "updateButton": "I-update ang Password"
+    },
+    "steps": {
+      "email": "Email",
+      "newPassword": "Bagong Password"
+    },
+    "rules": {
+      "minLength": "Hindi bababa sa 8 character",
+      "uppercase": "Isang uppercase na letra",
+      "number": "Isang numero (0-9)",
+      "specialChar": "Isang espesyal na character"
+    },
+    "rememberPassword": "Naaalala mo ang iyong password?",
+    "signIn": "Sign In →",
+    "passwordStrength": {
+      "tooWeak": "Napakahina",
+      "weak": "Mahina",
+      "fair": "Katamtaman",
+      "strong": "Malakas",
+      "veryStrong": "Napakalakas"
+    },
+    "alerts": {
+      "emailRequiredTitle": "Email Required",
+      "emailRequiredMessage": "Ilagay ang account email.",
+      "tokenSentTitle": "Token Sent ✓",
+      "tokenSentMessage": "Check email para sa 6-character token.",
+      "unableToSendTitle": "Token Failed",
+      "unableToSendMessage": "Hindi maipadala ang token.",
+      "missingInfoTitle": "Kulang ang Info",
+      "missingInfoMessage": "Kumpletuhin ang fields.",
+      "weakPasswordTitle": "Mahinang Password",
+      "weakPasswordMessage": "8+ chars, uppercase, number, symbol.",
+      "mismatchTitle": "Magkaiba ang Password",
+      "mismatchMessage": "Magkaiba ang passwords.",
+      "updatedTitle": "Password Updated ✓",
+      "updatedMessage": "Password reset na.",
+      "resetFailedTitle": "Reset Failed",
+      "resetFailedMessage": "Hindi ma-reset ang password."
+    }
+  },
+  "profile": {
+    "guestGateMessage": "Login upang ma-access ang iyong profile at account settings",
+    "user": "User",
+    "notAvailable": "N/A",
+    "notSet": "Hindi naka-set",
+    "customer": "Customer",
+    "editProfile": "I-edit Profile",
+    "profilePhoto": "Profile Photo",
+    "logOut": "Logout",
+    "stats": {
+      "totalShipments": "Total Shipments",
+      "inTransit": "In Transit",
+      "delivered": "Delivered",
+      "pending": "Pending"
+    },
+    "menu": {
+      "myProfile": {
+        "title": "Aking Profile",
+        "subtitle": "Tingnan / i-update ang personal info"
+      },
+      "addressBook": {
+        "title": "Address Book",
+        "subtitle": "Pamahalaan ang saved addresses"
+      },
+      "language": {
+        "title": "Wika",
+        "subtitle": "Piliin ang wika"
+      },
+      "support": {
+        "title": "Tulong at Suporta",
+        "subtitle": "Humingi ng tulong"
+      }
+    },
+    "errors": {
+      "loadFailedTitle": "Error",
+      "loadFailedMessage": "Hindi ma-load ang profile. Subukan muli."
+    }
+  },
+  "editProfile": {
+    "title": "I-edit Profile",
+    "subtitle": "Pamahalaan ang personal info",
+    "user": "User",
+    "roleBadge": "Captain Cargo",
+    "fullName": "Buong Pangalan",
+    "fullNamePlaceholder": "Buong Pangalan",
+    "phoneNumber": "Phone",
+    "phoneNumberPlaceholder": "Phone",
+    "address": "Address",
+    "addressPlaceholder": "Ilagay ang address",
+    "yourLocation": "Iyong Lokasyon",
+    "tapToChangeLocation": "I-tap para baguhin",
+    "locationSelected": "Lokasyon napili",
+    "saveChanges": "I-save",
+    "decorationTop": "ANG IYONG CARGO",
+    "decorationBottom": "AMING PRAYORIDAD",
+    "nav": {
+      "home": "Home",
+      "enquiries": "Enquiries",
+      "track": "Track",
+      "profile": "Profile"
+    },
+    "errors": {
+      "requiredTitle": "Error",
+      "requiredMessage": "Pangalan at phone required",
+      "updateSuccessTitle": "Tagumpay",
+      "updateSuccessMessage": "Profile updated",
+      "updateFailedTitle": "Error",
+      "updateFailedMessage": "Hindi ma-update ang profile"
+    }
+  },
+  "history": {
+    "title": "Shipment History",
+    "searchPlaceholder": "Search gamit ang Tracking ID...",
+    "totalCost": "Total Cost:",
+    "emptyText": "Walang shipment history."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Markahan lahat bilang read",
+    "emptyText": "Walang bagong notification"
+  },
+  "mapPicker": {
+    "screenTitle": "Piliin ang Lokasyon",
+    "tapHint": "I-tap ang mapa para mag-pin",
+    "selectedLocation": "Lokasyon napili",
+    "noLocationSelected": "Walang lokasyon",
+    "tapAnywhereHint": "I-tap ang mapa para pumili",
+    "confirmLocation": "Kumpirmahin ang Lokasyon",
+    "alerts": {
+      "selectionRequiredTitle": "Selection Required",
+      "selectionRequiredMessage": "Pumili muna ng lokasyon.",
+      "updatedTitle": "Lokasyon Updated",
+      "updatedMessage": "Address saved!",
+      "updateFailedTitle": "Update Failed",
+      "updateFailedMessage": "Hindi ma-update ang lokasyon. Subukan muli."
+    }
+  },
+  "myRequests": {
+    "title": "Aking ",
+    "titleAccent": "Requests",
+    "subtitle": "Tingnan / pamahalaan ang cargo requests",
+    "yourCargoRequests": "Iyong Mga Cargo Request",
+    "requestsSubmitted_one": "{{count}} request",
+    "requestsSubmitted_other": "{{count}} request",
+    "cargoRequest": "Cargo Request",
+    "dateUnavailable": "Petsa N/A",
+    "pickup": "Pickup",
+    "dropoff": "Dropoff",
+    "pickupAddressUnavailable": "Pickup address N/A",
+    "dropoffAddressUnavailable": "Dropoff address N/A",
+    "cargoDescription": "Cargo Description",
+    "noCargoDescription": "Walang cargo description",
+    "invoice": "Invoice",
+    "noInvoice": "No Invoice",
+    "paymentStatus": "Payment Status",
+    "walletDiscount": "Wallet Discount",
+    "totalAmount": "Total Amount",
+    "payNow": "Pay Now",
+    "loadingRequests": "Loading requests...",
+    "noRequestsYet": "Wala Pang Requests",
+    "noRequestsDescription": "Wala pang cargo request.",
+    "createRequest": "Create Request",
+    "errors": {
+      "loadFailedTitle": "Error",
+      "loadFailedMessage": "Hindi ma-load ang requests"
+    }
+  },
+  "payment": {
+    "paymentSummary": "Payment Summary",
+    "selectPayment": "Piliin ang Payment Method",
+    "noRequestSelectedTitle": "Walang Pending Payment",
+    "noRequestSelectedDescription": "Pumili ng request para magbayad.",
+    "manageMyRequests": "Pamahalaan ang My Requests",
+    "invoiceSummary": "Invoice Summary",
+    "invoiceNumber": "Invoice No.",
+    "amountDue": "Amount Due",
+    "walletApplied": "Wallet Used",
+    "payableNow": "Payable Now",
+    "useWalletBalance": "Gamitin ang Wallet",
+    "available": "Available: ريال {{amount}}",
+    "useMax": "Max",
+    "paymentMethod": "Payment Method",
+    "methods": {
+      "directCash": "Cash",
+      "swipe": "Swipe",
+      "directBankTransfer": "Bank Transfer"
+    },
+    "scanAndTransfer": "Scan & Transfer",
+    "scanViaBankingApp": "Scan sa banking app",
+    "bankName": "Bank Name",
+    "bankNameValue": "Alrajhi Bank",
+    "accountNo": "Account No",
+    "iban": "IBAN",
+    "bankTransferWarning": "Confirm pagkatapos ng transfer.",
+    "confirmSelection": "Kumpirmahin",
+    "confirmTransferred": "Na-transfer na",
+    "alerts": {
+      "selectionRequiredTitle": "Selection Required",
+      "selectionRequiredMessage": "Piliin ang payment method.",
+      "processedTitle": "Payment Processed",
+      "cashSwipeMessage": "{{method}} selected. Bayaran ang driver.",
+      "bankTransferMessage": "Transfer notice received. Waiting for bank approval.",
+      "failedTitle": "Payment Failed",
+      "failedMessage": "Hindi ma-process ang payment"
+    }
+  },
+  "rates": {
+    "unknownCountry": "Unknown Country",
+    "air": "Air",
+    "sea": "Sea",
+    "perKg": "Per Kg",
+    "headerTitle": "Shipping Rates",
+    "headerSubtitle": "Tingnan ang latest cargo rates",
+    "searchPlaceholder": "Search ng bansa...",
+    "loadingRates": "Loading rates...",
+    "noRatesFound": "Walang Rate",
+    "noRatesDescription": "Walang rate para sa search.",
+    "footerNote": "Maaaring may fuel surcharge at tax."
+  },
+  "support": {
+    "guestGateMessage": "Login upang ma-access ang customer support",
+    "helpTitlePrefix": "Paano kami ",
+    "helpTitleAccent": "makakatulong?",
+    "helpSubtitle": "Team available 24/7.",
+    "callUs": "Tawagan",
+    "emailUs": "I-email",
+    "chatOnWhatsapp": "WhatsApp Chat",
+    "mainOffice": "Main Office",
+    "officeAddress": "Khalidiya Tower 4, Floor 16, Riyadh, Saudi Arabia",
+    "emailSubject": "Support Request",
+    "whatsappGreeting": "Hi",
+    "faq": {
+      "tracking": {
+        "question": "Paano i-track ang shipment?",
+        "answer": "Ilagay ang Tracking ID sa 'Tracking' tab."
+      },
+      "prohibitedItems": {
+        "question": "Ano ang prohibited items?",
+        "answer": "Bawal ang flammable liquids, explosives, at illegal substances."
+      },
+      "rateCalculation": {
+        "question": "Paano kino-compute ang rate?",
+        "answer": "Base sa mas mataas na actual o volumetric weight."
+      }
+    }
+  },
+  "tracking": {
+    "guestGateMessage": "Login upang ma-access ang shipment tracking",
+    "filters": {
+      "all": "Lahat",
+      "processing": "Processing",
+      "invoiceCreated": "Invoice Created",
+      "completed": "Completed",
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "canceled": "Canceled"
+    },
+    "titlePrefix": "Aking ",
+    "titleAccent": "Shipments",
+    "subtitle": "Pumili ng shipment para makita ang tracking",
+    "searchPlaceholder": "Search ng shipment, ruta o destinasyon...",
+    "shipment": "Shipment",
+    "noInvoice": "No Invoice",
+    "pickupAddressUnavailable": "Pickup address N/A",
+    "dropoffAddressUnavailable": "Dropoff address N/A",
+    "trackCargo": "Track ang Cargo",
+    "noShipmentsTitle": "Walang shipment na ma-track",
+    "noShipmentsDescription": "Palitan ang filter o gumawa ng request.",
+    "detailsTitle": "Tracking Details",
+    "detailsSubtitle": "Shipment progress #{{id}}",
+    "updatedSuccessfully": "Na-update",
+    "pendingStep": "Pendingg hakbang",
+    "timeline": {
+      "orderPlaced": "Order Placed",
+      "processingAtHub": "Processing sa Hub",
+      "inTransit": "In Transit",
+      "delivered": "Delivered",
+      "pending": "Pending"
+    }
+  },
+  "wallet": {
+    "myWallet": "My Wallet",
+    "totalBalance": "Total Balance",
+    "availableBalance": "Available Balance",
+    "lockedBalance": "Locked Balance",
+    "cardLinked": "Linked Card",
+    "yes": "Oo",
+    "actions": {
+      "topUp": "Top Up",
+      "send": "Send",
+      "history": "History",
+      "more": "More"
+    },
+    "recentTransactions": "Recent Transactions",
+    "viewAll": "Tingnan Lahat",
+    "user": "User",
+    "sampleTransactions": {
+      "topUp": "Wallet Top Up",
+      "sentTo": "Sent",
+      "bookingPayment": "Cargo Booking Payment",
+      "refund": "Refund"
+    }
+  },
+  "requestCargo": {
+    "headerTitle": "New Cargo Request",
+    "headerSubtitle": "Ship cargo with confidence",
+    "shipmentDetails": "Shipment Details",
+    "shipmentDetailsSubtitle": "Add pickup, destination & cargo info",
+    "shipmentDetailsSubtext": "para gumawa ng request.",
+    "route": "Ruta",
+    "pickupLocation": "Pickup Location",
+    "selectPickupFromMap": "Piliin ang pickup sa mapa",
+    "dropoffLocation": "Dropoff Location",
+    "selectDropoffFromMap": "Piliin ang dropoff sa mapa",
+    "cargoDetails": "Cargo Details",
+    "cargoDescriptionPlaceholder": "Cargo Description *",
+    "weight": "Weight",
+    "weightPlaceholder": "Ilagay ang weight",
+    "weightUnit": "kg",
+    "packages": "Packages",
+    "numberOfPackages": "No. of Packages",
+    "submitRequest": "Submit Request",
+    "nav": {
+      "home": "Home",
+      "enquiries": "Enquiries",
+      "track": "Track",
+      "profile": "Profile"
+    },
+    "modal": {
+      "confirmPickup": "Kumpirmahin ang Pickup",
+      "description": "Gagamitin ang default pickup location. Maaari mo itong baguhin.",
+      "pickupAddress": "Pickup Address",
+      "loadingSavedAddress": "Loading saved address...",
+      "changeLocation": "Baguhin ang Location",
+      "confirmAndContinue": "Kumpirmahin at Ituloy"
+    },
+    "loadingLocation": "Loading location...",
+    "alerts": {
+      "incompleteTitle": "Incomplete Form",
+      "incompleteMessage": "Pickup, Dropoff, at Description required",
+      "sentTitle": "Request Sent",
+      "sentMessage": "Request submitted.",
+      "failedTitle": "Submission Failed",
+      "failedMessage": "Hindi ma-submit ang request"
+    }
+  },
+  "guestGate": {
+    "title": "Login Required",
+    "message": "Login upang ma-access ang seksyong ito",
+    "login": "Login",
+    "noAccount": "Walang account? ",
+    "createOne": "Gumawa ng Account"
+  },
+  "mapView": {
+    "searchPlaceholder": "Search ng lokasyon",
+    "missingApiKey": "GOOGLE_PLACES_API_KEY missing",
+    "selectedLocation": "Lokasyon napili"
+  },
+  "alert": {
+    "defaultConfirm": "OK"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "processing": "Processing",
+    "accepted": "Accepted",
+    "invoiceCreated": "Invoice Created",
+    "completed": "Completed",
+    "canceled": "Canceled"
+  }
+}

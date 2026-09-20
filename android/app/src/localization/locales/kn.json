@@ -1,0 +1,598 @@
+{
+  "common": {
+    "cancel": "ರದ್ದು",
+    "save": "ಉಳಿಸಿ",
+    "done": "ಮುಗಿತು",
+    "close": "ಮುಚ್ಚಿ",
+    "continue": "ಮುಂದುವರಿಯಿರಿ",
+    "back": "ಹಿಂದೆ",
+    "next": "ಮುಂದೆ",
+    "search": "ಹುಡುಕು",
+    "searchPlaceholder": "ಹುಡುಕು...",
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ",
+    "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "ok": "ಸರಿ",
+    "yes": "ಹೌದು",
+    "no": "ಇಲ್ಲ",
+    "error": "ದೋಷ",
+    "success": "ಯಶಸ್ಸು",
+    "comingSoonMessage": "ಈ ವೈಶಿಷ್ಟ್ಯ ಶೀಘ್ರದಲ್ಲೇ.",
+    "networkError": "ನೆಟ್‌ವರ್ಕ್ ದೋಷ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "unknown": "ತಿಳಿದಿಲ್ಲ"
+  },
+  "home": {
+    "currentLocation": "ಪ್ರಸ್ತುತ ಸ್ಥಳ",
+    "selectLocation": "ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ",
+    "noLocationSelected": "ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿಲ್ಲ",
+    "specialOffers": "ಆಫರ್‌ಗಳು",
+    "newUpdates": "ಅಪ್‌ಡೇಟ್‌ಗಳು",
+    "ourServices": "ಸೇವೆಗಳು",
+    "trackShipment": "ಶಿಪ್‌ಮೆಂಟ್ ಟ್ರ್ಯಾಕ್",
+    "needHelp": "ಸಹಾಯ ಬೇಕೇ?",
+    "viewAll": "ಎಲ್ಲಾ",
+    "allServices": "ಸೇವೆಗಳು",
+    "noActiveOffers": "ಸಕ್ರಿಯ ಆಫರ್‌ಗಳಿಲ್ಲ.",
+    "connectionIssueTitle": "ಸಂಪರ್ಕ ದೋಷ",
+    "connectionIssueMessage": "{{apiUrl}} ನಲ್ಲಿರುವ ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+    "guestGateMessage": "ಹೋಮ್ ಮತ್ತು ಕಾರ್ಗೋ ಸೇವೆಗಳಿಗೆ ಲಾಗಿನ್",
+    "brand": {
+      "captain": "CAPTAIN",
+      "cargo": "CARGO",
+      "tagline": "ನಿಮ್ಮ ಕಾರ್ಗೋ ನಮ್ಮ ಆದ್ಯತೆ"
+    },
+    "quickActions": {
+      "offers": "ಆಫರ್‌ಗಳು",
+      "updates": "ಅಪ್‌ಡೇಟ್‌ಗಳು",
+      "services": "ಸೇವೆಗಳು",
+      "track": "ಶಿಪ್‌ಮೆಂಟ್ ಟ್ರ್ಯಾಕ್",
+      "support": "ಸಹಾಯ ಬೇಕೇ?"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "ಕಾರ್ಗೋ ವಿನಂತಿ",
+        "subtitle": "ಕಾರ್ಗೋ ಸುಲಭವಾಗಿ ಬುಕ್ ಮಾಡಿ"
+      },
+      "myRequests": {
+        "title": "ನನ್ನ ವಿನಂತಿಗಳು",
+        "subtitle": "ವಿನಂತಿ ಸ್ಥಿತಿ"
+      },
+      "payments": {
+        "title": "ಪಾವತಿಗಳು",
+        "subtitle": "ಪಾವತಿ ನಿರ್ವಹಿಸಿ"
+      },
+      "ratesDetails": {
+        "title": "ದರಗಳು",
+        "subtitle": "ಬುಕಿಂಗ್ ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕ್"
+      }
+    },
+    "updateCard": {
+      "title": "ಅಪ್‌ಡೇಟ್‌ಗಳು",
+      "description": "ಆಫರ್, ಸೇವಾ ಎಚ್ಚರಿಕೆ ಮತ್ತು ಶಿಪ್‌ಮೆಂಟ್ ಸುದ್ದಿ ಪಡೆಯಿರಿ."
+    }
+  },
+  "services": {
+    "cargoRequest": "ಕಾರ್ಗೋ ವಿನಂತಿ",
+    "cargoPickup": "ಕಾರ್ಗೋ ಪಿಕಪ್",
+    "pickupRequest": "ಪಿಕಪ್ ವಿನಂತಿ",
+    "trackShipment": "ಶಿಪ್‌ಮೆಂಟ್ ಟ್ರ್ಯಾಕ್",
+    "description": "ಕಾರ್ಗೋ ಸುಲಭವಾಗಿ ಬುಕ್ ಮಾಡಿ",
+    "schedule": "ಪಿಕಪ್ ನಿಗದಿಪಡಿಸಿ",
+    "trackDescription": "ಶಿಪ್‌ಮೆಂಟ್ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+    "support": "ನಾವು ಸಹಾಯಕ್ಕೆ ಇದ್ದೇವೆ"
+  },
+  "updates": {
+    "title": "ಅಪ್‌ಡೇಟ್‌ಗಳು",
+    "description": "ಆಫರ್, ಸೇವಾ ಎಚ್ಚರಿಕೆ ಮತ್ತು ಶಿಪ್‌ಮೆಂಟ್ ಸುದ್ದಿ ಪಡೆಯಿರಿ."
+  },
+  "navigation": {
+    "home": "ಹೋಮ್",
+    "requests": "ವಿನಂತಿಗಳು",
+    "shipments": "ಶಿಪ್‌ಮೆಂಟ್‌ಗಳು",
+    "notifications": "ಅಧಿಸೂಚನೆಗಳು",
+    "profile": "ಪ್ರೊಫೈಲ್",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "track": "ಟ್ರ್ಯಾಕ್",
+    "myRequests": "ನನ್ನ ವಿನಂತಿಗಳು",
+    "enquiries": "ವಿಚಾರಣೆಗಳು"
+  },
+  "settings": {
+    "title": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "language": "ಭಾಷೆ",
+    "selectLanguage": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "english": "ಇಂಗ್ಲಿಷ್",
+    "arabic": "ಅರೇಬಿಕ್",
+    "urdu": "ಉರ್ದು",
+    "hindi": "ಹಿಂದಿ"
+  },
+  "intro": {
+    "title": "ಲಾಜಿಸ್ಟಿಕ್ಸ್ ಮತ್ತು ಶಿಪ್ಪಿಂಗ್",
+    "titleAccent": "ಹೊಸ ರೂಪದಲ್ಲಿ.",
+    "subtitle": "ನಿಮ್ಮ ವ್ಯಾಪಾರಕ್ಕೆ ವೇಗದ, ಸುರಕ್ಷಿತ ಶಿಪ್ಪಿಂಗ್.",
+    "getStarted": "ಪ್ರಾರಂಭಿಸಿ",
+    "noAccount": "ಇನ್ನೂ ಖಾತೆ ಇಲ್ಲವೇ?",
+    "createOne": "ಖಾತೆ ರಚಿಸಿ"
+  },
+  "login": {
+    "welcomeBack": "ಮತ್ತೆ ಸ್ವಾಗತ",
+    "loginToContinue": "ಮುಂದುವರಿಸಲು ಲಾಗಿನ್",
+    "emailPlaceholder": "ಇಮೇಲ್ / ಬಳಕೆದಾರಹೆಸರು",
+    "passwordPlaceholder": "ಪಾಸ್‌ವರ್ಡ್",
+    "rememberMe": "ನೆನಪಿನಲ್ಲಿಡಿ",
+    "forgotPassword": "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?",
+    "logIn": "ಲಾಗಿನ್",
+    "or": "ಅಥವಾ",
+    "noAccount": "ಖಾತೆ ಇಲ್ಲವೇ?",
+    "signUp": "ಸೈನ್ ಅಪ್",
+    "validation": {
+      "emailRequiredTitle": "ಲಾಗಿನ್",
+      "emailRequiredMessage": "ಇಮೇಲ್ ನಮೂದಿಸಿ.",
+      "passwordRequiredMessage": "ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ.",
+      "invalidEmailMessage": "ಮಾನ್ಯ ಇಮೇಲ್ ನಮೂದಿಸಿ."
+    },
+    "welcomeBackAlertTitle": "ಮತ್ತೆ ಸ್ವಾಗತ!",
+    "loginFailedTitle": "ಲಾಗಿನ್ ವಿಫಲವಾಗಿದೆ"
+  },
+  "signup": {
+    "createAccount": "ಖಾತೆ ರಚಿಸಿ",
+    "joinUs": "ಮುಂದುವರಿಸಲು ಸೇರಿ",
+    "personalDetails": "ವೈಯಕ್ತಿಕ ವಿವರಗಳು",
+    "fullNamePlaceholder": "ಪೂರ್ಣ ಹೆಸರು",
+    "emailPlaceholder": "ಇಮೇಲ್",
+    "phonePlaceholder": "ಫೋನ್",
+    "security": "ಭದ್ರತೆ",
+    "passwordPlaceholder": "ಪಾಸ್‌ವರ್ಡ್",
+    "confirmPasswordPlaceholder": "ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ",
+    "deliveryLocation": "ವಿತರಣಾ ಸ್ಥಳ",
+    "tapToSetLocation": "ಸ್ಥಳ ಹೊಂದಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
+    "locationSelected": "ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ",
+    "setYourLocation": "ಸ್ಥಳ ಹೊಂದಿಸಿ",
+    "createAccountButton": "ಖಾತೆ ರಚಿಸಿ",
+    "termsPrefix": "ಖಾತೆಯನ್ನು ರಚಿಸುವ ಮೂಲಕ ನೀವು ನಮ್ಮ ",
+    "termsOfService": "ಸೇವಾ ನಿಯಮಗಳು",
+    "termsAnd": " ಮತ್ತು ",
+    "privacyPolicy": "ಗೌಪ್ಯತಾ ನೀತಿಯನ್ನು",
+    "alreadyHaveAccount": "ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ?",
+    "signIn": "ಸೈನ್ ಇನ್ →",
+    "passwordStrength": {
+      "tooWeak": "ತುಂಬಾ ದುರ್ಬಲ",
+      "weak": "ದುರ್ಬಲ",
+      "fair": "ಸಾಧಾರಣ",
+      "strong": "ಬಲವಾದ",
+      "veryStrong": "ತುಂಬಾ ಬಲವಾದ"
+    },
+    "validation": {
+      "nameMinLength": "ಕನಿಷ್ಠ 2 ಅಕ್ಷರಗಳು.",
+      "invalidEmail": "ಮಾನ್ಯವಾದ ಇಮೇಲ್ವನ್ನು ನಮೂದಿಸಿ.",
+      "invalidPhone": "ಮಾನ್ಯವಾದ ಫೋನ್ಯನ್ನು ನಮೂದಿಸಿ.",
+      "weakPassword": "8+ ಅಕ್ಷರ, ದೊಡ್ಡಕ್ಷರ, ಸಂಖ್ಯೆ, ಚಿಹ್ನೆ.",
+      "passwordMismatch": "ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಕೆಯಾಗಿಲ್ಲ.",
+      "locationRequiredTitle": "ಸ್ಥಳ ಅಗತ್ಯ",
+      "locationRequiredMessage": "ದಯವಿಟ್ಟು ನಕ್ಷೆಯಲ್ಲಿ ನಿಮ್ಮ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ."
+    },
+    "welcomeAboardTitle": "ಸ್ವಾಗತ! 🎉",
+    "welcomeAboardMessage": "ಖಾತೆ ರಚಿಸಲಾಗಿದೆ.",
+    "registrationFailedTitle": "ನೋಂದಣಿ ವಿಫಲ",
+    "networkErrorMessage": "ನೆಟ್‌ವರ್ಕ್ ದೋಷ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "gotIt": "ಸರಿ",
+    "terms": {
+      "section1Title": "1. ನಿಯಮಗಳ ಸ್ವೀಕಾರ",
+      "section1Body": "ಖಾತೆಯನ್ನು ರಚಿಸಿ CargoApp ಅನ್ನು ಬಳಸುವ ಮೂಲಕ, ನೀವು ಈ ಸೇವಾ ನಿಯಮಗಳಿಗೆ ಬದ್ಧರಾಗಲು ಒಪ್ಪುತ್ತೀರಿ. ನೀವು ಒಪ್ಪದಿದ್ದರೆ, ದಯವಿಟ್ಟು ನಮ್ಮ ಸೇವೆಗಳನ್ನು ಬಳಸಬೇಡಿ.",
+      "section2Title": "2. ಸೇವೆಯ ಬಳಕೆ",
+      "section2Body": "CargoApp ಕಾರ್ಗೋ ಶಿಪ್‌ಮೆಂಟ್‌ಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ಒಂದು ವೇದಿಕೆಯನ್ನು ಒದಗಿಸುತ್ತದೆ. ನೀವು ಈ ಸೇವೆಯನ್ನು ಕಾನೂನುಬದ್ಧ ಉದ್ದೇಶಗಳಿಗಾಗಿ ಮತ್ತು ಈ ನಿಯಮಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಮಾತ್ರ ಬಳಸಲು ಒಪ್ಪುತ್ತೀರಿ.",
+      "section3Title": "3. ಖಾತೆಯ ಜವಾಬ್ದಾರಿ",
+      "section3Body": "ನಿಮ್ಮ ಖಾತೆಯ ರುಜುವಾತುಗಳ ಗೌಪ್ಯತೆಯನ್ನು ಕಾಪಾಡುವುದು ಮತ್ತು ನಿಮ್ಮ ಖಾತೆಯ ಅಡಿಯಲ್ಲಿ ನಡೆಯುವ ಎಲ್ಲಾ ಚಟುವಟಿಕೆಗಳಿಗೆ ನೀವು ಜವಾಬ್ದಾರರಾಗಿರುತ್ತೀರಿ.",
+      "section4Title": "4. ನಿಷೇಧಿತ ಚಟುವಟಿಕೆಗಳು",
+      "section4Body": "ನಿಷೇಧಿತ ಅಥವಾ ಕಾನೂನುಬಾಹಿರ ವಸ್ತುಗಳನ್ನು ಸಾಗಿಸಲು CargoApp ಅನ್ನು ಬಳಸಬಾರದು, ವಂಚನೆ ಮಾಡಬಾರದು ಅಥವಾ ನಮ್ಮ ಸಿಸ್ಟಮ್‌ಗಳ ಯಾವುದೇ ಭಾಗಕ್ಕೆ ಅನಧಿಕೃತ ಪ್ರವೇಶ ಪಡೆಯಲು ಪ್ರಯತ್ನಿಸಬಾರದು.",
+      "section5Title": "5. ಹೊಣೆಗಾರಿಕೆಯ ಮಿತಿ",
+      "section5Body": "ಸೇವೆಯ ನಿಮ್ಮ ಬಳಕೆಯಿಂದ ಉಂಟಾಗುವ ಯಾವುದೇ ಪರೋಕ್ಷ, ಆಕಸ್ಮಿಕ ಅಥವಾ ಪರಿಣಾಮಕಾರಿ ಹಾನಿಗಳಿಗೆ Captain Cargo ಜವಾಬ್ದಾರರಾಗಿರುವುದಿಲ್ಲ.",
+      "section6Title": "6. ನಿಯಮಗಳಲ್ಲಿನ ಬದಲಾವಣೆಗಳು",
+      "section6Body": "ಈ ನಿಯಮಗಳನ್ನು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ನವೀಕರಿಸುವ ಹಕ್ಕನ್ನು ನಾವು ಕಾಯ್ದಿರಿಸುತ್ತೇವೆ. ಬದಲಾವಣೆಗಳ ನಂತರವೂ ಅಪ್ಲಿಕೇಶನ್ ಬಳಸುವುದನ್ನು ಮುಂದುವರಿಸುವುದು ಹೊಸ ನಿಯಮಗಳ ಸ್ವೀಕಾರವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",
+      "section7Title": "7. ಸಂಪರ್ಕ",
+      "section7Body": "ಈ ನಿಯಮಗಳ ಕುರಿತು ಪ್ರಶ್ನೆಗಳಿದ್ದರೆ, ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ "
+    },
+    "privacy": {
+      "section1Title": "1. ನಾವು ಸಂಗ್ರಹಿಸುವ ಮಾಹಿತಿ",
+      "section1Body": "ನೀವು ನೇರವಾಗಿ ಒದಗಿಸುವ ಹೆಸರು, ಇಮೇಲ್, ಫೋನ್ ಮತ್ತು ಸೇವೆಯನ್ನು ನಿರ್ವಹಿಸಲು ಅಗತ್ಯವಿರುವ ಶಿಪ್‌ಮೆಂಟ್ ಸಂಬಂಧಿತ ಡೇಟಾವನ್ನು ನಾವು ಸಂಗ್ರಹಿಸುತ್ತೇವೆ.",
+      "section2Title": "2. ನಿಮ್ಮ ಮಾಹಿತಿಯನ್ನು ನಾವು ಹೇಗೆ ಬಳಸುತ್ತೇವೆ",
+      "section2Body": "ನಿಮ್ಮ ಮಾಹಿತಿಯನ್ನು ನಮ್ಮ ಸೇವೆಗಳನ್ನು ಒದಗಿಸಲು ಮತ್ತು ಸುಧಾರಿಸಲು, ನಿಮ್ಮ ಶಿಪ್‌ಮೆಂಟ್‌ಗಳ ಕುರಿತು ಪ್ರಮುಖ ಅಧಿಸೂಚನೆಗಳನ್ನು ಕಳುಹಿಸಲು ಮತ್ತು ನಿಮ್ಮ ಖಾತೆಯ ಭದ್ರತೆಯನ್ನು ಕಾಪಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+      "section3Title": "3. ಡೇಟಾ ಹಂಚಿಕೆ",
+      "section3Body": "ನಾವು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಮಾರಾಟ ಮಾಡುವುದಿಲ್ಲ. ನಮ್ಮ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಅನ್ನು ನಿರ್ವಹಿಸಲು ಸಹಾಯ ಮಾಡುವ ಸೇವಾ ಪೂರೈಕೆದಾರರೊಂದಿಗೆ ಕಟ್ಟುನಿಟ್ಟಾದ ಗೌಪ್ಯತಾ ಒಪ್ಪಂದಗಳ ಅಡಿಯಲ್ಲಿ ಡೇಟಾವನ್ನು ಹಂಚಿಕೊಳ್ಳಬಹುದು.",
+      "section4Title": "4. ಡೇಟಾ ಸಂಗ್ರಹಣೆ",
+      "section4Body": "ನಿಮ್ಮ ಖಾತೆ ಸಕ್ರಿಯವಾಗಿರುವವರೆಗೆ ಅಥವಾ ಸೇವೆಗಳನ್ನು ಒದಗಿಸಲು ಅಗತ್ಯವಿರುವಷ್ಟು ಕಾಲ ನಿಮ್ಮ ಡೇಟಾವನ್ನು ನಾವು ಉಳಿಸಿಕೊಳ್ಳುತ್ತೇವೆ. ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಅದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಡೇಟಾವನ್ನು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಅಳಿಸಲು ನೀವು ವಿನಂತಿಸಬಹುದು.",
+      "section5Title": "5. ಭದ್ರತೆ",
+      "section5Body": "ಅನಧಿಕೃತ ಪ್ರವೇಶ, ಬಹಿರಂಗಪಡಿಸುವಿಕೆ ಅಥವಾ ನಷ್ಟದಿಂದ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ರಕ್ಷಿಸಲು ನಾವು ಉದ್ಯಮದ ಮಾನದಂಡಗಳಿಗೆ ಅನುಗುಣವಾದ ಭದ್ರತಾ ಕ್ರಮಗಳನ್ನು ಜಾರಿಗೊಳಿಸುತ್ತೇವೆ.",
+      "section6Title": "6. ಸಂಪರ್ಕ",
+      "section6Body": "ಗೌಪ್ಯತೆಗೆ ಸಂಬಂಧಿಸಿದ ವಿಚಾರಣೆಗಳಿಗಾಗಿ, ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ "
+    }
+  },
+  "forgotPassword": {
+    "title": "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?",
+    "subtitle": "ಖಾತೆಗೆ ಮತ್ತೆ ಪ್ರವೇಶಿಸಿ",
+    "step1": {
+      "title": "ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ",
+      "description": "ಇಮೇಲ್ ನಮೂದಿಸಿ; ಟೋಕನ್ ಕಳುಹಿಸುತ್ತೇವೆ.",
+      "accountEmail": "ಖಾತೆ ಇಮೇಲ್",
+      "emailPlaceholder": "ಇಮೇಲ್",
+      "infoText": "ನಿಮ್ಮ ಇಮೇಲ್‌ಗೆ 6 ಅಕ್ಷರಗಳ ರಿಸೆಟ್ ಟೋಕನ್ ಕಳುಹಿಸುತ್ತೇವೆ. ಟೋಕನ್ 15 ನಿಮಿಷಗಳಲ್ಲಿ ಅವಧಿ ಮುಗಿಯುತ್ತದೆ.",
+      "sendButton": "ಟೋಕನ್ ಕಳುಹಿಸಿ"
+    },
+    "step2": {
+      "title": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್",
+      "description": "ಟೋಕನ್ ನಮೂದಿಸಿ ಮತ್ತು ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ.",
+      "tokenSentTo": "{{email}} ಗೆ ಟೋಕನ್ ಕಳುಹಿಸಲಾಗಿದೆ",
+      "resetToken": "ರಿಸೆಟ್ ಟೋಕನ್",
+      "tokenPlaceholder": "ರಿಸೆಟ್ ಟೋಕನ್ ನಮೂದಿಸಿ",
+      "newPassword": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್",
+      "newPasswordPlaceholder": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್",
+      "confirmPassword": "ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ",
+      "confirmPasswordPlaceholder": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ",
+      "updateButton": "ಪಾಸ್‌ವರ್ಡ್ ನವೀಕರಿಸಿ"
+    },
+    "steps": {
+      "email": "ಇಮೇಲ್",
+      "newPassword": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್"
+    },
+    "rules": {
+      "minLength": "ಕನಿಷ್ಠ 8 ಅಕ್ಷರ",
+      "uppercase": "ಒಂದು ದೊಡ್ಡಕ್ಷರ",
+      "number": "ಒಂದು ಸಂಖ್ಯೆ (0-9)",
+      "specialChar": "ಒಂದು ಚಿಹ್ನೆ"
+    },
+    "rememberPassword": "ಪಾಸ್‌ವರ್ಡ್ ನೆನಪಿದೆಯೇ?",
+    "signIn": "ಸೈನ್ ಇನ್ →",
+    "passwordStrength": {
+      "tooWeak": "ತುಂಬಾ ದುರ್ಬಲ",
+      "weak": "ದುರ್ಬಲ",
+      "fair": "ಸಾಧಾರಣ",
+      "strong": "ಬಲವಾದ",
+      "veryStrong": "ತುಂಬಾ ಬಲವಾದ"
+    },
+    "alerts": {
+      "emailRequiredTitle": "ಇಮೇಲ್ ಅಗತ್ಯವಿದೆ",
+      "emailRequiredMessage": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಖಾತೆ ಇಮೇಲ್ ನಮೂದಿಸಿ.",
+      "tokenSentTitle": "ಟೋಕನ್ ಕಳುಹಿಸಲಾಗಿದೆ ✓",
+      "tokenSentMessage": "6 ಅಕ್ಷರಗಳ ರಿಸೆಟ್ ಟೋಕನ್‌ಗಾಗಿ ನಿಮ್ಮ ಇಮೇಲ್ ಪರಿಶೀಲಿಸಿ.",
+      "unableToSendTitle": "ಟೋಕನ್ ಕಳುಹಿಸಲಾಗಿಲ್ಲ",
+      "unableToSendMessage": "ರಿಸೆಟ್ ಟೋಕನ್ ಕಳುಹಿಸಲು ವಿಫಲವಾಗಿದೆ.",
+      "missingInfoTitle": "ಮಾಹಿತಿ ಇಲ್ಲ",
+      "missingInfoMessage": "ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ತುಂಬಿ.",
+      "weakPasswordTitle": "ದುರ್ಬಲ ಪಾಸ್‌ವರ್ಡ್",
+      "weakPasswordMessage": "8+ ಅಕ್ಷರ, ದೊಡ್ಡಕ್ಷರ, ಸಂಖ್ಯೆ, ಚಿಹ್ನೆ.",
+      "mismatchTitle": "ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಕೆಯಾಗಿಲ್ಲ",
+      "mismatchMessage": "ನೀವು ನಮೂದಿಸಿದ ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಕೆಯಾಗಿಲ್ಲ.",
+      "updatedTitle": "ಪಾಸ್‌ವರ್ಡ್ ನವೀಕರಿಸಲಾಗಿದೆ ✓",
+      "updatedMessage": "ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಲಾಗಿದೆ.",
+      "resetFailedTitle": "ರಿಸೆಟ್ ವಿಫಲ",
+      "resetFailedMessage": "ಪಾಸ್‌ವರ್ಡ್ ರಿಸೆಟ್ ವಿಫಲ."
+    }
+  },
+  "profile": {
+    "guestGateMessage": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಮತ್ತು ಖಾತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪ್ರವೇಶಿಸಲು ಲಾಗಿನ್",
+    "user": "ಬಳಕೆದಾರ",
+    "notAvailable": "ಲಭ್ಯವಿಲ್ಲ",
+    "notSet": "ಹೊಂದಿಸಿಲ್ಲ",
+    "customer": "ಗ್ರಾಹಕ",
+    "editProfile": "ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ",
+    "profilePhoto": "ಪ್ರೊಫೈಲ್ ಫೋಟೋ",
+    "logOut": "ಲಾಗ್ ಔಟ್",
+    "stats": {
+      "totalShipments": "ಒಟ್ಟು ಶಿಪ್‌ಮೆಂಟ್‌ಗಳು",
+      "inTransit": "ಸಾಗಣೆಯಲ್ಲಿದೆ",
+      "delivered": "ವಿತರಿಸಲಾಗಿದೆ",
+      "pending": "ಬಾಕಿ"
+    },
+    "menu": {
+      "myProfile": {
+        "title": "ನನ್ನ ಪ್ರೊಫೈಲ್",
+        "subtitle": "ವೈಯಕ್ತಿಕ ವಿವರ ವೀಕ್ಷಿಸಿ/ನವೀಕರಿಸಿ"
+      },
+      "addressBook": {
+        "title": "ವಿಳಾಸ ಪುಸ್ತಕ",
+        "subtitle": "ಉಳಿಸಿದ ವಿಳಾಸ ನಿರ್ವಹಿಸಿ"
+      },
+      "language": {
+        "title": "ಭಾಷೆ",
+        "subtitle": "ಆದ್ಯತೆಯ ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ"
+      },
+      "support": {
+        "title": "ಸಹಾಯ ಮತ್ತು ಬೆಂಬಲ",
+        "subtitle": "ಅಗತ್ಯವಿದ್ದಾಗ ಸಹಾಯ ಪಡೆಯಿರಿ"
+      }
+    },
+    "errors": {
+      "loadFailedTitle": "ದೋಷ",
+      "loadFailedMessage": "ಪ್ರೊಫೈಲ್ ಲೋಡ್ ವಿಫಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+    }
+  },
+  "editProfile": {
+    "title": "ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ",
+    "subtitle": "ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ನಿರ್ವಹಿಸಿ",
+    "user": "ಬಳಕೆದಾರ",
+    "roleBadge": "Captain Cargo ಬಳಕೆದಾರ",
+    "fullName": "ಪೂರ್ಣ ಹೆಸರು",
+    "fullNamePlaceholder": "ಪೂರ್ಣ ಹೆಸರು",
+    "phoneNumber": "ಫೋನ್",
+    "phoneNumberPlaceholder": "ಫೋನ್",
+    "address": "ವಿಳಾಸ",
+    "addressPlaceholder": "ವಿಳಾಸ ನಮೂದಿಸಿ",
+    "yourLocation": "ನಿಮ್ಮ ಸ್ಥಳ",
+    "tapToChangeLocation": "ಸ್ಥಳ ಬದಲಾಯಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
+    "locationSelected": "ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ",
+    "saveChanges": "ಬದಲಾವಣೆ ಉಳಿಸಿ",
+    "decorationTop": "ನಿಮ್ಮ ಕಾರ್ಗೋ",
+    "decorationBottom": "ನಮ್ಮ ಆದ್ಯತೆ",
+    "nav": {
+      "home": "ಹೋಮ್",
+      "enquiries": "ವಿಚಾರಣೆಗಳು",
+      "track": "ಟ್ರ್ಯಾಕ್",
+      "profile": "ಪ್ರೊಫೈಲ್"
+    },
+    "errors": {
+      "requiredTitle": "ದೋಷ",
+      "requiredMessage": "ಹೆಸರು ಮತ್ತು ಫೋನ್ ಅಗತ್ಯವಿದೆ",
+      "updateSuccessTitle": "ಯಶಸ್ಸು",
+      "updateSuccessMessage": "ಪ್ರೊಫೈಲ್ ನವೀಕರಿಸಲಾಗಿದೆ",
+      "updateFailedTitle": "ದೋಷ",
+      "updateFailedMessage": "ಪ್ರೊಫೈಲ್ ನವೀಕರಣ ವಿಫಲ"
+    }
+  },
+  "history": {
+    "title": "ಶಿಪ್‌ಮೆಂಟ್ ಇತಿಹಾಸ",
+    "searchPlaceholder": "ಟ್ರ್ಯಾಕಿಂಗ್ ID ಮೂಲಕ ಹುಡುಕು...",
+    "totalCost": "ಒಟ್ಟು ವೆಚ್ಚ:",
+    "emptyText": "ಇತಿಹಾಸ ಇಲ್ಲ."
+  },
+  "notifications": {
+    "title": "ಅಧಿಸೂಚನೆಗಳು",
+    "markAllRead": "ಎಲ್ಲವನ್ನೂ ಓದಿದಂತೆ ಗುರುತಿಸಿ",
+    "emptyText": "ಹೊಸ ಅಧಿಸೂಚನೆಗಳಿಲ್ಲ"
+  },
+  "mapPicker": {
+    "screenTitle": "ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ",
+    "tapHint": "ಪಿನ್‌ಗಾಗಿ ನಕ್ಷೆ ಟ್ಯಾಪ್ ಮಾಡಿ",
+    "selectedLocation": "ಆಯ್ಕೆ ಮಾಡಿದ ಸ್ಥಳ",
+    "noLocationSelected": "ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿಲ್ಲ",
+    "tapAnywhereHint": "ಬಿಂದು ಆಯ್ಕೆ ಮಾಡಲು ನಕ್ಷೆ ಟ್ಯಾಪ್ ಮಾಡಿ",
+    "confirmLocation": "ಸ್ಥಳ ದೃಢೀಕರಿಸಿ",
+    "alerts": {
+      "selectionRequiredTitle": "ಆಯ್ಕೆ ಅಗತ್ಯ",
+      "selectionRequiredMessage": "ದಯವಿಟ್ಟು ಮೊದಲು ನಕ್ಷೆಯಲ್ಲಿ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ.",
+      "updatedTitle": "ಸ್ಥಳ ನವೀಕರಿಸಲಾಗಿದೆ",
+      "updatedMessage": "ವಿಳಾಸ ಉಳಿಸಲಾಗಿದೆ!",
+      "updateFailedTitle": "ನವೀಕರಣ ವಿಫಲ",
+      "updateFailedMessage": "ಸ್ಥಳ ನವೀಕರಣ ವಿಫಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+    }
+  },
+  "myRequests": {
+    "title": "ನನ್ನ ",
+    "titleAccent": "ವಿನಂತಿಗಳು",
+    "subtitle": "ಕಾರ್ಗೋ ವಿನಂತಿ ವೀಕ್ಷಿಸಿ/ನಿರ್ವಹಿಸಿ",
+    "yourCargoRequests": "ಕಾರ್ಗೋ ವಿನಂತಿಗಳು",
+    "requestsSubmitted_one": "{{count}} ವಿನಂತಿ ಸಲ್ಲಿಸಲಾಗಿದೆ",
+    "requestsSubmitted_other": "{{count}} ವಿನಂತಿ ಸಲ್ಲಿಸಲಾಗಿದೆ",
+    "cargoRequest": "ಕಾರ್ಗೋ ವಿನಂತಿ",
+    "dateUnavailable": "ದಿನಾಂಕ ಲಭ್ಯವಿಲ್ಲ",
+    "pickup": "ಪಿಕಪ್",
+    "dropoff": "ಡ್ರಾಪ್‌ಆಫ್",
+    "pickupAddressUnavailable": "ಪಿಕಪ್ ವಿಳಾಸ ಲಭ್ಯವಿಲ್ಲ",
+    "dropoffAddressUnavailable": "ಡ್ರಾಪ್‌ಆಫ್ ವಿಳಾಸ ಲಭ್ಯವಿಲ್ಲ",
+    "cargoDescription": "ಕಾರ್ಗೋ ವಿವರಣೆ",
+    "noCargoDescription": "ವಿವರಣೆ ಇಲ್ಲ",
+    "invoice": "ಇನ್‌ವಾಯ್ಸ್",
+    "noInvoice": "ಇನ್‌ವಾಯ್ಸ್ ಇಲ್ಲ",
+    "paymentStatus": "ಪಾವತಿ ಸ್ಥಿತಿ",
+    "walletDiscount": "ವಾಲೆಟ್ ರಿಯಾಯಿತಿ",
+    "totalAmount": "ಒಟ್ಟು ಮೊತ್ತ",
+    "payNow": "ಈಗ ಪಾವತಿಸಿ",
+    "loadingRequests": "ವಿನಂತಿಗಳು ಲೋಡ್ ಆಗುತ್ತಿವೆ...",
+    "noRequestsYet": "ವಿನಂತಿಗಳಿಲ್ಲ",
+    "noRequestsDescription": "ಇನ್ನೂ ಕಾರ್ಗೋ ವಿನಂತಿ ಇಲ್ಲ.",
+    "createRequest": "ವಿನಂತಿ ರಚಿಸಿ",
+    "errors": {
+      "loadFailedTitle": "ದೋಷ",
+      "loadFailedMessage": "ವಿನಂತಿ ಲೋಡ್ ವಿಫಲ"
+    }
+  },
+  "payment": {
+    "paymentSummary": "ಪಾವತಿ ಸಾರಾಂಶ",
+    "selectPayment": "ಪಾವತಿ ಆಯ್ಕೆಮಾಡಿ",
+    "noRequestSelectedTitle": "ಬಾಕಿ ಪಾವತಿ ಆಯ್ಕೆಮಾಡಿಲ್ಲ",
+    "noRequestSelectedDescription": "ಮುಂದುವರಿಸಲು ವಿನಂತಿ ಆಯ್ಕೆಮಾಡಿ.",
+    "manageMyRequests": "ನನ್ನ ವಿನಂತಿ ನಿರ್ವಹಿಸಿ",
+    "invoiceSummary": "ಇನ್‌ವಾಯ್ಸ್ ಸಾರಾಂಶ",
+    "invoiceNumber": "ಇನ್‌ವಾಯ್ಸ್ ಸಂಖ್ಯೆ",
+    "amountDue": "ಪಾವತಿಸಬೇಕಾದ ಮೊತ್ತ",
+    "walletApplied": "ವಾಲೆಟ್ ಅನ್ವಯಿಸಲಾಗಿದೆ",
+    "payableNow": "ಈಗ ಪಾವತಿಸಿ",
+    "useWalletBalance": "ವಾಲೆಟ್ ಬ್ಯಾಲೆನ್ಸ್ ಬಳಸಿ",
+    "available": "ಲಭ್ಯವಿದೆ: ريال {{amount}}",
+    "useMax": "ಗರಿಷ್ಠ",
+    "paymentMethod": "ಪಾವತಿ ವಿಧಾನ",
+    "methods": {
+      "directCash": "ನಗದು",
+      "swipe": "ಸ್ವೈಪ್",
+      "directBankTransfer": "ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ"
+    },
+    "scanAndTransfer": "ಸ್ಕ್ಯಾನ್ & ವರ್ಗಾಯಿಸಿ",
+    "scanViaBankingApp": "ಬ್ಯಾಂಕಿಂಗ್ ಆಪ್ ಮೂಲಕ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "bankName": "ಬ್ಯಾಂಕ್",
+    "bankNameValue": "Alrajhi Bank",
+    "accountNo": "ಖಾತೆ ಸಂಖ್ಯೆ",
+    "iban": "IBAN",
+    "bankTransferWarning": "ವರ್ಗಾವಣೆ ಬಳಿಕ ಮಾತ್ರ ದೃಢೀಕರಿಸಿ.",
+    "confirmSelection": "ಆಯ್ಕೆ ದೃಢೀಕರಿಸಿ",
+    "confirmTransferred": "ಮೊತ್ತ ವರ್ಗಾಯಿಸಿದ್ದೇನೆ",
+    "alerts": {
+      "selectionRequiredTitle": "ಆಯ್ಕೆ ಅಗತ್ಯ",
+      "selectionRequiredMessage": "ಮೊದಲು ಪಾವತಿ ವಿಧಾನ ಆಯ್ಕೆಮಾಡಿ.",
+      "processedTitle": "ಪಾವತಿ ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ",
+      "cashSwipeMessage": "{{method}} ಆಯ್ಕೆ. ಚಾಲಕರೊಂದಿಗೆ ಪಾವತಿ ಪೂರ್ಣಗೊಳಿಸಿ.",
+      "bankTransferMessage": "ವರ್ಗಾವಣೆ ಮಾಹಿತಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ. ಬ್ಯಾಂಕ್ ಅನುಮೋದನೆ ಬಾಕಿ.",
+      "failedTitle": "ಪಾವತಿ ವಿಫಲವಾಗಿದೆ",
+      "failedMessage": "ಪಾವತಿ ವಿಫಲ"
+    }
+  },
+  "rates": {
+    "unknownCountry": "ಅಜ್ಞಾತ ದೇಶ",
+    "air": "ವಿಮಾನ",
+    "sea": "ಸಮುದ್ರ",
+    "perKg": "ಪ್ರತಿ ಕೆಜಿ",
+    "headerTitle": "ಶಿಪ್ಪಿಂಗ್ ದರಗಳು",
+    "headerSubtitle": "ಇತ್ತೀಚಿನ ಕಾರ್ಗೋ ದರಗಳು",
+    "searchPlaceholder": "ದೇಶವನ್ನು ಹುಡುಕು...",
+    "loadingRates": "ದರಗಳು ಲೋಡ್ ಆಗುತ್ತಿವೆ...",
+    "noRatesFound": "ದರಗಳು ಕಂಡುಬಂದಿಲ್ಲ",
+    "noRatesDescription": "ಈ ಹುಡುಕಾಟಕ್ಕೆ ದರಗಳಿಲ್ಲ.",
+    "footerNote": "ಇಂಧನ ಶುಲ್ಕ/ತೆರಿಗೆಗಳು ಅನ್ವಯಿಸಬಹುದು."
+  },
+  "support": {
+    "guestGateMessage": "ಗ್ರಾಹಕ ಬೆಂಬಲವನ್ನು ಪ್ರವೇಶಿಸಲು ಲಾಗಿನ್",
+    "helpTitlePrefix": "ನಾವು ಹೇಗೆ ",
+    "helpTitleAccent": "ಸಹಾಯ ಮಾಡಬಹುದು?",
+    "helpSubtitle": "ನಮ್ಮ ತಂಡ 24/7 ಲಭ್ಯ.",
+    "callUs": "ಕರೆ ಮಾಡಿ",
+    "emailUs": "ಇಮೇಲ್ ಮಾಡಿ",
+    "chatOnWhatsapp": "WhatsApp ಚಾಟ್",
+    "mainOffice": "ಮುಖ್ಯ ಕಚೇರಿ",
+    "officeAddress": "Khalidiya Tower 4, Floor 16, Riyadh, Saudi Arabia",
+    "emailSubject": "ಬೆಂಬಲ ವಿನಂತಿ",
+    "whatsappGreeting": "ಹಾಯ್",
+    "faq": {
+      "tracking": {
+        "question": "ಶಿಪ್‌ಮೆಂಟ್ ಟ್ರ್ಯಾಕ್ ಹೇಗೆ?",
+        "answer": "ರಿಯಲ್-ಟೈಮ್ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ನೋಡಲು 'Tracking' ಟ್ಯಾಬ್‌ನಲ್ಲಿ ನಿಮ್ಮ Tracking ID ನಮೂದಿಸಿ."
+      },
+      "prohibitedItems": {
+        "question": "ನಿಷೇಧಿತ ವಸ್ತುಗಳು?",
+        "answer": "ಸುಲಭವಾಗಿ ಹೊತ್ತಿಕೊಳ್ಳುವ ದ್ರವಗಳು, ಸ್ಫೋಟಕಗಳು ಮತ್ತು ಕಾನೂನುಬಾಹಿರ ವಸ್ತುಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ನಿಷೇಧಿಸಲಾಗಿದೆ."
+      },
+      "rateCalculation": {
+        "question": "ಶಿಪ್ಪಿಂಗ್ ದರ ಹೇಗೆ ಲೆಕ್ಕ?",
+        "answer": "ವಾಸ್ತವಿಕ ತೂಕ ಅಥವಾ ವಾಲ್ಯೂಮೆಟ್ರಿಕ್ ತೂಕದಲ್ಲಿ ಯಾವುದು ಹೆಚ್ಚಿದೆಯೋ ಅದರ ಆಧಾರದ ಮೇಲೆ ದರಗಳನ್ನು ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ."
+      }
+    }
+  },
+  "tracking": {
+    "guestGateMessage": "ಶಿಪ್‌ಮೆಂಟ್ ಟ್ರ್ಯಾಕಿಂಗ್ ಪ್ರವೇಶಿಸಲು ಲಾಗಿನ್",
+    "filters": {
+      "all": "ಎಲ್ಲಾ",
+      "processing": "ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ",
+      "invoiceCreated": "ಇನ್‌ವಾಯ್ಸ್ ಸಿದ್ಧ",
+      "completed": "ಪೂರ್ಣ",
+      "pending": "ಬಾಕಿ",
+      "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+      "canceled": "ರದ್ದು"
+    },
+    "titlePrefix": "ನನ್ನ ",
+    "titleAccent": "ಶಿಪ್‌ಮೆಂಟ್‌ಗಳು",
+    "subtitle": "ಟ್ರ್ಯಾಕಿಂಗ್‌ಗಾಗಿ ಶಿಪ್‌ಮೆಂಟ್ ಆಯ್ಕೆಮಾಡಿ",
+    "searchPlaceholder": "ಶಿಪ್‌ಮೆಂಟ್, ಮಾರ್ಗ ಅಥವಾ ಗಮ್ಯಸ್ಥಾನವನ್ನು ಹುಡುಕು...",
+    "shipment": "ಶಿಪ್‌ಮೆಂಟ್",
+    "noInvoice": "ಇನ್‌ವಾಯ್ಸ್ ಇಲ್ಲ",
+    "pickupAddressUnavailable": "ಪಿಕಪ್ ವಿಳಾಸ ಲಭ್ಯವಿಲ್ಲ",
+    "dropoffAddressUnavailable": "ಡ್ರಾಪ್‌ಆಫ್ ವಿಳಾಸ ಲಭ್ಯವಿಲ್ಲ",
+    "trackCargo": "ಕಾರ್ಗೋ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+    "noShipmentsTitle": "ಟ್ರ್ಯಾಕ್ ಮಾಡಲು ಯಾವುದೇ ಶಿಪ್‌ಮೆಂಟ್‌ಗಳಿಲ್ಲ",
+    "noShipmentsDescription": "ಬೇರೆ ಫಿಲ್ಟರ್ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಮೊದಲು ಕಾರ್ಗೋ ವಿನಂತಿಯನ್ನು ರಚಿಸಿ.",
+    "detailsTitle": "ಟ್ರ್ಯಾಕಿಂಗ್ ವಿವರಗಳು",
+    "detailsSubtitle": "#{{id}} ಪ್ರಗತಿ",
+    "updatedSuccessfully": "ನವೀಕರಿಸಲಾಗಿದೆ",
+    "pendingStep": "ಬಾಕಿ ಹಂತ",
+    "timeline": {
+      "orderPlaced": "ಆರ್ಡರ್",
+      "processingAtHub": "ಹಬ್‌ನಲ್ಲಿ ಪ್ರಕ್ರಿಯೆ",
+      "inTransit": "ಸಾಗಣೆಯಲ್ಲಿದೆ",
+      "delivered": "ವಿತರಿಸಲಾಗಿದೆ",
+      "pending": "ಬಾಕಿ"
+    }
+  },
+  "wallet": {
+    "myWallet": "ನನ್ನ ವಾಲೆಟ್",
+    "totalBalance": "ಒಟ್ಟು ಬ್ಯಾಲೆನ್ಸ್",
+    "availableBalance": "ಲಭ್ಯ ಬ್ಯಾಲೆನ್ಸ್",
+    "lockedBalance": "ಲಾಕ್ ಬ್ಯಾಲೆನ್ಸ್",
+    "cardLinked": "ಕಾರ್ಡ್ ಲಿಂಕ್ ಆಗಿದೆ",
+    "yes": "ಹೌದು",
+    "actions": {
+      "topUp": "ಟಾಪ್ ಅಪ್",
+      "send": "ಕಳುಹಿಸಿ",
+      "history": "ಇತಿಹಾಸ",
+      "more": "ಇನ್ನಷ್ಟು"
+    },
+    "recentTransactions": "ಇತ್ತೀಚಿನ ವಹಿವಾಟುಗಳು",
+    "viewAll": "ಎಲ್ಲಾ",
+    "user": "ಬಳಕೆದಾರ",
+    "sampleTransactions": {
+      "topUp": "ವಾಲೆಟ್ ಟಾಪ್ ಅಪ್",
+      "sentTo": "Abin ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ",
+      "bookingPayment": "ಕಾರ್ಗೋ ಬುಕಿಂಗ್",
+      "refund": "ಮರುಪಾವತಿ"
+    }
+  },
+  "requestCargo": {
+    "headerTitle": "ಹೊಸ ಕಾರ್ಗೋ ವಿನಂತಿ",
+    "headerSubtitle": "ವಿಶ್ವಾಸದಿಂದ ಕಾರ್ಗೋ ಕಳುಹಿಸಿ",
+    "shipmentDetails": "ಶಿಪ್‌ಮೆಂಟ್ ವಿವರಗಳು",
+    "shipmentDetailsSubtitle": "ಪಿಕಪ್, ಗಮ್ಯಸ್ಥಾನ ಮತ್ತು ಕಾರ್ಗೋ ಮಾಹಿತಿ ಸೇರಿಸಿ",
+    "shipmentDetailsSubtext": "ಹೊಸ ವಿನಂತಿಗಾಗಿ.",
+    "route": "ಮಾರ್ಗ",
+    "pickupLocation": "ಪಿಕಪ್ ಸ್ಥಳ",
+    "selectPickupFromMap": "ನಕ್ಷೆಯಿಂದ ಪಿಕಪ್ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ",
+    "dropoffLocation": "ಡ್ರಾಪ್‌ಆಫ್ ಸ್ಥಳ",
+    "selectDropoffFromMap": "ನಕ್ಷೆಯಿಂದ ಡ್ರಾಪ್‌ಆಫ್ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ",
+    "cargoDetails": "ಕಾರ್ಗೋ ವಿವರಗಳು",
+    "cargoDescriptionPlaceholder": "ಕಾರ್ಗೋ ವಿವರಣೆ *",
+    "weight": "ತೂಕ",
+    "weightPlaceholder": "ತೂಕ ನಮೂದಿಸಿ",
+    "weightUnit": "ಕೆಜಿ",
+    "packages": "ಪ್ಯಾಕೇಜ್‌ಗಳು",
+    "numberOfPackages": "ಪ್ಯಾಕೇಜ್ ಸಂಖ್ಯೆ",
+    "submitRequest": "ವಿನಂತಿ ಸಲ್ಲಿಸಿ",
+    "nav": {
+      "home": "ಹೋಮ್",
+      "enquiries": "ವಿಚಾರಣೆಗಳು",
+      "track": "ಟ್ರ್ಯಾಕ್",
+      "profile": "ಪ್ರೊಫೈಲ್"
+    },
+    "modal": {
+      "confirmPickup": "ಪಿಕಪ್ ದೃಢೀಕರಿಸಿ",
+      "description": "ಡೀಫಾಲ್ಟ್ ಪಿಕಪ್ ಸ್ಥಳ ಬಳಸುತ್ತೇವೆ; ಬೇಕಾದರೆ ಬದಲಿಸಿ.",
+      "pickupAddress": "ಪಿಕಪ್ ವಿಳಾಸ",
+      "loadingSavedAddress": "ಉಳಿಸಿದ ವಿಳಾಸ ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+      "changeLocation": "ಸ್ಥಳ ಬದಲಾಯಿಸಿ",
+      "confirmAndContinue": "ದೃಢೀಕರಿಸಿ ಮತ್ತು ಮುಂದುವರಿಯಿರಿ"
+    },
+    "loadingLocation": "ಸ್ಥಳ ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "alerts": {
+      "incompleteTitle": "ಫಾರ್ಮ್ ಅಪೂರ್ಣ",
+      "incompleteMessage": "ಪಿಕಪ್, ಡ್ರಾಪ್‌ಆಫ್, ವಿವರಣೆ ಅಗತ್ಯ",
+      "sentTitle": "ವಿನಂತಿ ಕಳುಹಿಸಲಾಗಿದೆ",
+      "sentMessage": "ಸಾರಿಗೆ ವಿನಂತಿ ಸಲ್ಲಿಸಲಾಗಿದೆ.",
+      "failedTitle": "ಸಲ್ಲಿಕೆ ವಿಫಲ",
+      "failedMessage": "ವಿನಂತಿ ಸಲ್ಲಿಕೆ ವಿಫಲ"
+    }
+  },
+  "guestGate": {
+    "title": "ಲಾಗಿನ್ ಅಗತ್ಯ",
+    "message": "ಈ ವಿಭಾಗವನ್ನು ಪ್ರವೇಶಿಸಲು ಲಾಗಿನ್",
+    "login": "ಲಾಗಿನ್",
+    "noAccount": "ಖಾತೆ ಇಲ್ಲವೇ? ",
+    "createOne": "ಖಾತೆ ರಚಿಸಿ"
+  },
+  "mapView": {
+    "searchPlaceholder": "ಸ್ಥಳವನ್ನು ಹುಡುಕು",
+    "missingApiKey": ".env ನಲ್ಲಿ GOOGLE_PLACES_API_KEY ಕಾಣೆಯಾಗಿದೆ",
+    "selectedLocation": "ಆಯ್ಕೆ ಮಾಡಿದ ಸ್ಥಳ"
+  },
+  "alert": {
+    "defaultConfirm": "ಸರಿ"
+  },
+  "statuses": {
+    "pending": "ಬಾಕಿ",
+    "processing": "ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ",
+    "accepted": "ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+    "invoiceCreated": "ಇನ್‌ವಾಯ್ಸ್ ಸಿದ್ಧ",
+    "completed": "ಪೂರ್ಣ",
+    "canceled": "ರದ್ದು"
+  }
+}

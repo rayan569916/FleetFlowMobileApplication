@@ -57,16 +57,16 @@ export const PROMO_BANNER = {
 
 export const FAQ_LIST = [
   {
-    question: 'How do I track my shipment?',
-    answer: "Enter your Tracking ID in the 'Tracking' tab to see real-time updates.",
+    questionKey: 'support.faq.tracking.question',
+    answerKey: 'support.faq.tracking.answer',
   },
   {
-    question: 'What are the prohibited items?',
-    answer: 'Flammable liquids, explosives, and illegal substances are strictly prohibited.',
+    questionKey: 'support.faq.prohibitedItems.question',
+    answerKey: 'support.faq.prohibitedItems.answer',
   },
   {
-    question: 'How is the shipping rate calculated?',
-    answer: 'Rates are based on the higher of actual weight or volumetric weight.',
+    questionKey: 'support.faq.rateCalculation.question',
+    answerKey: 'support.faq.rateCalculation.answer',
   },
 ];
 

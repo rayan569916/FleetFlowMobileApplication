@@ -1,0 +1,598 @@
+{
+  "common": {
+    "cancel": "रद्द",
+    "save": "सुरक्षित",
+    "done": "सम्पन्न",
+    "close": "बन्द",
+    "continue": "जारी राख्नु",
+    "back": "पछाडि",
+    "next": "अर्को",
+    "search": "खोज",
+    "searchPlaceholder": "खोज्नुहोस्...",
+    "loading": "लोड हुँदैछ",
+    "retry": "पुनः प्रयास",
+    "ok": "ठीक छ",
+    "yes": "हो",
+    "no": "होइन",
+    "error": "त्रुटि",
+    "success": "सफल",
+    "comingSoonMessage": "यो सुविधा चाँडै आउँछ।",
+    "networkError": "नेटवर्क समस्या, पुनः प्रयास",
+    "unknown": "अज्ञात"
+  },
+  "home": {
+    "currentLocation": "हालको स्थान",
+    "selectLocation": "स्थान चयन",
+    "noLocationSelected": "स्थान चयन छैन",
+    "specialOffers": "प्रस्तावहरू",
+    "newUpdates": "अपडेटहरू",
+    "ourServices": "सेवाहरू",
+    "trackShipment": "ढुवानी ट्र्याक",
+    "needHelp": "मद्दत चाहिन्छ?",
+    "viewAll": "सबै",
+    "allServices": "सेवाहरू",
+    "noActiveOffers": "सक्रिय प्रस्ताव छैन।",
+    "connectionIssueTitle": "जडान समस्या",
+    "connectionIssueMessage": "{{apiUrl}} मा रहेको सर्भरसँग जडान गर्न सकिएन",
+    "guestGateMessage": "होम र कार्गो सेवाका लागि लगइन",
+    "brand": {
+      "captain": "CAPTAIN",
+      "cargo": "CARGO",
+      "tagline": "तपाईंको कार्गो, हाम्रो प्राथमिकता"
+    },
+    "quickActions": {
+      "offers": "प्रस्तावहरू",
+      "updates": "अपडेटहरू",
+      "services": "सेवाहरू",
+      "track": "ढुवानी ट्र्याक",
+      "support": "मद्दत चाहिन्छ?"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "कार्गो अनुरोध",
+        "subtitle": "सजिलै कार्गो बुक गर्नुहोस्"
+      },
+      "myRequests": {
+        "title": "मेरा अनुरोध",
+        "subtitle": "अनुरोध स्थिति"
+      },
+      "payments": {
+        "title": "भुक्तानी",
+        "subtitle": "भुक्तानी व्यवस्थापन"
+      },
+      "ratesDetails": {
+        "title": "दरहरू",
+        "subtitle": "बुकिङ स्थिति ट्र्याक"
+      }
+    },
+    "updateCard": {
+      "title": "अपडेटहरू",
+      "description": "प्रस्ताव, सेवा सूचना र ढुवानी समाचार पाउनुहोस्।"
+    }
+  },
+  "services": {
+    "cargoRequest": "कार्गो अनुरोध",
+    "cargoPickup": "कार्गो पिकअप",
+    "pickupRequest": "पिकअप अनुरोध",
+    "trackShipment": "ढुवानी ट्र्याक",
+    "description": "सजिलै कार्गो बुक गर्नुहोस्",
+    "schedule": "पिकअप तालिका बनाउनुहोस्",
+    "trackDescription": "ढुवानी ट्र्याक",
+    "support": "हामी मद्दत गर्न यहाँ छौं"
+  },
+  "updates": {
+    "title": "अपडेटहरू",
+    "description": "प्रस्ताव, सेवा सूचना र ढुवानी समाचार पाउनुहोस्।"
+  },
+  "navigation": {
+    "home": "होम",
+    "requests": "अनुरोधहरू",
+    "shipments": "ढुवानीहरू",
+    "notifications": "सूचनाहरू",
+    "profile": "प्रोफाइल",
+    "settings": "सेटिङहरू",
+    "track": "ट्र्याक",
+    "myRequests": "मेरा अनुरोध",
+    "enquiries": "सोधपुछ"
+  },
+  "settings": {
+    "title": "सेटिङहरू",
+    "language": "भाषा",
+    "selectLanguage": "भाषा चयन",
+    "english": "अंग्रेजी",
+    "arabic": "अरबी",
+    "urdu": "उर्दू",
+    "hindi": "हिन्दी"
+  },
+  "intro": {
+    "title": "लजिस्टिक्स र ढुवानी",
+    "titleAccent": "नयाँ रूपमा।",
+    "subtitle": "तपाईंको व्यापारका लागि छिटो, सुरक्षित ढुवानी।",
+    "getStarted": "सुरु गर्नुहोस्",
+    "noAccount": "खाता छैन?",
+    "createOne": "खाता बनाउनुहोस्"
+  },
+  "login": {
+    "welcomeBack": "फेरि स्वागत छ",
+    "loginToContinue": "जारी राख्न लगइन",
+    "emailPlaceholder": "इमेल / प्रयोगकर्ता नाम",
+    "passwordPlaceholder": "पासवर्ड",
+    "rememberMe": "सम्झनुहोस्",
+    "forgotPassword": "पासवर्ड बिर्सनुभयो?",
+    "logIn": "लगइन",
+    "or": "वा",
+    "noAccount": "खाता छैन?",
+    "signUp": "साइन अप",
+    "validation": {
+      "emailRequiredTitle": "लगइन",
+      "emailRequiredMessage": "इमेल प्रविष्ट गर्नुहोस्।",
+      "passwordRequiredMessage": "पासवर्ड प्रविष्ट गर्नुहोस्।",
+      "invalidEmailMessage": "मान्य इमेल प्रविष्ट गर्नुहोस्।"
+    },
+    "welcomeBackAlertTitle": "फेरि स्वागत छ!",
+    "loginFailedTitle": "लगइन असफल"
+  },
+  "signup": {
+    "createAccount": "खाता बनाउनुहोस्",
+    "joinUs": "हामीसँग सामेल हुनुहोस्",
+    "personalDetails": "व्यक्तिगत विवरण",
+    "fullNamePlaceholder": "पूरा नाम",
+    "emailPlaceholder": "इमेल",
+    "phonePlaceholder": "फोन",
+    "security": "सुरक्षा",
+    "passwordPlaceholder": "पासवर्ड",
+    "confirmPasswordPlaceholder": "पासवर्ड पुष्टि",
+    "deliveryLocation": "डेलिभरी स्थान",
+    "tapToSetLocation": "स्थान सेट गर्न ट्याप",
+    "locationSelected": "स्थान चयन भयो",
+    "setYourLocation": "स्थान सेट गर्नुहोस्",
+    "createAccountButton": "खाता बनाउनुहोस्",
+    "termsPrefix": "खाता बनाएर तपाईं हाम्रो ",
+    "termsOfService": "सेवा सर्तहरू",
+    "termsAnd": " र ",
+    "privacyPolicy": "गोपनीयता नीति",
+    "alreadyHaveAccount": "खाता छ?",
+    "signIn": "साइन इन →",
+    "passwordStrength": {
+      "tooWeak": "धेरै कमजोर",
+      "weak": "कमजोर",
+      "fair": "ठीक",
+      "strong": "बलियो",
+      "veryStrong": "धेरै बलियो"
+    },
+    "validation": {
+      "nameMinLength": "कम्तीमा २ अक्षर।",
+      "invalidEmail": "मान्य इमेल प्रविष्ट गर्नुहोस्।",
+      "invalidPhone": "मान्य फोन प्रविष्ट गर्नुहोस्।",
+      "weakPassword": "८+ अक्षर, ठूलो अक्षर, अंक, प्रतीक।",
+      "passwordMismatch": "पासवर्ड मेल खाँदैन।",
+      "locationRequiredTitle": "स्थान आवश्यक",
+      "locationRequiredMessage": "नक्सामा स्थान चयन गर्नुहोस्।"
+    },
+    "welcomeAboardTitle": "स्वागत छ! 🎉",
+    "welcomeAboardMessage": "खाता सिर्जना भयो।",
+    "registrationFailedTitle": "दर्ता असफल",
+    "networkErrorMessage": "नेटवर्क समस्या, पुनः प्रयास",
+    "gotIt": "ठीक छ",
+    "terms": {
+      "section1Title": "1. सर्तहरूको स्वीकृति",
+      "section1Body": "खाता बनाएर र CargoApp प्रयोग गरेर, तपाईं यी सेवा सर्तहरू पालना गर्न सहमत हुनुहुन्छ। यदि तपाईं सहमत हुनुहुन्न भने, कृपया हाम्रा सेवाहरू प्रयोग नगर्नुहोस्।",
+      "section2Title": "2. सेवाको प्रयोग",
+      "section2Body": "CargoApp ले कार्गो ढुवानी ट्र्याक र व्यवस्थापन गर्न प्लेटफर्म प्रदान गर्दछ। तपाईं यो सेवा केवल कानुनी उद्देश्यका लागि र यी सर्तहरूअनुसार प्रयोग गर्न सहमत हुनुहुन्छ।",
+      "section3Title": "3. खाता सम्बन्धी जिम्मेवारी",
+      "section3Body": "तपाईं आफ्नो खाता प्रमाणहरू गोप्य राख्न र आफ्नो खाताअन्तर्गत हुने सबै गतिविधिका लागि जिम्मेवार हुनुहुन्छ।",
+      "section4Title": "4. निषेधित गतिविधिहरू",
+      "section4Body": "तपाईंले CargoApp प्रयोग गरेर निषेधित वा गैरकानुनी सामान पठाउन, ठगी गर्न वा हाम्रो प्रणालीको कुनै पनि भागमा अनधिकृत पहुँच प्राप्त गर्ने प्रयास गर्न सक्नुहुन्न।",
+      "section5Title": "5. दायित्वको सीमा",
+      "section5Body": "सेवा प्रयोगबाट उत्पन्न हुने कुनै पनि अप्रत्यक्ष, आकस्मिक वा परिणामस्वरूप हुने क्षतिका लागि Captain Cargo जिम्मेवार हुने छैन।",
+      "section6Title": "6. सर्तहरूमा परिवर्तन",
+      "section6Body": "हामी कुनै पनि समयमा यी सर्तहरू अद्यावधिक गर्ने अधिकार सुरक्षित राख्छौं। परिवर्तनपछि पनि एप प्रयोग गरिरहनु नयाँ सर्तहरूको स्वीकृति मानिनेछ।",
+      "section7Title": "7. सम्पर्क",
+      "section7Body": "यी सर्तहरूबारे प्रश्न भएमा, हामीलाई यहाँ सम्पर्क गर्नुहोस् "
+    },
+    "privacy": {
+      "section1Title": "1. हामीले सङ्कलन गर्ने जानकारी",
+      "section1Body": "हामी तपाईंले प्रत्यक्ष रूपमा प्रदान गर्ने जानकारी सङ्कलन गर्छौं: नाम, इमेल ठेगाना, फोन नम्बर र सेवा सञ्चालन गर्न आवश्यक ढुवानीसम्बन्धी डेटा।",
+      "section2Title": "2. हामी तपाईंको जानकारी कसरी प्रयोग गर्छौं",
+      "section2Body": "तपाईंको जानकारी हाम्रा सेवाहरू प्रदान र सुधार गर्न, तपाईंको ढुवानीबारे महत्त्वपूर्ण सूचनाहरू पठाउन र तपाईंको खाताको सुरक्षा कायम गर्न प्रयोग गरिन्छ।",
+      "section3Title": "3. डेटा साझेदारी",
+      "section3Body": "हामी तपाईंको व्यक्तिगत जानकारी बेच्दैनौं। कडा गोपनीयता सम्झौताअन्तर्गत हाम्रो प्लेटफर्म सञ्चालनमा सहयोग गर्ने सेवा प्रदायकहरूसँग डेटा साझेदारी गर्न सक्छौं।",
+      "section4Title": "4. डेटा संरक्षण",
+      "section4Body": "तपाईंको खाता सक्रिय रहेसम्म वा सेवाहरू प्रदान गर्न आवश्यक रहेसम्म हामी तपाईंको डेटा राख्छौं। तपाईंले कुनै पनि समयमा आफ्नो खाता र सम्बन्धित डेटा मेटाउन अनुरोध गर्न सक्नुहुन्छ।",
+      "section5Title": "5. सुरक्षा",
+      "section5Body": "हामी तपाईंको व्यक्तिगत जानकारीलाई अनधिकृत पहुँच, खुलासा वा हानिबाट जोगाउन उद्योग-मानक सुरक्षा उपायहरू लागू गर्छौं।",
+      "section6Title": "6. सम्पर्क",
+      "section6Body": "गोपनीयतासम्बन्धी प्रश्नका लागि, हामीलाई यहाँ सम्पर्क गर्नुहोस् "
+    }
+  },
+  "forgotPassword": {
+    "title": "पासवर्ड बिर्सनुभयो?",
+    "subtitle": "खातामा फर्कौं",
+    "step1": {
+      "title": "पासवर्ड रिसेट",
+      "description": "इमेल प्रविष्ट गर्नुहोस्; टोकन पठाउँछौं।",
+      "accountEmail": "खाता इमेल",
+      "emailPlaceholder": "इमेल",
+      "infoText": "६-अक्षर टोकन पठाइन्छ; १५ मिनेटमा समाप्त।",
+      "sendButton": "टोकन पठाउनुहोस्"
+    },
+    "step2": {
+      "title": "नयाँ पासवर्ड",
+      "description": "टोकन प्रविष्ट गरी नयाँ पासवर्ड छान्नुहोस्।",
+      "tokenSentTo": "{{email}} मा टोकन पठाइएको छ",
+      "resetToken": "रिसेट टोकन",
+      "tokenPlaceholder": "टोकन प्रविष्ट गर्नुहोस्",
+      "newPassword": "नयाँ पासवर्ड",
+      "newPasswordPlaceholder": "नयाँ पासवर्ड",
+      "confirmPassword": "पासवर्ड पुष्टि",
+      "confirmPasswordPlaceholder": "नयाँ पासवर्ड पुष्टि",
+      "updateButton": "पासवर्ड अपडेट"
+    },
+    "steps": {
+      "email": "इमेल",
+      "newPassword": "नयाँ पासवर्ड"
+    },
+    "rules": {
+      "minLength": "८+ अक्षर",
+      "uppercase": "ठूलो अक्षर",
+      "number": "अंक (0-9)",
+      "specialChar": "विशेष प्रतीक"
+    },
+    "rememberPassword": "पासवर्ड याद छ?",
+    "signIn": "साइन इन →",
+    "passwordStrength": {
+      "tooWeak": "धेरै कमजोर",
+      "weak": "कमजोर",
+      "fair": "ठीक",
+      "strong": "बलियो",
+      "veryStrong": "धेरै बलियो"
+    },
+    "alerts": {
+      "emailRequiredTitle": "इमेल आवश्यक",
+      "emailRequiredMessage": "खाता इमेल प्रविष्ट गर्नुहोस्।",
+      "tokenSentTitle": "टोकन पठाइयो ✓",
+      "tokenSentMessage": "६-अक्षर टोकनका लागि इमेल जाँच गर्नुहोस्।",
+      "unableToSendTitle": "टोकन पठाउन सकिएन",
+      "unableToSendMessage": "टोकन पठाउन असफल।",
+      "missingInfoTitle": "जानकारी अपूर्ण",
+      "missingInfoMessage": "सबै फिल्ड पूरा गर्नुहोस्।",
+      "weakPasswordTitle": "कमजोर पासवर्ड",
+      "weakPasswordMessage": "८+ अक्षर, ठूलो अक्षर, अंक, प्रतीक।",
+      "mismatchTitle": "पासवर्ड मेल खाएन",
+      "mismatchMessage": "पासवर्ड मेल खाँदैन।",
+      "updatedTitle": "पासवर्ड अपडेट ✓",
+      "updatedMessage": "पासवर्ड रिसेट भयो।",
+      "resetFailedTitle": "रिसेट असफल",
+      "resetFailedMessage": "पासवर्ड रिसेट असफल।"
+    }
+  },
+  "profile": {
+    "guestGateMessage": "प्रोफाइल र खाता सेटिङका लागि लगइन",
+    "user": "प्रयोगकर्ता",
+    "notAvailable": "उपलब्ध छैन",
+    "notSet": "सेट छैन",
+    "customer": "ग्राहक",
+    "editProfile": "प्रोफाइल सम्पादन",
+    "profilePhoto": "प्रोफाइल फोटो",
+    "logOut": "लगआउट",
+    "stats": {
+      "totalShipments": "कुल ढुवानी",
+      "inTransit": "बाटोमा",
+      "delivered": "डेलिभर",
+      "pending": "पेन्डिङ"
+    },
+    "menu": {
+      "myProfile": {
+        "title": "मेरो प्रोफाइल",
+        "subtitle": "व्यक्तिगत विवरण हेर्न / अपडेट"
+      },
+      "addressBook": {
+        "title": "ठेगाना",
+        "subtitle": "सुरक्षित ठेगाना व्यवस्थापन"
+      },
+      "language": {
+        "title": "भाषा",
+        "subtitle": "भाषा चयन"
+      },
+      "support": {
+        "title": "मद्दत र समर्थन",
+        "subtitle": "आवश्यकता पर्दा मद्दत"
+      }
+    },
+    "errors": {
+      "loadFailedTitle": "त्रुटि",
+      "loadFailedMessage": "प्रोफाइल लोड भएन। पुनः प्रयास।"
+    }
+  },
+  "editProfile": {
+    "title": "प्रोफाइल सम्पादन",
+    "subtitle": "व्यक्तिगत जानकारी व्यवस्थापन",
+    "user": "प्रयोगकर्ता",
+    "roleBadge": "Captain Cargo प्रयोगकर्ता",
+    "fullName": "पूरा नाम",
+    "fullNamePlaceholder": "पूरा नाम",
+    "phoneNumber": "फोन",
+    "phoneNumberPlaceholder": "फोन",
+    "address": "ठेगाना",
+    "addressPlaceholder": "ठेगाना प्रविष्ट गर्नुहोस्",
+    "yourLocation": "तपाईंको स्थान",
+    "tapToChangeLocation": "स्थान बदल्न ट्याप",
+    "locationSelected": "स्थान चयन भयो",
+    "saveChanges": "परिवर्तन सुरक्षित",
+    "decorationTop": "तपाईंको कार्गो",
+    "decorationBottom": "हाम्रो प्राथमिकता",
+    "nav": {
+      "home": "होम",
+      "enquiries": "सोधपुछ",
+      "track": "ट्र्याक",
+      "profile": "प्रोफाइल"
+    },
+    "errors": {
+      "requiredTitle": "त्रुटि",
+      "requiredMessage": "नाम र फोन आवश्यक",
+      "updateSuccessTitle": "सफल",
+      "updateSuccessMessage": "प्रोफाइल अपडेट भयो",
+      "updateFailedTitle": "त्रुटि",
+      "updateFailedMessage": "प्रोफाइल अपडेट असफल"
+    }
+  },
+  "history": {
+    "title": "ढुवानी इतिहास",
+    "searchPlaceholder": "Tracking ID खोज्नुहोस्...",
+    "totalCost": "कुल लागत:",
+    "emptyText": "ढुवानी इतिहास छैन।"
+  },
+  "notifications": {
+    "title": "सूचनाहरू",
+    "markAllRead": "सबै पढिएको बनाउनुहोस्",
+    "emptyText": "नयाँ सूचना छैन"
+  },
+  "mapPicker": {
+    "screenTitle": "स्थान चयन",
+    "tapHint": "पिनका लागि नक्सामा ट्याप",
+    "selectedLocation": "चयन गरिएको स्थान",
+    "noLocationSelected": "स्थान चयन छैन",
+    "tapAnywhereHint": "स्थान चयन गर्न नक्सामा ट्याप",
+    "confirmLocation": "स्थान पुष्टि",
+    "alerts": {
+      "selectionRequiredTitle": "चयन आवश्यक",
+      "selectionRequiredMessage": "पहिले नक्सामा स्थान चयन गर्नुहोस्।",
+      "updatedTitle": "स्थान अपडेट",
+      "updatedMessage": "ठेगाना सुरक्षित भयो!",
+      "updateFailedTitle": "अपडेट असफल",
+      "updateFailedMessage": "स्थान अपडेट भएन। पुनः प्रयास।"
+    }
+  },
+  "myRequests": {
+    "title": "मेरा ",
+    "titleAccent": "अनुरोधहरू",
+    "subtitle": "कार्गो अनुरोध हेर्न / व्यवस्थापन",
+    "yourCargoRequests": "कार्गो अनुरोधहरू",
+    "requestsSubmitted_one": "{{count}} अनुरोध",
+    "requestsSubmitted_other": "{{count}} अनुरोधहरू",
+    "cargoRequest": "कार्गो अनुरोध",
+    "dateUnavailable": "मिति छैन",
+    "pickup": "पिकअप",
+    "dropoff": "ड्रपअफ",
+    "pickupAddressUnavailable": "पिकअप ठेगाना छैन",
+    "dropoffAddressUnavailable": "ड्रपअफ ठेगाना छैन",
+    "cargoDescription": "कार्गो विवरण",
+    "noCargoDescription": "विवरण छैन",
+    "invoice": "बीजक",
+    "noInvoice": "बीजक छैन",
+    "paymentStatus": "भुक्तानी स्थिति",
+    "walletDiscount": "वालेट छुट",
+    "totalAmount": "कुल रकम",
+    "payNow": "अहिले तिर्नुहोस्",
+    "loadingRequests": "अनुरोध लोड हुँदैछ...",
+    "noRequestsYet": "अहिलेसम्म अनुरोध छैन",
+    "noRequestsDescription": "अहिलेसम्म कार्गो अनुरोध छैन।",
+    "createRequest": "अनुरोध बनाउनुहोस्",
+    "errors": {
+      "loadFailedTitle": "त्रुटि",
+      "loadFailedMessage": "कार्गो अनुरोध लोड भएन"
+    }
+  },
+  "payment": {
+    "paymentSummary": "भुक्तानी सारांश",
+    "selectPayment": "भुक्तानी चयन",
+    "noRequestSelectedTitle": "पेन्डिङ भुक्तानी चयन छैन",
+    "noRequestSelectedDescription": "जारी राख्न अनुरोध चयन गर्नुहोस्।",
+    "manageMyRequests": "मेरा अनुरोध",
+    "invoiceSummary": "बीजक सारांश",
+    "invoiceNumber": "बीजक नं.",
+    "amountDue": "तिर्नुपर्ने",
+    "walletApplied": "वालेट प्रयोग",
+    "payableNow": "अहिले तिर्नुपर्ने",
+    "useWalletBalance": "वालेट ब्यालेन्स प्रयोग",
+    "available": "उपलब्ध: ريال {{amount}}",
+    "useMax": "अधिकतम",
+    "paymentMethod": "भुक्तानी विधि",
+    "methods": {
+      "directCash": "नगद",
+      "swipe": "स्वाइप",
+      "directBankTransfer": "बैंक ट्रान्सफर"
+    },
+    "scanAndTransfer": "स्क्यान र ट्रान्सफर",
+    "scanViaBankingApp": "बैंकिङ एपबाट स्क्यान",
+    "bankName": "बैंक",
+    "bankNameValue": "Alrajhi Bank",
+    "accountNo": "खाता नं.",
+    "iban": "IBAN",
+    "bankTransferWarning": "रकम ट्रान्सफरपछि पुष्टि गर्नुहोस्।",
+    "confirmSelection": "चयन पुष्टि",
+    "confirmTransferred": "रकम ट्रान्सफर गरें",
+    "alerts": {
+      "selectionRequiredTitle": "चयन आवश्यक",
+      "selectionRequiredMessage": "पहिले भुक्तानी विधि चयन गर्नुहोस्।",
+      "processedTitle": "भुक्तानी भयो",
+      "cashSwipeMessage": "{{method}} चयन। ड्राइभरसँग भुक्तानी पूरा गर्नुहोस्।",
+      "bankTransferMessage": "ट्रान्सफर सूचना प्राप्त। बीजक बैंक स्वीकृति पर्खिँदैछ।",
+      "failedTitle": "भुक्तानी असफल",
+      "failedMessage": "भुक्तानी प्रक्रिया असफल"
+    }
+  },
+  "rates": {
+    "unknownCountry": "अज्ञात देश",
+    "air": "हवाई",
+    "sea": "समुद्री",
+    "perKg": "प्रति Kg",
+    "headerTitle": "ढुवानी दर",
+    "headerSubtitle": "नवीनतम कार्गो दर हेर्नुहोस्",
+    "searchPlaceholder": "देश खोज्नुहोस्...",
+    "loadingRates": "दर लोड हुँदैछ...",
+    "noRatesFound": "दर भेटिएन",
+    "noRatesDescription": "यस खोजका लागि दर छैन।",
+    "footerNote": "मूल्यमा इन्धन शुल्क/कर लाग्न सक्छ।"
+  },
+  "support": {
+    "guestGateMessage": "ग्राहक सहायतालाई लगइन",
+    "helpTitlePrefix": "हामी कसरी ",
+    "helpTitleAccent": "मद्दत गर्न सक्छौं?",
+    "helpSubtitle": "हाम्रो टोली 24/7 उपलब्ध छ।",
+    "callUs": "कल गर्नुहोस्",
+    "emailUs": "इमेल गर्नुहोस्",
+    "chatOnWhatsapp": "WhatsApp च्याट",
+    "mainOffice": "मुख्य कार्यालय",
+    "officeAddress": "Khalidiya Tower 4, Floor 16, Riyadh, Saudi Arabia",
+    "emailSubject": "सहायता अनुरोध",
+    "whatsappGreeting": "नमस्ते",
+    "faq": {
+      "tracking": {
+        "question": "ढुवानी कसरी ट्र्याक गर्ने?",
+        "answer": "'Tracking' मा Tracking ID प्रविष्ट गर्नुहोस्।"
+      },
+      "prohibitedItems": {
+        "question": "निषेधित वस्तुहरू?",
+        "answer": "ज्वलनशील, विस्फोटक र गैरकानुनी वस्तुहरू निषेधित छन्।"
+      },
+      "rateCalculation": {
+        "question": "ढुवानी दर कसरी गणना हुन्छ?",
+        "answer": "वास्तविक वा आयतनात्मक तौलमध्ये बढीमा आधारित हुन्छ।"
+      }
+    }
+  },
+  "tracking": {
+    "guestGateMessage": "ढुवानी ट्र्याकिङका लागि लगइन",
+    "filters": {
+      "all": "सबै",
+      "processing": "प्रशोधन",
+      "invoiceCreated": "बीजक बन्यो",
+      "completed": "सम्पन्न",
+      "pending": "पेन्डिङ",
+      "accepted": "स्वीकृत",
+      "canceled": "रद्द"
+    },
+    "titlePrefix": "मेरा ",
+    "titleAccent": "ढुवानीहरू",
+    "subtitle": "ट्र्याक गर्न ढुवानी चयन",
+    "searchPlaceholder": "ढुवानी, रुट वा गन्तव्य खोज्नुहोस्...",
+    "shipment": "ढुवानी",
+    "noInvoice": "बीजक छैन",
+    "pickupAddressUnavailable": "पिकअप ठेगाना छैन",
+    "dropoffAddressUnavailable": "ड्रपअफ ठेगाना छैन",
+    "trackCargo": "कार्गो ट्र्याक गर्नुहोस्",
+    "noShipmentsTitle": "ट्र्याक गर्न ढुवानी छैन",
+    "noShipmentsDescription": "फिल्टर बदल्नुहोस् वा कार्गो अनुरोध बनाउनुहोस्।",
+    "detailsTitle": "ट्र्याकिङ विवरण",
+    "detailsSubtitle": "#{{id}} को प्रगति",
+    "updatedSuccessfully": "अपडेट भयो",
+    "pendingStep": "पेन्डिङ चरण",
+    "timeline": {
+      "orderPlaced": "अर्डर",
+      "processingAtHub": "हबमा प्रशोधन",
+      "inTransit": "बाटोमा",
+      "delivered": "डेलिभर",
+      "pending": "पेन्डिङ"
+    }
+  },
+  "wallet": {
+    "myWallet": "मेरो वालेट",
+    "totalBalance": "कुल ब्यालेन्स",
+    "availableBalance": "उपलब्ध ब्यालेन्स",
+    "lockedBalance": "लक ब्यालेन्स",
+    "cardLinked": "कार्ड लिंक",
+    "yes": "हो",
+    "actions": {
+      "topUp": "टप अप",
+      "send": "पठाउनुहोस्",
+      "history": "इतिहास",
+      "more": "थप"
+    },
+    "recentTransactions": "हालका कारोबार",
+    "viewAll": "सबै",
+    "user": "प्रयोगकर्ता",
+    "sampleTransactions": {
+      "topUp": "वालेट टप अप",
+      "sentTo": "पठाइयो",
+      "bookingPayment": "कार्गो बुकिङ भुक्तानी",
+      "refund": "फिर्ता"
+    }
+  },
+  "requestCargo": {
+    "headerTitle": "नयाँ कार्गो अनुरोध",
+    "headerSubtitle": "विश्वासका साथ कार्गो पठाउनुहोस्",
+    "shipmentDetails": "ढुवानी विवरण",
+    "shipmentDetailsSubtitle": "पिकअप, गन्तव्य र कार्गो जानकारी थप्नुहोस्",
+    "shipmentDetailsSubtext": "नयाँ अनुरोधका लागि।",
+    "route": "रुट",
+    "pickupLocation": "पिकअप स्थान",
+    "selectPickupFromMap": "नक्साबाट पिकअप चयन",
+    "dropoffLocation": "ड्रपअफ स्थान",
+    "selectDropoffFromMap": "नक्साबाट ड्रपअफ चयन",
+    "cargoDetails": "कार्गो विवरण",
+    "cargoDescriptionPlaceholder": "कार्गो विवरण *",
+    "weight": "तौल",
+    "weightPlaceholder": "तौल प्रविष्ट गर्नुहोस्",
+    "weightUnit": "kg",
+    "packages": "प्याकेजहरू",
+    "numberOfPackages": "प्याकेज संख्या",
+    "submitRequest": "अनुरोध पेश",
+    "nav": {
+      "home": "होम",
+      "enquiries": "सोधपुछ",
+      "track": "ट्र्याक",
+      "profile": "प्रोफाइल"
+    },
+    "modal": {
+      "confirmPickup": "पिकअप पुष्टि",
+      "description": "डिफल्ट पिकअप स्थान प्रयोग हुनेछ; आवश्यक परे बदल्नुहोस्।",
+      "pickupAddress": "पिकअप ठेगाना",
+      "loadingSavedAddress": "सुरक्षित ठेगाना लोड हुँदैछ...",
+      "changeLocation": "स्थान बदल्नुहोस्",
+      "confirmAndContinue": "पुष्टि गरी जारी"
+    },
+    "loadingLocation": "स्थान लोड हुँदैछ...",
+    "alerts": {
+      "incompleteTitle": "फर्म अपूर्ण",
+      "incompleteMessage": "पिकअप, ड्रपअफ र विवरण आवश्यक",
+      "sentTitle": "अनुरोध पठाइयो",
+      "sentMessage": "यातायात अनुरोध पेश भयो।",
+      "failedTitle": "पेश असफल",
+      "failedMessage": "अनुरोध पेश भएन"
+    }
+  },
+  "guestGate": {
+    "title": "लगइन आवश्यक",
+    "message": "यस खण्डका लागि लगइन",
+    "login": "लगइन",
+    "noAccount": "खाता छैन? ",
+    "createOne": "खाता बनाउनुहोस्"
+  },
+  "mapView": {
+    "searchPlaceholder": "स्थान खोज",
+    "missingApiKey": ".env मा GOOGLE_PLACES_API_KEY छैन",
+    "selectedLocation": "चयन गरिएको स्थान"
+  },
+  "alert": {
+    "defaultConfirm": "ठीक छ"
+  },
+  "statuses": {
+    "pending": "पेन्डिङ",
+    "processing": "प्रशोधन",
+    "accepted": "स्वीकृत",
+    "invoiceCreated": "बीजक बन्यो",
+    "completed": "सम्पन्न",
+    "canceled": "रद्द"
+  }
+}

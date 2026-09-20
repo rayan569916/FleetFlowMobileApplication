@@ -1,13 +1,17 @@
-import React, { useState, useRef, useEffect } from 'react';
+// screens/LoginScreen.js
+
+import React, { useState, useRef } from 'react';
+
 import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { API_URL } from '@env';
+
 import {
   View,
   Text,
-  TextInput,
-  TouchableOpacity,
   StyleSheet,
+  TouchableOpacity,
+  TextInput,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
@@ -15,376 +19,1287 @@ import {
   Animated,
   ActivityIndicator,
   Dimensions,
+  Image,
+  ImageBackground,
 } from 'react-native';
+
 import Icon from 'react-native-vector-icons/Ionicons';
-import { COLORS, SPACING, SHADOW } from '../constants/theme';
+import { useTranslation } from 'react-i18next';
+
 import { useAlert } from '../context/AlertContext';
+
+
+/* ============================================================
+   SCREEN
+============================================================ */
 
 const { width, height } = Dimensions.get('window');
 
-// ─── Theme ────────────────────────────────────────────────────────────────────
-const PURPLE = '#6C3483';
-const PURPLE_DARK = '#4C1D95';
+const DESIGN_WIDTH = 440;
+const scale = Math.min(width / DESIGN_WIDTH, 1);
+
+const s = value => Math.round(value * scale);
+const fs = (value, min = 9) => Math.max(s(value), min);
+
+
+/* ============================================================
+   REPLACE THESE WITH YOUR REAL ASSETS
+============================================================ */
+
+/*
+  You said you already have the logo and background.
+
+  Replace these URLs with your actual image URLs.
+
+  You can also replace them with require(...) later:
+
+  const LOGO_IMAGE = require('../assets/icons/...');
+  const BACKGROUND_IMAGE = require('../assets/icons/...');
+*/
+
+const LOGO_IMAGE = require('../assets/icons/app-logo.png');
+
+const BACKGROUND_IMAGE = require('../assets/icons/bg-new.png');
+
+
+
+/* ============================================================
+   COLORS
+============================================================ */
+
+const PURPLE = '#6421B5';
+const PURPLE_DARK = '#401B69';
+const PURPLE_DEEP = '#32105F';
+
 const PURPLE_LIGHT = '#EDE9FE';
-const YELLOW = '#F59E0B';
-const YELLOW_LIGHT = '#FFFBEB';
+
+const GOLD = '#F2D21B';
+
 const WHITE = '#FFFFFF';
-const SLATE = '#1E293B';
-const MUTED = '#94A3B8';
-const BORDER = '#E2E8F0';
-const BG = '#F8FAFC';
 
-// ─── Floating Label Input ─────────────────────────────────────────────────────
-const FloatingInput = ({
-  icon, label, value, onChange, onBlur,
-  touched, error, keyboardType = 'default',
-  autoCapitalize = 'none', secure, showSecure, onToggleSecure,
+const TEXT = '#24134F';
+const MUTED = '#77718A';
+
+const INPUT_BG = 'rgba(235,228,249,0.82)';
+const GLASS_BG = 'rgba(255,255,255,0.82)';
+
+
+/* ============================================================
+   INPUT
+============================================================ */
+
+const LoginInput = ({
+  icon,
+  placeholder,
+  value,
+  onChangeText,
+  secureTextEntry = false,
+  showPassword = false,
+  onTogglePassword,
 }) => {
-  const borderAnim = useRef(new Animated.Value(0)).current;
-  const floatAnim = useRef(new Animated.Value(value ? 1 : 0)).current;
-  const [focused, setFocused] = useState(false);
-
-  const hasError = touched && error;
-  const isValid = touched && !error && value.length > 0;
-
-  useEffect(() => {
-    if (value && !focused) {
-      Animated.timing(floatAnim, { toValue: 1, duration: 180, useNativeDriver: false }).start();
-    }
-  }, [value]);
-
-  const handleFocus = () => {
-    setFocused(true);
-    Animated.timing(borderAnim, { toValue: 1, duration: 180, useNativeDriver: false }).start();
-    Animated.timing(floatAnim, { toValue: 1, duration: 180, useNativeDriver: false }).start();
-  };
-
-  const handleBlur = () => {
-    setFocused(false);
-    Animated.timing(borderAnim, { toValue: 0, duration: 180, useNativeDriver: false }).start();
-    if (!value) Animated.timing(floatAnim, { toValue: 0, duration: 180, useNativeDriver: false }).start();
-    onBlur && onBlur();
-  };
-
-  const borderColor = borderAnim.interpolate({
-    inputRange: [0, 1],
-    outputRange: [hasError ? '#EF4444' : isValid ? '#10B981' : BORDER, PURPLE],
-  });
-
-  const labelTop    = floatAnim.interpolate({ inputRange: [0, 1], outputRange: [18, 5] });
-  const labelSize   = floatAnim.interpolate({ inputRange: [0, 1], outputRange: [14, 10] });
-  const labelColor  = floatAnim.interpolate({ inputRange: [0, 1], outputRange: [MUTED, PURPLE] });
 
   return (
-    <View style={fi.group}>
-      <Animated.View style={[
-        fi.wrapper,
-        { borderColor },
-        hasError && fi.wrapperError,
-        isValid && !focused && fi.wrapperValid,
-      ]}>
-        <View style={[fi.bar, {
-          backgroundColor: hasError ? '#EF4444' : isValid ? '#10B981' : focused ? PURPLE : 'transparent',
-        }]} />
-        <View style={fi.iconBox}>
-          <Icon name={icon} size={19}
-            color={hasError ? '#EF4444' : isValid ? '#10B981' : focused ? PURPLE : MUTED}
+    <View style={styles.inputContainer}>
+
+      <View style={styles.inputIcon}>
+        <Icon
+          name={icon}
+          size={s(22)}
+          color={PURPLE}
+        />
+      </View>
+
+      <TextInput
+        value={value}
+        onChangeText={onChangeText}
+        placeholder={placeholder}
+        placeholderTextColor="#9992AB"
+        secureTextEntry={secureTextEntry && !showPassword}
+        style={styles.input}
+        autoCapitalize="none"
+        autoCorrect={false}
+      />
+
+      {secureTextEntry && (
+        <TouchableOpacity
+          onPress={onTogglePassword}
+          style={styles.passwordToggle}
+          hitSlop={{
+            top: 10,
+            bottom: 10,
+            left: 10,
+            right: 10,
+          }}
+        >
+          <Icon
+            name={
+              showPassword
+                ? 'eye-off-outline'
+                : 'eye-outline'
+            }
+            size={s(21)}
+            color={PURPLE}
           />
-        </View>
-        <View style={fi.inputWrap}>
-          <Animated.Text style={[fi.label, { top: labelTop, fontSize: labelSize, color: hasError ? '#EF4444' : labelColor }]}>
-            {label}
-          </Animated.Text>
-          <TextInput
-            style={[fi.input, (focused || value) && fi.inputLifted]}
-            value={value}
-            onChangeText={onChange}
-            onFocus={handleFocus}
-            onBlur={handleBlur}
-            secureTextEntry={secure && !showSecure}
-            keyboardType={keyboardType}
-            autoCapitalize={autoCapitalize}
-            autoCorrect={false}
-          />
-        </View>
-        {secure && (
-          <TouchableOpacity onPress={onToggleSecure} style={fi.eyeBtn} hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}>
-            <Icon name={showSecure ? 'eye-off-outline' : 'eye-outline'} size={18} color={MUTED} />
-          </TouchableOpacity>
-        )}
-        {isValid && !secure && (
-          <View style={fi.check}>
-            <Icon name="checkmark" size={11} color={WHITE} />
-          </View>
-        )}
-      </Animated.View>
-      {hasError && (
-        <View style={fi.errRow}>
-          <Icon name="alert-circle" size={12} color="#EF4444" />
-          <Text style={fi.errText}>{error}</Text>
-        </View>
+        </TouchableOpacity>
       )}
+
     </View>
   );
 };
 
-const fi = StyleSheet.create({
-  group: { marginBottom: 16 },
-  wrapper: {
-    flexDirection: 'row', alignItems: 'center',
-    backgroundColor: WHITE, borderRadius: 16, height: 60,
-    borderWidth: 1.5, borderColor: BORDER, overflow: 'hidden',
-    shadowColor: '#000', shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.04, shadowRadius: 8, elevation: 2,
-  },
-  wrapperError: { borderColor: '#EF4444', backgroundColor: '#FFF8F8' },
-  wrapperValid: { borderColor: '#10B981' },
-  bar: { width: 4, height: '100%', borderTopLeftRadius: 14, borderBottomLeftRadius: 14 },
-  iconBox: { paddingHorizontal: 14, justifyContent: 'center', alignItems: 'center' },
-  inputWrap: { flex: 1, height: '100%', justifyContent: 'center' },
-  label: { position: 'absolute', left: 0, fontWeight: '700', letterSpacing: 0.4 },
-  input: { flex: 1, color: SLATE, fontSize: 15, paddingVertical: 0, paddingTop: 16, paddingLeft: 0 },
-  inputLifted: { opacity: 1 },
-  eyeBtn: { paddingHorizontal: 16 },
-  check: { width: 22, height: 22, borderRadius: 11, backgroundColor: '#10B981', justifyContent: 'center', alignItems: 'center', marginRight: 14 },
-  errRow: { flexDirection: 'row', alignItems: 'center', marginTop: 5, marginLeft: 4 },
-  errText: { fontSize: 11, color: '#EF4444', marginLeft: 4, fontWeight: '500' },
-});
 
-// ─── Main Component ───────────────────────────────────────────────────────────
+/* ============================================================
+   MAIN SCREEN
+============================================================ */
+
 export default function LoginScreen({ navigation }) {
-  const { showAlert } = useAlert();
-  const shake = useRef(new Animated.Value(0)).current;
 
-  const [form, setForm] = useState({ email: '', password: '' });
-  const [errors, setErrors] = useState({});
-  const [touched, setTouched] = useState({});
+  const { t } = useTranslation();
+  const { showAlert } = useAlert();
+
+  const shake = useRef(
+    new Animated.Value(0)
+  ).current;
+
+  const [form, setForm] = useState({
+    email: '',
+    password: '',
+  });
+
   const [showPass, setShowPass] = useState(false);
+
+  const [rememberMe, setRememberMe] = useState(true);
+
   const [loading, setLoading] = useState(false);
 
-  const validate = (field, value) => {
-    const errs = { ...errors };
-    if (field === 'email') {
-      errs.email = /^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$/.test(value.trim()) ? '' : 'Enter a valid email';
-    }
-    if (field === 'password') {
-      errs.password = value.length < 1 ? 'Password is required' : '';
-    }
-    setErrors(errs);
-    return errs;
-  };
 
-  const handleChange = (field, value) => {
-    setForm(f => ({ ...f, [field]: value }));
-    if (touched[field]) validate(field, value);
-  };
+  /* ==========================================================
+     SHAKE
+  ========================================================== */
 
-  const handleBlur = field => {
-    setTouched(t => ({ ...t, [field]: true }));
-    validate(field, form[field]);
-  };
+  const triggerShake = () => {
 
-  const triggerShake = () =>
     Animated.sequence([
-      Animated.timing(shake, { toValue: 10, duration: 50, useNativeDriver: true }),
-      Animated.timing(shake, { toValue: -10, duration: 50, useNativeDriver: true }),
-      Animated.timing(shake, { toValue: 6, duration: 50, useNativeDriver: true }),
-      Animated.timing(shake, { toValue: 0, duration: 50, useNativeDriver: true }),
+      Animated.timing(shake, {
+        toValue: 10,
+        duration: 50,
+        useNativeDriver: true,
+      }),
+
+      Animated.timing(shake, {
+        toValue: -10,
+        duration: 50,
+        useNativeDriver: true,
+      }),
+
+      Animated.timing(shake, {
+        toValue: 6,
+        duration: 50,
+        useNativeDriver: true,
+      }),
+
+      Animated.timing(shake, {
+        toValue: 0,
+        duration: 50,
+        useNativeDriver: true,
+      }),
     ]).start();
+  };
+
+
+  /* ==========================================================
+     LOGIN
+  ========================================================== */
 
   const handleLogin = async () => {
-    setTouched({ email: true, password: true });
-    const re = /^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$/;
-    const errs = {
-      email: !re.test(form.email.trim()) ? 'Enter a valid email' : '',
-      password: form.password.length < 1 ? 'Password is required' : '',
-    };
-    setErrors(errs);
-    if (Object.values(errs).some(e => e)) { triggerShake(); return; }
+
+    const email = form.email.trim();
+
+    if (!email) {
+      showAlert({
+        title: t('login.validation.emailRequiredTitle'),
+        message: t('login.validation.emailRequiredMessage'),
+        type: 'error',
+      });
+
+      triggerShake();
+      return;
+    }
+
+    if (!form.password) {
+      showAlert({
+        title: t('login.validation.emailRequiredTitle'),
+        message: t('login.validation.passwordRequiredMessage'),
+        type: 'error',
+      });
+
+      triggerShake();
+      return;
+    }
+
+    const emailRegex =
+      /^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$/;
+
+    if (!emailRegex.test(email)) {
+
+      showAlert({
+        title: t('login.validation.emailRequiredTitle'),
+        message: t('login.validation.invalidEmailMessage'),
+        type: 'error',
+      });
+
+      triggerShake();
+      return;
+    }
+
 
     setLoading(true);
+
     try {
-      const res = await axios.post(`${API_URL}/api/mobile/auth_mobile/login`, {
-        email: form.email.trim().toLowerCase(),
-        password: form.password,
+
+      const res = await axios.post(
+        `${API_URL}/api/mobile/auth_mobile/login`,
+        {
+          email: email.toLowerCase(),
+          password: form.password,
+        }
+      );
+
+
+      if (res.data.token) {
+
+        await AsyncStorage.setItem(
+          'token',
+          res.data.token
+        );
+
+      }
+
+
+      showAlert({
+        title: t('login.welcomeBackAlertTitle'),
+        message: res.data.message,
+        type: 'success',
+
+        onConfirm: () =>
+          navigation.navigate('HomeTabs'),
       });
-      if (res.data.token) await AsyncStorage.setItem('token', res.data.token);
-      showAlert({ title: 'Welcome back!', message: res.data.message, type: 'success', onConfirm: () => navigation.navigate('HomeTabs') });
+
+
     } catch (e) {
-      console.log('Detailed Login Error:', JSON.stringify(e, null, 2));
-      console.log('Error Message:', e.message);
-      console.log('Error Config URL:', e.config?.url);
-      
-      const msg = e.response?.data?.message || e.message || 'Network error, please try again';
-      showAlert({ title: 'Login Failed', message: `[${e.code || 'ERR'}] ${msg}`, type: 'error' });
+
+      console.log(
+        'Detailed Login Error:',
+        JSON.stringify(e, null, 2)
+      );
+
+      const msg =
+        e.response?.data?.message ||
+        e.message ||
+        t('common.networkError');
+
+
+      showAlert({
+        title: t('login.loginFailedTitle'),
+        message: msg,
+        type: 'error',
+      });
+
     } finally {
+
       setLoading(false);
+
     }
   };
 
+
+  /* ==========================================================
+     GOOGLE
+  ========================================================== */
+
+  const handleGoogleLogin = () => {
+
+    // Connect your existing Google OAuth flow here.
+
+    console.log('Google login pressed');
+
+  };
+
+
+  /* ==========================================================
+     MICROSOFT
+  ========================================================== */
+
+  const handleMicrosoftLogin = () => {
+
+    // Connect your Microsoft OAuth flow here.
+
+    console.log('Microsoft login pressed');
+
+  };
+
+
+  /* ==========================================================
+     RENDER
+  ========================================================== */
+
   return (
-    <View style={s.root}>
-      <StatusBar barStyle="light-content" backgroundColor="transparent" translucent />
-      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : 'height'} style={{ flex: 1 }}>
-        <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
 
-          {/* ── Hero Header ── */}
-          <View style={s.hero}>
-            {/* Decorative orbs */}
-            <View style={s.orb1} />
-            <View style={s.orb2} />
-            <View style={s.orb3} />
-            <View style={s.orbAccent} />
+    <View style={styles.root}>
 
-            {/* Badge */}
-            <View style={s.badge}>
-              <Icon name="cube-outline" size={13} color={YELLOW} />
-              <Text style={s.badgeText}>CargoApp</Text>
+      <StatusBar
+        translucent
+        backgroundColor="transparent"
+        barStyle="dark-content"
+      />
+
+
+      <ImageBackground
+        source={BACKGROUND_IMAGE }
+        style={styles.background}
+        resizeMode="cover"
+      >
+
+        {/* ==================================================
+            SOFT OVERLAY
+        ================================================== */}
+
+        <View style={styles.backgroundOverlay} />
+
+
+        <KeyboardAvoidingView
+          behavior={
+            Platform.OS === 'ios'
+              ? 'padding'
+              : 'height'
+          }
+          style={styles.keyboard}
+        >
+
+          <ScrollView
+            showsVerticalScrollIndicator={false}
+            keyboardShouldPersistTaps="handled"
+            contentContainerStyle={styles.scroll}
+          >
+
+
+            {/* ==================================================
+                TOP WELCOME
+            ================================================== */}
+
+            <View style={styles.topWelcome}>
+
+              <Text style={styles.topWelcomeTitle}>
+                {t('login.welcomeBack')}
+              </Text>
+
+              <Text style={styles.topWelcomeSub}>
+                {t('login.loginToContinue')}
+              </Text>
+
             </View>
 
-            {/* Icon */}
-            <View style={s.heroIcon}>
-              <Icon name="log-in-outline" size={30} color={WHITE} />
+
+            {/* ==================================================
+                BRANDING
+            ================================================== */}
+
+            <View style={styles.brandSection}>
+
+              <View style={styles.logoGlow}>
+
+                <Image
+                  source={LOGO_IMAGE }
+                  style={styles.logo}
+                  resizeMode="contain"
+                />
+
+              </View>
+
+
+              <Text style={styles.brandTitle}>
+                {t('home.brand.captain')}
+              </Text>
+
+
+              <View style={styles.cargoRow}>
+
+                <View style={styles.goldLine} />
+
+                <Text style={styles.cargoText}>
+                  {t('home.brand.cargo')}
+                </Text>
+
+                <View style={styles.goldLine} />
+
+              </View>
+
+
+              <Text style={styles.tagline}>
+                {t('home.brand.tagline')}
+              </Text>
+
             </View>
-            <Text style={s.heroTitle}>Welcome Back</Text>
-            <Text style={s.heroSub}>Sign in to your account</Text>
 
-            {/* Chips */}
-            <View style={s.chips}>
-              {[['shield-checkmark-outline', 'Secure'], ['flash-outline', 'Fast'], ['globe-outline', 'Global']].map(([ic, tx], i) => (
-                <View key={i} style={s.chip}>
-                  <Icon name={ic} size={12} color={YELLOW} />
-                  <Text style={s.chipText}>{tx}</Text>
-                </View>
-              ))}
-            </View>
-          </View>
 
-          {/* ── Form Card ── */}
-          <View style={s.card}>
-            <View style={s.sectionRow}>
-              <View style={s.sectionDot}><Icon name="lock-closed" size={11} color={WHITE} /></View>
-              <Text style={s.sectionLabel}>LOGIN CREDENTIALS</Text>
-            </View>
+            {/* ==================================================
+                LOGIN CARD
+            ================================================== */}
 
-            <FloatingInput
-              icon="mail-outline" label="Email Address"
-              value={form.email} onChange={v => handleChange('email', v)}
-              onBlur={() => handleBlur('email')}
-              touched={touched.email} error={errors.email}
-              keyboardType="email-address"
-            />
-            <FloatingInput
-              icon="lock-closed-outline" label="Password"
-              value={form.password} onChange={v => handleChange('password', v)}
-              onBlur={() => handleBlur('password')}
-              touched={touched.password} error={errors.password}
-              secure showSecure={showPass} onToggleSecure={() => setShowPass(v => !v)}
-            />
+            <Animated.View
+              style={[
+                styles.loginCard,
+                {
+                  transform: [
+                    {
+                      translateX: shake,
+                    },
+                  ],
+                },
+              ]}
+            >
 
-            <TouchableOpacity style={s.forgotBtn} onPress={() => navigation.navigate('ForgotPassword')}>
-              <Text style={s.forgotText}>Forgot Password?</Text>
-            </TouchableOpacity>
 
-            <Animated.View style={{ transform: [{ translateX: shake }] }}>
-              <TouchableOpacity style={[s.submitBtn, loading && { opacity: 0.75 }]} onPress={handleLogin} disabled={loading} activeOpacity={0.85}>
-                {loading
-                  ? <ActivityIndicator color={WHITE} size="small" />
-                  : <>
-                      <Icon name="log-in-outline" size={19} color={WHITE} style={{ marginRight: 10 }} />
-                      <Text style={s.submitText}>Secure Sign In</Text>
-                    </>
+
+              {/* ==================================================
+                  EMAIL
+              ================================================== */}
+
+              <LoginInput
+                icon="person-outline"
+                placeholder={t('login.emailPlaceholder')}
+                value={form.email}
+                onChangeText={value =>
+                  setForm(prev => ({
+                    ...prev,
+                    email: value,
+                  }))
                 }
+              />
+
+
+              {/* ==================================================
+                  PASSWORD
+              ================================================== */}
+
+              <LoginInput
+                icon="lock-closed-outline"
+                placeholder={t('login.passwordPlaceholder')}
+                value={form.password}
+                onChangeText={value =>
+                  setForm(prev => ({
+                    ...prev,
+                    password: value,
+                  }))
+                }
+                secureTextEntry
+                showPassword={showPass}
+                onTogglePassword={() =>
+                  setShowPass(prev => !prev)
+                }
+              />
+
+
+              {/* ==================================================
+                  REMEMBER / FORGOT
+              ================================================== */}
+
+              <View style={styles.optionsRow}>
+
+                <TouchableOpacity
+                  style={styles.rememberRow}
+                  onPress={() =>
+                    setRememberMe(prev => !prev)
+                  }
+                >
+
+                  <View
+                    style={[
+                      styles.checkbox,
+                      rememberMe &&
+                        styles.checkboxActive,
+                    ]}
+                  >
+
+                    {rememberMe && (
+                      <Icon
+                        name="checkmark"
+                        size={s(15)}
+                        color={WHITE}
+                      />
+                    )}
+
+                  </View>
+
+                  <Text style={styles.rememberText}>
+                    {t('login.rememberMe')}
+                  </Text>
+
+                </TouchableOpacity>
+
+
+                <TouchableOpacity
+                  onPress={() =>
+                    navigation.navigate(
+                      'ForgotPassword'
+                    )
+                  }
+                >
+
+                  <Text style={styles.forgotText}>
+                    {t('login.forgotPassword')}
+                  </Text>
+
+                </TouchableOpacity>
+
+              </View>
+
+
+              {/* ==================================================
+                  LOGIN BUTTON
+              ================================================== */}
+
+              <TouchableOpacity
+                style={[
+                  styles.loginButton,
+                  loading &&
+                    styles.loginButtonDisabled,
+                ]}
+                onPress={handleLogin}
+                disabled={loading}
+                activeOpacity={0.88}
+              >
+
+                {loading ? (
+
+                  <ActivityIndicator
+                    color={WHITE}
+                    size="small"
+                  />
+
+                ) : (
+
+                  <>
+                    <Text style={styles.loginButtonText}>
+                      {t('login.logIn')}
+                    </Text>
+
+                    <View style={styles.loginArrow}>
+
+                      <Icon
+                        name="arrow-forward"
+                        size={s(22)}
+                        color={WHITE}
+                      />
+
+                    </View>
+                  </>
+
+                )}
+
               </TouchableOpacity>
+
+
+              {/* ==================================================
+                  OR
+              ================================================== */}
+
+              <View style={styles.orRow}>
+
+                <View style={styles.orLine} />
+
+                <Text style={styles.orText}>
+                  {t('login.or')}
+                </Text>
+
+                <View style={styles.orLine} />
+
+              </View>
+
+
+
+
+              {/* ==================================================
+                  SIGN UP
+              ================================================== */}
+
+              <View style={styles.signupRow}>
+
+                <Text style={styles.signupText}>
+                  {t('login.noAccount')}
+                </Text>
+
+
+                <TouchableOpacity
+                  onPress={() =>
+                    navigation.navigate('SignUp')
+                  }
+                  style={styles.signupButton}
+                >
+
+                  <Text style={styles.signupLink}>
+                    {t('login.signUp')}
+                  </Text>
+
+                  <Icon
+                    name="arrow-forward"
+                    size={s(16)}
+                    color={PURPLE}
+                  />
+
+                </TouchableOpacity>
+
+              </View>
+
+
             </Animated.View>
 
-            <View style={s.divider}><View style={s.divLine} /><Text style={s.divText}>or</Text><View style={s.divLine} /></View>
 
-            <View style={s.bottomRow}>
-              <Text style={s.bottomNote}>Don't have an account?  </Text>
-              <TouchableOpacity onPress={() => navigation.navigate('SignUp')}>
-                <Text style={s.bottomLink}>Create Account →</Text>
-              </TouchableOpacity>
-            </View>
-          </View>
+            {/* Bottom spacing for the background artwork */}
 
-        </ScrollView>
-      </KeyboardAvoidingView>
+            <View style={styles.bottomSpacer} />
+
+          </ScrollView>
+
+        </KeyboardAvoidingView>
+
+      </ImageBackground>
+
     </View>
   );
 }
 
-const s = StyleSheet.create({
-  root: { flex: 1, backgroundColor: PURPLE },
-  scroll: { flexGrow: 1 },
 
-  // Hero
-  hero: {
-    paddingTop: 54,
-    paddingBottom: 44,
-    paddingHorizontal: 24,
-    position: 'relative',
-    overflow: 'hidden',
-  },
-  orb1: { position: 'absolute', width: 220, height: 220, borderRadius: 110, backgroundColor: 'rgba(255,255,255,0.07)', top: -70, right: -50 },
-  orb2: { position: 'absolute', width: 140, height: 140, borderRadius: 70, backgroundColor: 'rgba(245,158,11,0.14)', bottom: 0, left: -40 },
-  orb3: { position: 'absolute', width: 80, height: 80, borderRadius: 40, backgroundColor: 'rgba(255,255,255,0.05)', top: 80, right: 60 },
-  orbAccent: { position: 'absolute', width: 16, height: 16, borderRadius: 8, backgroundColor: YELLOW, opacity: 0.6, top: 120, left: 30 },
+/* ============================================================
+   STYLES
+============================================================ */
 
-  badge: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-end', backgroundColor: 'rgba(255,255,255,0.1)', paddingHorizontal: 12, paddingVertical: 6, borderRadius: 20, gap: 6, marginBottom: 28 },
-  badgeText: { color: WHITE, fontSize: 12, fontWeight: '700', letterSpacing: 0.3 },
+const styles = StyleSheet.create({
 
-  heroIcon: { width: 68, height: 68, borderRadius: 22, backgroundColor: 'rgba(255,255,255,0.15)', justifyContent: 'center', alignItems: 'center', marginBottom: 18, borderWidth: 1, borderColor: 'rgba(255,255,255,0.2)' },
-  heroTitle: { fontSize: 32, fontWeight: '900', color: WHITE, letterSpacing: -0.5 },
-  heroSub: { fontSize: 14, color: 'rgba(255,255,255,0.6)', marginTop: 6, fontWeight: '500', marginBottom: 20 },
-
-  chips: { flexDirection: 'row', gap: 10 },
-  chip: { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(255,255,255,0.1)', paddingHorizontal: 10, paddingVertical: 6, borderRadius: 20, gap: 5 },
-  chipText: { color: 'rgba(255,255,255,0.85)', fontSize: 11, fontWeight: '700' },
-
-  // Card
-  card: {
+  root: {
     flex: 1,
-    backgroundColor: BG,
-    borderTopLeftRadius: 36,
-    borderTopRightRadius: 36,
-    paddingHorizontal: 24,
-    paddingTop: 30,
-    paddingBottom: 48,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: -6 },
-    shadowOpacity: 0.08,
-    shadowRadius: 16,
-    elevation: 14,
+    backgroundColor: '#EDE9FE',
   },
 
-  sectionRow: { flexDirection: 'row', alignItems: 'center', marginBottom: 22 },
-  sectionDot: { width: 24, height: 24, borderRadius: 8, backgroundColor: PURPLE, justifyContent: 'center', alignItems: 'center', marginRight: 10 },
-  sectionLabel: { fontSize: 11, fontWeight: '800', color: SLATE, letterSpacing: 1.2 },
 
-  forgotBtn: { alignSelf: 'flex-end', marginBottom: 22, marginTop: -4 },
-  forgotText: { color: PURPLE, fontWeight: '700', fontSize: 13 },
+  /* ==========================================================
+     BACKGROUND
+  ========================================================== */
 
-  submitBtn: {
-    backgroundColor: PURPLE,
-    height: 56,
-    borderRadius: 16,
-    flexDirection: 'row',
-    justifyContent: 'center',
+  background: {
+    flex: 1,
+    width: '100%',
+    minHeight: height,
+  },
+
+  backgroundOverlay: {
+    ...StyleSheet.absoluteFillObject,
+
+    backgroundColor:
+      'rgba(245,241,255,0.16)',
+  },
+
+  keyboard: {
+    flex: 1,
+  },
+
+  scroll: {
+    flexGrow: 1,
+
+    paddingTop: s(25),
+    paddingHorizontal: s(22),
+
+    paddingBottom: s(35),
+  },
+
+
+  /* ==========================================================
+     TOP WELCOME
+  ========================================================== */
+
+  topWelcome: {
+    alignItems: 'flex-end',
+
+    paddingTop: s(20),
+
+    paddingRight: s(5),
+
+    marginBottom: s(25),
+  },
+
+  topWelcomeTitle: {
+    color: PURPLE_DEEP,
+
+    fontSize: fs(17, 15),
+
+    fontWeight: '900',
+
+    letterSpacing: -0.2,
+  },
+
+  topWelcomeSub: {
+    color: '#513B76',
+
+    fontSize: fs(13, 11),
+
+    fontWeight: '500',
+
+    marginTop: s(4),
+  },
+
+
+  /* ==========================================================
+     BRANDING
+  ========================================================== */
+
+  brandSection: {
     alignItems: 'center',
+
+    marginBottom: s(25),
+  },
+
+  logoGlow: {
+    width: s(116),
+    height: s(116),
+
+    borderRadius: s(27),
+
+    alignItems: 'center',
+    justifyContent: 'center',
+    shadowColor: GOLD,
+
+    shadowOffset: {
+      width: 0,
+      height: s(7),
+    },
+
+    shadowOpacity: 0.30,
+
+    shadowRadius: s(15),
+
+    elevation: 10,
+  },
+
+  logo: {
+    width: s(103),
+    height: s(103),
+
+    borderRadius: s(24),
+  },
+
+  brandTitle: {
+    color: PURPLE_DARK,
+
+    fontSize: fs(37, 30),
+
+    fontWeight: '900',
+
+    letterSpacing: 1.5,
+
+    marginTop: s(10),
+  },
+
+  cargoRow: {
+    flexDirection: 'row',
+
+    alignItems: 'center',
+
+    justifyContent: 'center',
+
+    marginTop: s(1),
+  },
+
+  goldLine: {
+    width: s(27),
+    height: s(2),
+
+    backgroundColor: GOLD,
+
+    marginHorizontal: s(8),
+
+    borderRadius: 2,
+  },
+
+  cargoText: {
+    color: '#D89F00',
+
+    fontSize: fs(27, 22),
+
+    fontWeight: '900',
+
+    letterSpacing: 1,
+  },
+
+  tagline: {
+    color: PURPLE_DARK,
+
+    fontSize: fs(11, 9),
+
+    fontWeight: '700',
+
+    letterSpacing: 2.8,
+
+    marginTop: s(10),
+  },
+
+
+  /* ==========================================================
+     LOGIN CARD
+  ========================================================== */
+
+  loginCard: {
+    width: '100%',
+
+    backgroundColor:
+      'rgba(255,255,255,0.84)',
+
+    borderRadius: s(30),
+
+    borderWidth: 1,
+
+    borderColor:
+      'rgba(255,255,255,0.90)',
+
+    paddingHorizontal: s(24),
+
+    paddingTop: s(27),
+
+    paddingBottom: s(27),
+
     shadowColor: PURPLE,
-    shadowOffset: { width: 0, height: 8 },
-    shadowOpacity: 0.35,
-    shadowRadius: 16,
+
+    shadowOffset: {
+      width: 0,
+      height: s(8),
+    },
+
+    shadowOpacity: 0.14,
+
+    shadowRadius: s(22),
+
     elevation: 8,
   },
-  submitText: { color: WHITE, fontSize: 16, fontWeight: '800', letterSpacing: 0.4 },
 
-  divider: { flexDirection: 'row', alignItems: 'center', marginVertical: 24 },
-  divLine: { flex: 1, height: 1, backgroundColor: BORDER },
-  divText: { color: MUTED, fontSize: 12, fontWeight: '600', marginHorizontal: 12 },
 
-  bottomRow: { flexDirection: 'row', justifyContent: 'center', alignItems: 'center' },
-  bottomNote: { color: MUTED, fontSize: 13, fontWeight: '500' },
-  bottomLink: { color: PURPLE, fontWeight: '800', fontSize: 13 },
+  /* ==========================================================
+     LOGIN HEADER
+  ========================================================== */
+
+  loginTitle: {
+    color: '#24104D',
+
+    fontSize: fs(28, 24),
+
+    fontWeight: '900',
+
+    letterSpacing: -0.6,
+  },
+
+  loginDescription: {
+    color: '#817A91',
+
+    fontSize: fs(14, 12),
+
+    lineHeight: s(20),
+
+    fontWeight: '500',
+
+    marginTop: s(6),
+
+    marginBottom: s(20),
+  },
+
+
+  /* ==========================================================
+     INPUTS
+  ========================================================== */
+
+  inputContainer: {
+    height: s(58),
+
+    width: '100%',
+
+    flexDirection: 'row',
+
+    alignItems: 'center',
+
+    backgroundColor: INPUT_BG,
+
+    borderRadius: s(16),
+
+    marginBottom: s(12),
+
+    paddingHorizontal: s(15),
+
+    borderWidth: 1,
+
+    borderColor:
+      'rgba(255,255,255,0.45)',
+  },
+
+  inputIcon: {
+    width: s(34),
+
+    alignItems: 'flex-start',
+
+    justifyContent: 'center',
+  },
+
+  input: {
+    flex: 1,
+
+    height: '100%',
+
+    color: TEXT,
+
+    fontSize: fs(14, 12),
+
+    fontWeight: '500',
+
+    paddingVertical: 0,
+  },
+
+  passwordToggle: {
+    width: s(32),
+
+    height: '100%',
+
+    alignItems: 'center',
+
+    justifyContent: 'center',
+  },
+
+
+  /* ==========================================================
+     REMEMBER / FORGOT
+  ========================================================== */
+
+  optionsRow: {
+    flexDirection: 'row',
+
+    alignItems: 'center',
+
+    justifyContent: 'space-between',
+
+    marginTop: s(1),
+
+    marginBottom: s(17),
+  },
+
+  rememberRow: {
+    flexDirection: 'row',
+
+    alignItems: 'center',
+  },
+
+  checkbox: {
+    width: s(25),
+
+    height: s(25),
+
+    borderRadius: s(5),
+
+    borderWidth: 1.5,
+
+    borderColor: PURPLE,
+
+    alignItems: 'center',
+
+    justifyContent: 'center',
+
+    marginRight: s(8),
+  },
+
+  checkboxActive: {
+    backgroundColor: PURPLE,
+
+    borderColor: PURPLE,
+  },
+
+  rememberText: {
+    color: '#5D5270',
+
+    fontSize: fs(12, 10),
+
+    fontWeight: '600',
+  },
+
+  forgotText: {
+    color: PURPLE,
+
+    fontSize: fs(12, 10),
+
+    fontWeight: '800',
+  },
+
+
+  /* ==========================================================
+     LOGIN BUTTON
+  ========================================================== */
+
+  loginButton: {
+    height: s(58),
+
+    borderRadius: s(30),
+
+    backgroundColor: PURPLE,
+
+    flexDirection: 'row',
+
+    alignItems: 'center',
+
+    justifyContent: 'center',
+
+    shadowColor: PURPLE,
+
+    shadowOffset: {
+      width: 0,
+      height: s(7),
+    },
+
+    shadowOpacity: 0.38,
+
+    shadowRadius: s(13),
+
+    elevation: 8,
+  },
+
+  loginButtonDisabled: {
+    opacity: 0.72,
+  },
+
+  loginButtonText: {
+    color: WHITE,
+
+    fontSize: fs(17, 14),
+
+    fontWeight: '900',
+
+    letterSpacing: 0.2,
+  },
+
+  loginArrow: {
+    width: s(35),
+
+    height: s(35),
+
+    alignItems: 'center',
+
+    justifyContent: 'center',
+
+    marginLeft: s(16),
+  },
+
+
+  /* ==========================================================
+     OR
+  ========================================================== */
+
+  orRow: {
+    flexDirection: 'row',
+
+    alignItems: 'center',
+
+    marginVertical: s(19),
+  },
+
+  orLine: {
+    flex: 1,
+
+    height: 1,
+
+    backgroundColor:
+      'rgba(100,33,181,0.35)',
+  },
+
+  orText: {
+    color: '#766D84',
+
+    fontSize: fs(11, 9),
+
+    fontWeight: '700',
+
+    marginHorizontal: s(12),
+  },
+
+
+  /* ==========================================================
+     SOCIAL
+  ========================================================== */
+
+  socialRow: {
+    flexDirection: 'row',
+
+    gap: s(10),
+  },
+
+  socialButton: {
+    flex: 1,
+
+    minHeight: s(70),
+
+    borderRadius: s(16),
+
+    backgroundColor: WHITE,
+
+    flexDirection: 'row',
+
+    alignItems: 'center',
+
+    paddingHorizontal: s(12),
+
+    shadowColor: '#000',
+
+    shadowOffset: {
+      width: 0,
+      height: 3,
+    },
+
+    shadowOpacity: 0.07,
+
+    shadowRadius: 8,
+
+    elevation: 3,
+  },
+
+  socialSmall: {
+    color: '#827A8D',
+
+    fontSize: fs(9, 8),
+
+    fontWeight: '500',
+  },
+
+  socialName: {
+    color: '#211344',
+
+    fontSize: fs(13, 11),
+
+    fontWeight: '900',
+
+    marginTop: s(2),
+  },
+
+
+  /* ==========================================================
+     GOOGLE
+  ========================================================== */
+
+  googleIcon: {
+    width: s(34),
+
+    height: s(34),
+
+    alignItems: 'center',
+
+    justifyContent: 'center',
+
+    marginRight: s(8),
+  },
+
+  googleG: {
+    fontSize: fs(25, 21),
+
+    fontWeight: '900',
+
+    color: '#4285F4',
+  },
+
+
+  /* ==========================================================
+     MICROSOFT
+  ========================================================== */
+
+  microsoftIcon: {
+    width: s(30),
+
+    height: s(30),
+
+    flexDirection: 'row',
+
+    flexWrap: 'wrap',
+
+    gap: s(2),
+
+    marginRight: s(8),
+  },
+
+  msSquare1: {
+    width: s(13),
+    height: s(13),
+
+    backgroundColor: '#F35325',
+  },
+
+  msSquare2: {
+    width: s(13),
+    height: s(13),
+
+    backgroundColor: '#81BC06',
+  },
+
+  msSquare3: {
+    width: s(13),
+    height: s(13),
+
+    backgroundColor: '#05A6F0',
+  },
+
+  msSquare4: {
+    width: s(13),
+    height: s(13),
+
+    backgroundColor: '#FFBA08',
+  },
+
+
+  /* ==========================================================
+     SIGN UP
+  ========================================================== */
+
+  signupRow: {
+    flexDirection: 'row',
+
+    alignItems: 'center',
+
+    justifyContent: 'center',
+
+    marginTop: s(22),
+  },
+
+  signupText: {
+    color: '#675E78',
+
+    fontSize: fs(11, 9),
+
+    fontWeight: '500',
+  },
+
+  signupButton: {
+    flexDirection: 'row',
+
+    alignItems: 'center',
+
+    marginLeft: s(5),
+  },
+
+  signupLink: {
+    color: PURPLE,
+
+    fontSize: fs(12, 10),
+
+    fontWeight: '900',
+
+    marginRight: s(4),
+  },
+
+
+  /* ==========================================================
+     BOTTOM
+  ========================================================== */
+
+  bottomSpacer: {
+    height: s(35),
+  },
+
 });

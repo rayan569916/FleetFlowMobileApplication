@@ -1,0 +1,598 @@
+{
+  "common": {
+    "cancel": "বাতিল",
+    "save": "সংরক্ষণ",
+    "done": "সম্পন্ন",
+    "close": "বন্ধ",
+    "continue": "চালান",
+    "back": "পিছনে",
+    "next": "পরবর্তী",
+    "search": "অনুসন্ধান",
+    "searchPlaceholder": "অনুসন্ধান করুন...",
+    "loading": "লোড হচ্ছে",
+    "retry": "আবার চেষ্টা করুন",
+    "ok": "ঠিক আছে",
+    "yes": "হ্যাঁ",
+    "no": "না",
+    "error": "ত্রুটি",
+    "success": "সফল",
+    "comingSoonMessage": "সুবিধাটি শীঘ্রই আসবে।",
+    "networkError": "নেটওয়ার্ক ত্রুটি, আবার চেষ্টা",
+    "unknown": "অজানা"
+  },
+  "home": {
+    "currentLocation": "বর্তমান অবস্থান",
+    "selectLocation": "অবস্থান বাছুন",
+    "noLocationSelected": "অবস্থান নির্বাচিত নয়",
+    "specialOffers": "অফার",
+    "newUpdates": "আপডেট",
+    "ourServices": "পরিষেবা",
+    "trackShipment": "শিপমেন্ট ট্র্যাক",
+    "needHelp": "সাহায্য?",
+    "viewAll": "সব",
+    "allServices": "পরিষেবা",
+    "noActiveOffers": "কোনো সক্রিয় অফার নেই।",
+    "connectionIssueTitle": "সংযোগ সমস্যা",
+    "connectionIssueMessage": "{{apiUrl}} সার্ভারের সাথে সংযোগ করা যায়নি",
+    "guestGateMessage": "হোম ও কার্গোর জন্য লগইন করুন",
+    "brand": {
+      "captain": "ক্যাপ্টেন",
+      "cargo": "কার্গো",
+      "tagline": "আপনার কার্গো, আমাদের অগ্রাধিকার"
+    },
+    "quickActions": {
+      "offers": "অফার",
+      "updates": "আপডেট",
+      "services": "পরিষেবা",
+      "track": "শিপমেন্ট ট্র্যাক",
+      "support": "সাহায্য?"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "কার্গো অনুরোধ",
+        "subtitle": "সহজে কার্গো বুক করুন"
+      },
+      "myRequests": {
+        "title": "আমার অনুরোধ",
+        "subtitle": "অনুরোধের অবস্থা"
+      },
+      "payments": {
+        "title": "পেমেন্ট",
+        "subtitle": "পেমেন্ট পরিচালনা"
+      },
+      "ratesDetails": {
+        "title": "রেট",
+        "subtitle": "বুকিং অবস্থা দেখুন"
+      }
+    },
+    "updateCard": {
+      "title": "আপডেট",
+      "description": "অফার, সতর্কতা ও শিপমেন্ট খবর পান।"
+    }
+  },
+  "services": {
+    "cargoRequest": "কার্গো অনুরোধ",
+    "cargoPickup": "কার্গো পিকআপ",
+    "pickupRequest": "পিকআপ অনুরোধ",
+    "trackShipment": "শিপমেন্ট ট্র্যাক",
+    "description": "সহজে কার্গো বুক করুন",
+    "schedule": "পিকআপ সময় নির্ধারণ করুন",
+    "trackDescription": "আপনার শিপমেন্ট ট্র্যাক",
+    "support": "আমরা সাহায্য করতে প্রস্তুত"
+  },
+  "updates": {
+    "title": "আপডেট",
+    "description": "অফার, সতর্কতা ও শিপমেন্ট খবর পান।"
+  },
+  "navigation": {
+    "home": "হোম",
+    "requests": "অনুরোধ",
+    "shipments": "শিপমেন্ট",
+    "notifications": "বিজ্ঞপ্তি",
+    "profile": "প্রোফাইল",
+    "settings": "সেটিংস",
+    "track": "ট্র্যাক",
+    "myRequests": "আমার অনুরোধ",
+    "enquiries": "জিজ্ঞাসা"
+  },
+  "settings": {
+    "title": "সেটিংস",
+    "language": "ভাষা",
+    "selectLanguage": "ভাষা নির্বাচন করুন",
+    "english": "ইংরেজি",
+    "arabic": "আরবি",
+    "urdu": "উর্দু",
+    "hindi": "হিন্দি"
+  },
+  "intro": {
+    "title": "লজিস্টিকস ও শিপিং",
+    "titleAccent": "নতুনভাবে কল্পিত।",
+    "subtitle": "আপনার বৈশ্বিক ব্যবসার প্রয়োজনের জন্য দ্রুত, নিরাপদ এবং নির্ভরযোগ্য শিপিং সমাধান।",
+    "getStarted": "শুরু করুন",
+    "noAccount": "এখনও অ্যাকাউন্ট নেই?",
+    "createOne": "অ্যাকাউন্ট তৈরি"
+  },
+  "login": {
+    "welcomeBack": "আবারও স্বাগতম",
+    "loginToContinue": "চালিয়ে যেতে লগইন",
+    "emailPlaceholder": "ইমেইল / ইউজারনেম",
+    "passwordPlaceholder": "পাসওয়ার্ড",
+    "rememberMe": "মনে রাখুন",
+    "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?",
+    "logIn": "লগইন",
+    "or": "অথবা",
+    "noAccount": "অ্যাকাউন্ট নেই?",
+    "signUp": "সাইন আপ",
+    "validation": {
+      "emailRequiredTitle": "লগইন",
+      "emailRequiredMessage": "ইমেইল লিখুন।",
+      "passwordRequiredMessage": "পাসওয়ার্ড লিখুন।",
+      "invalidEmailMessage": "বৈধ ইমেইল লিখুন।"
+    },
+    "welcomeBackAlertTitle": "আবারও স্বাগতম!",
+    "loginFailedTitle": "লগইন ব্যর্থ"
+  },
+  "signup": {
+    "createAccount": "অ্যাকাউন্ট তৈরি",
+    "joinUs": "চালিয়ে যেতে যোগ দিন",
+    "personalDetails": "ব্যক্তিগত তথ্য",
+    "fullNamePlaceholder": "পুরো নাম",
+    "emailPlaceholder": "ইমেইল ঠিকানা",
+    "phonePlaceholder": "ফোন নম্বর",
+    "security": "নিরাপত্তা",
+    "passwordPlaceholder": "পাসওয়ার্ড",
+    "confirmPasswordPlaceholder": "পাসওয়ার্ড নিশ্চিত করুন",
+    "deliveryLocation": "ড্রপঅফ অবস্থান",
+    "tapToSetLocation": "অবস্থান সেট করতে ট্যাপ করুন",
+    "locationSelected": "অবস্থান নির্বাচিত",
+    "setYourLocation": "অবস্থান সেট করুন",
+    "createAccountButton": "অ্যাকাউন্ট তৈরি",
+    "termsPrefix": "অ্যাকাউন্ট তৈরি করার মাধ্যমে আপনি আমাদের ",
+    "termsOfService": "সেবার শর্তাবলীতে",
+    "termsAnd": " এবং ",
+    "privacyPolicy": "গোপনীয়তা নীতিতে",
+    "alreadyHaveAccount": "অ্যাকাউন্ট আছে?",
+    "signIn": "সাইন ইন →",
+    "passwordStrength": {
+      "tooWeak": "খুব দুর্বল",
+      "weak": "দুর্বল",
+      "fair": "মোটামুটি",
+      "strong": "শক্তিশালী",
+      "veryStrong": "খুব শক্তিশালী"
+    },
+    "validation": {
+      "nameMinLength": "কমপক্ষে ২ অক্ষর।",
+      "invalidEmail": "বৈধ ইমেইল লিখুন।",
+      "invalidPhone": "বৈধ ফোন নম্বর লিখুন।",
+      "weakPassword": "৮+ অক্ষর, বড় অক্ষর, সংখ্যা ও প্রতীক।",
+      "passwordMismatch": "পাসওয়ার্ড মিলছে না।",
+      "locationRequiredTitle": "অবস্থান প্রয়োজন",
+      "locationRequiredMessage": "অনুগ্রহ করে মানচিত্রে আপনার অবস্থান বাছুন।"
+    },
+    "welcomeAboardTitle": "স্বাগতম! 🎉",
+    "welcomeAboardMessage": "অ্যাকাউন্ট তৈরি হয়েছে।",
+    "registrationFailedTitle": "নিবন্ধন ব্যর্থ",
+    "networkErrorMessage": "নেটওয়ার্ক ত্রুটি, আবার চেষ্টা।",
+    "gotIt": "বুঝেছি",
+    "terms": {
+      "section1Title": "১. শর্তাবলীর গ্রহণযোগ্যতা",
+      "section1Body": "অ্যাকাউন্ট তৈরি করে এবং CargoApp ব্যবহার করার মাধ্যমে আপনি এই সেবার শর্তাবলীতে সম্মত হচ্ছেন। আপনি সম্মত না হলে অনুগ্রহ করে আমাদের পরিষেবা ব্যবহার করবেন না।",
+      "section2Title": "২. পরিষেবার ব্যবহার",
+      "section2Body": "CargoApp কার্গো শিপমেন্ট ট্র্যাক ও পরিচালনার জন্য একটি প্ল্যাটফর্ম প্রদান করে। আপনি এই পরিষেবা শুধুমাত্র আইনসম্মত উদ্দেশ্যে এবং এই শর্তাবলী অনুযায়ী ব্যবহার করতে সম্মত হচ্ছেন।",
+      "section3Title": "৩. অ্যাকাউন্টের দায়িত্ব",
+      "section3Body": "আপনার অ্যাকাউন্টের তথ্যের গোপনীয়তা বজায় রাখা এবং আপনার অ্যাকাউন্টের অধীনে সংঘটিত সকল কার্যকলাপের জন্য আপনি দায়ী।",
+      "section4Title": "৪. নিষিদ্ধ কার্যক্রম",
+      "section4Body": "CargoApp ব্যবহার করে নিষিদ্ধ বা অবৈধ পণ্য পাঠানো, প্রতারণা করা অথবা আমাদের সিস্টেমের কোনো অংশে অননুমোদিত প্রবেশের চেষ্টা করা যাবে না।",
+      "section5Title": "৫. দায়বদ্ধতার সীমাবদ্ধতা",
+      "section5Body": "পরিষেবা ব্যবহারের ফলে উদ্ভূত কোনো পরোক্ষ, আকস্মিক বা ফলস্বরূপ ক্ষতির জন্য Captain Cargo দায়ী থাকবে না।",
+      "section6Title": "৬. শর্তাবলীর পরিবর্তন",
+      "section6Body": "আমরা যেকোনো সময় এই শর্তাবলী আপডেট করার অধিকার সংরক্ষণ করি। পরিবর্তনের পরও অ্যাপ ব্যবহার চালিয়ে যাওয়া নতুন শর্তাবলীর গ্রহণযোগ্যতা হিসেবে বিবেচিত হবে।",
+      "section7Title": "৭. যোগাযোগ",
+      "section7Body": "এই শর্তাবলী সম্পর্কে কোনো প্রশ্ন থাকলে আমাদের সাথে যোগাযোগ করুন "
+    },
+    "privacy": {
+      "section1Title": "১. আমরা যে তথ্য সংগ্রহ করি",
+      "section1Body": "আমরা আপনার দেওয়া তথ্য সরাসরি সংগ্রহ করি: নাম, ইমেইল ঠিকানা, ফোন নম্বর এবং পরিষেবা পরিচালনার জন্য প্রয়োজনীয় শিপমেন্ট-সংক্রান্ত তথ্য।",
+      "section2Title": "২. আমরা কীভাবে আপনার তথ্য ব্যবহার করি",
+      "section2Body": "আপনার তথ্য আমাদের পরিষেবা প্রদান ও উন্নত করতে, আপনার শিপমেন্ট সম্পর্কিত গুরুত্বপূর্ণ বিজ্ঞপ্তি পাঠাতে এবং আপনার অ্যাকাউন্টের নিরাপত্তা বজায় রাখতে ব্যবহৃত হয়।",
+      "section3Title": "৩. তথ্য শেয়ারিং",
+      "section3Body": "আমরা আপনার ব্যক্তিগত তথ্য বিক্রি করি না। আমাদের প্ল্যাটফর্ম পরিচালনায় সহায়তাকারী পরিষেবা প্রদানকারীদের সাথে কঠোর গোপনীয়তা চুক্তির অধীনে তথ্য শেয়ার করা হতে পারে।",
+      "section4Title": "৪. তথ্য সংরক্ষণ",
+      "section4Body": "আপনার অ্যাকাউন্ট সক্রিয় থাকা পর্যন্ত অথবা পরিষেবা প্রদানের প্রয়োজন অনুযায়ী আমরা আপনার তথ্য সংরক্ষণ করি। আপনি যেকোনো সময় আপনার অ্যাকাউন্ট ও সংশ্লিষ্ট তথ্য মুছে ফেলার অনুরোধ করতে পারেন।",
+      "section5Title": "৫. নিরাপত্তা",
+      "section5Body": "অননুমোদিত প্রবেশ, প্রকাশ বা ক্ষতি থেকে আপনার ব্যক্তিগত তথ্য সুরক্ষিত রাখতে আমরা শিল্পমানের নিরাপত্তা ব্যবস্থা বাস্তবায়ন করি।",
+      "section6Title": "৬. যোগাযোগ",
+      "section6Body": "গোপনীয়তা সংক্রান্ত কোনো প্রশ্ন থাকলে আমাদের সাথে যোগাযোগ করুন "
+    }
+  },
+  "forgotPassword": {
+    "title": "পাসওয়ার্ড ভুলে গেছেন?",
+    "subtitle": "চলুন আপনাকে আবার অ্যাকাউন্টে ফিরিয়ে আনি",
+    "step1": {
+      "title": "পাসওয়ার্ড রিসেট",
+      "description": "ইমেইল দিন, রিসেট টোকেন পাবেন।",
+      "accountEmail": "অ্যাকাউন্ট ইমেইল",
+      "emailPlaceholder": "ইমেইল ঠিকানা",
+      "infoText": "আমরা আপনার ইমেইলে ৬ অক্ষরের একটি রিসেট টোকেন পাঠাব। টোকেনটির মেয়াদ ১৫ মিনিট।",
+      "sendButton": "রিসেট টোকেন পাঠান"
+    },
+    "step2": {
+      "title": "নতুন পাসওয়ার্ড তৈরি",
+      "description": "ইমেইলের টোকেন দিন ও নতুন পাসওয়ার্ড সেট করুন।",
+      "tokenSentTo": "{{email}}-এ টোকেন পাঠানো হয়েছে",
+      "resetToken": "রিসেট টোকেন",
+      "tokenPlaceholder": "রিসেট টোকেন দিন",
+      "newPassword": "নতুন পাসওয়ার্ড",
+      "newPasswordPlaceholder": "নতুন পাসওয়ার্ড",
+      "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+      "confirmPasswordPlaceholder": "নতুন পাসওয়ার্ড নিশ্চিত করুন",
+      "updateButton": "পাসওয়ার্ড আপডেট"
+    },
+    "steps": {
+      "email": "ইমেইল",
+      "newPassword": "নতুন পাসওয়ার্ড"
+    },
+    "rules": {
+      "minLength": "৮+ অক্ষর",
+      "uppercase": "১ বড় অক্ষর",
+      "number": "১ সংখ্যা (০-৯)",
+      "specialChar": "১ প্রতীক"
+    },
+    "rememberPassword": "পাসওয়ার্ড মনে আছে?",
+    "signIn": "সাইন ইন →",
+    "passwordStrength": {
+      "tooWeak": "খুব দুর্বল",
+      "weak": "দুর্বল",
+      "fair": "মোটামুটি",
+      "strong": "শক্তিশালী",
+      "veryStrong": "খুব শক্তিশালী"
+    },
+    "alerts": {
+      "emailRequiredTitle": "ইমেইল প্রয়োজন",
+      "emailRequiredMessage": "অনুগ্রহ করে আপনার অ্যাকাউন্ট ইমেইল লিখুন।",
+      "tokenSentTitle": "টোকেন পাঠানো হয়েছে ✓",
+      "tokenSentMessage": "৬ অক্ষরের টোকেনের জন্য ইমেইল দেখুন।",
+      "unableToSendTitle": "টোকেন পাঠানো যায়নি",
+      "unableToSendMessage": "টোকেন পাঠানো ব্যর্থ।",
+      "missingInfoTitle": "তথ্য অসম্পূর্ণ",
+      "missingInfoMessage": "সব ক্ষেত্র পূরণ করুন।",
+      "weakPasswordTitle": "দুর্বল পাসওয়ার্ড",
+      "weakPasswordMessage": "৮ বা তার বেশি অক্ষর, ১টি বড় হাতের অক্ষর, ১টি সংখ্যা এবং ১টি প্রতীক ব্যবহার করুন।",
+      "mismatchTitle": "পাসওয়ার্ড মিলছে না",
+      "mismatchMessage": "পাসওয়ার্ড দুটি মিলছে না।",
+      "updatedTitle": "পাসওয়ার্ড আপডেট হয়েছে ✓",
+      "updatedMessage": "পাসওয়ার্ড রিসেট হয়েছে।",
+      "resetFailedTitle": "রিসেট ব্যর্থ",
+      "resetFailedMessage": "পাসওয়ার্ড রিসেট ব্যর্থ।"
+    }
+  },
+  "profile": {
+    "guestGateMessage": "প্রোফাইল ও সেটিংসের জন্য লগইন করুন",
+    "user": "ব্যবহারকারী",
+    "notAvailable": "প্রযোজ্য নয়",
+    "notSet": "নির্ধারিত নয়",
+    "customer": "গ্রাহক",
+    "editProfile": "প্রোফাইল সম্পাদনা",
+    "profilePhoto": "প্রোফাইল ছবি",
+    "logOut": "লগআউট",
+    "stats": {
+      "totalShipments": "মোট শিপমেন্ট",
+      "inTransit": "পথে",
+      "delivered": "ডেলিভার হয়েছে",
+      "pending": "মুলতুবি"
+    },
+    "menu": {
+      "myProfile": {
+        "title": "আমার প্রোফাইল",
+        "subtitle": "ব্যক্তিগত তথ্য দেখুন ও আপডেট করুন"
+      },
+      "addressBook": {
+        "title": "ঠিকানা বই",
+        "subtitle": "সংরক্ষিত ঠিকানা পরিচালনা করুন"
+      },
+      "language": {
+        "title": "ভাষা",
+        "subtitle": "পছন্দের ভাষা বাছুন"
+      },
+      "support": {
+        "title": "সহায়তা",
+        "subtitle": "প্রয়োজনে সহায়তা পান"
+      }
+    },
+    "errors": {
+      "loadFailedTitle": "ত্রুটি",
+      "loadFailedMessage": "প্রোফাইল লোড ব্যর্থ। পরে চেষ্টা করুন।"
+    }
+  },
+  "editProfile": {
+    "title": "প্রোফাইল সম্পাদনা",
+    "subtitle": "ব্যক্তিগত তথ্য পরিচালনা করুন",
+    "user": "ব্যবহারকারী",
+    "roleBadge": "Captain Cargo ব্যবহারকারী",
+    "fullName": "পুরো নাম",
+    "fullNamePlaceholder": "পুরো নাম",
+    "phoneNumber": "ফোন নম্বর",
+    "phoneNumberPlaceholder": "ফোন নম্বর",
+    "address": "ঠিকানা",
+    "addressPlaceholder": "আপনার ঠিকানা লিখুন",
+    "yourLocation": "আপনার অবস্থান",
+    "tapToChangeLocation": "অবস্থান বদলাতে ট্যাপ করুন",
+    "locationSelected": "অবস্থান নির্বাচিত",
+    "saveChanges": "পরিবর্তন সংরক্ষণ",
+    "decorationTop": "আপনার কার্গো",
+    "decorationBottom": "আমাদের অগ্রাধিকার",
+    "nav": {
+      "home": "হোম",
+      "enquiries": "জিজ্ঞাসা",
+      "track": "ট্র্যাক",
+      "profile": "প্রোফাইল"
+    },
+    "errors": {
+      "requiredTitle": "ত্রুটি",
+      "requiredMessage": "নাম এবং ফোন নম্বর প্রয়োজন",
+      "updateSuccessTitle": "সফল",
+      "updateSuccessMessage": "প্রোফাইল আপডেট হয়েছে",
+      "updateFailedTitle": "ত্রুটি",
+      "updateFailedMessage": "প্রোফাইল আপডেট ব্যর্থ"
+    }
+  },
+  "history": {
+    "title": "শিপমেন্ট ইতিহাস",
+    "searchPlaceholder": "ট্র্যাকিং ID দিয়ে খুঁজুন...",
+    "totalCost": "মোট খরচ:",
+    "emptyText": "কোনো শিপমেন্ট ইতিহাস পাওয়া যায়নি।"
+  },
+  "notifications": {
+    "title": "বিজ্ঞপ্তি",
+    "markAllRead": "সব পড়া হিসেবে চিহ্নিত",
+    "emptyText": "নতুন বিজ্ঞপ্তি নেই"
+  },
+  "mapPicker": {
+    "screenTitle": "অবস্থান বাছুন",
+    "tapHint": "পিনের জন্য মানচিত্রে ট্যাপ করুন",
+    "selectedLocation": "নির্বাচিত অবস্থান",
+    "noLocationSelected": "অবস্থান নির্বাচিত নয়",
+    "tapAnywhereHint": "পয়েন্ট বাছতে মানচিত্রে ট্যাপ করুন",
+    "confirmLocation": "অবস্থান নিশ্চিত করুন",
+    "alerts": {
+      "selectionRequiredTitle": "নির্বাচন প্রয়োজন",
+      "selectionRequiredMessage": "অনুগ্রহ করে প্রথমে মানচিত্রে একটি অবস্থান বাছুন।",
+      "updatedTitle": "অবস্থান আপডেট",
+      "updatedMessage": "ঠিকানা সংরক্ষিত!",
+      "updateFailedTitle": "অবস্থান আপডেট ব্যর্থ",
+      "updateFailedMessage": "অবস্থান আপডেট ব্যর্থ। আবার চেষ্টা করুন।"
+    }
+  },
+  "myRequests": {
+    "title": "আমার ",
+    "titleAccent": "অনুরোধ",
+    "subtitle": "কার্গো অনুরোধ দেখুন ও পরিচালনা করুন",
+    "yourCargoRequests": "কার্গো অনুরোধ",
+    "requestsSubmitted_one": "{{count}}টি অনুরোধ জমা",
+    "requestsSubmitted_other": "{{count}}টি অনুরোধ জমা",
+    "cargoRequest": "কার্গো অনুরোধ",
+    "dateUnavailable": "তারিখ নেই",
+    "pickup": "পিকআপ",
+    "dropoff": "ড্রপঅফ",
+    "pickupAddressUnavailable": "পিকআপের ঠিকানা উপলব্ধ নয়",
+    "dropoffAddressUnavailable": "ড্রপঅফ ঠিকানা উপলব্ধ নয়",
+    "cargoDescription": "কার্গো বিবরণ",
+    "noCargoDescription": "বিবরণ নেই",
+    "invoice": "চালান",
+    "noInvoice": "চালান নেই",
+    "paymentStatus": "পেমেন্ট অবস্থা",
+    "walletDiscount": "ওয়ালেট ছাড়",
+    "totalAmount": "মোট",
+    "payNow": "এখনই পেমেন্ট",
+    "loadingRequests": "অনুরোধ লোড হচ্ছে...",
+    "noRequestsYet": "এখনও অনুরোধ নেই",
+    "noRequestsDescription": "এখনও কার্গো অনুরোধ নেই।",
+    "createRequest": "অনুরোধ তৈরি",
+    "errors": {
+      "loadFailedTitle": "ত্রুটি",
+      "loadFailedMessage": "কার্গো অনুরোধ লোড করতে ব্যর্থ হয়েছে"
+    }
+  },
+  "payment": {
+    "paymentSummary": "পেমেন্ট সারাংশ",
+    "selectPayment": "পেমেন্ট বাছুন",
+    "noRequestSelectedTitle": "কোনো মুলতুবি পেমেন্ট নির্বাচন করা হয়নি",
+    "noRequestSelectedDescription": "পেমেন্টের জন্য একটি অনুরোধ বাছুন।",
+    "manageMyRequests": "আমার অনুরোধ পরিচালনা",
+    "invoiceSummary": "চালান সারাংশ",
+    "invoiceNumber": "চালান নম্বর",
+    "amountDue": "বকেয়া",
+    "walletApplied": "ওয়ালেট থেকে",
+    "payableNow": "এখন পরিশোধ",
+    "useWalletBalance": "ওয়ালেট ব্যালেন্স ব্যবহার",
+    "available": "উপলব্ধ: ريال {{amount}}",
+    "useMax": "সর্বোচ্চ ব্যবহার",
+    "paymentMethod": "পেমেন্ট পদ্ধতি",
+    "methods": {
+      "directCash": "নগদ",
+      "swipe": "সোয়াইপ",
+      "directBankTransfer": "ব্যাংক ট্রান্সফার"
+    },
+    "scanAndTransfer": "স্ক্যান ও ট্রান্সফার",
+    "scanViaBankingApp": "ব্যাংকিং অ্যাপে স্ক্যান করুন",
+    "bankName": "ব্যাংক",
+    "bankNameValue": "আলরাজহি ব্যাংক",
+    "accountNo": "অ্যাকাউন্ট নম্বর",
+    "iban": "IBAN",
+    "bankTransferWarning": "ট্রান্সফারের পর নিশ্চিত করুন।",
+    "confirmSelection": "নির্বাচন নিশ্চিত",
+    "confirmTransferred": "আমি ট্রান্সফার করেছি",
+    "alerts": {
+      "selectionRequiredTitle": "নির্বাচন প্রয়োজন",
+      "selectionRequiredMessage": "আগে পেমেন্ট পদ্ধতি বাছুন।",
+      "processedTitle": "পেমেন্ট প্রক্রিয়াধীন",
+      "cashSwipeMessage": "আপনি {{method}} নির্বাচন করেছেন। অনুগ্রহ করে আপনার নির্ধারিত ড্রাইভারের সাথে পেমেন্ট সম্পন্ন করুন।",
+      "bankTransferMessage": "আমরা আপনার ট্রান্সফারের বিজ্ঞপ্তি পেয়েছি। আপনার চালান ব্যাংকের অনুমোদনের অপেক্ষায় রয়েছে।",
+      "failedTitle": "পেমেন্ট ব্যর্থ হয়েছে",
+      "failedMessage": "পেমেন্ট প্রক্রিয়া ব্যর্থ"
+    }
+  },
+  "rates": {
+    "unknownCountry": "অজানা দেশ",
+    "air": "এয়ার",
+    "sea": "সমুদ্র",
+    "perKg": "প্রতি কেজি",
+    "headerTitle": "শিপিং রেট",
+    "headerSubtitle": "সর্বশেষ কার্গো রেট দেখুন",
+    "searchPlaceholder": "দেশ খুঁজুন...",
+    "loadingRates": "রেট লোড হচ্ছে...",
+    "noRatesFound": "কোনো রেট নেই",
+    "noRatesDescription": "এই অনুসন্ধানে কোনো রেট নেই।",
+    "footerNote": "মূল্যের সঙ্গে জ্বালানি সারচার্জ এবং প্রযোজ্য কর যুক্ত হতে পারে।"
+  },
+  "support": {
+    "guestGateMessage": "সাপোর্টের জন্য লগইন করুন",
+    "helpTitlePrefix": "আমরা কীভাবে ",
+    "helpTitleAccent": "সাহায্য করতে পারি?",
+    "helpSubtitle": "আপনার লজিস্টিকসের প্রয়োজনে আমাদের টিম ২৪/৭ উপলব্ধ।",
+    "callUs": "কল করুন",
+    "emailUs": "ইমেইল করুন",
+    "chatOnWhatsapp": "WhatsApp চ্যাট",
+    "mainOffice": "প্রধান অফিস",
+    "officeAddress": "খালিদিয়া টাওয়ার ৪, ১৬ তলা, রিয়াদ, সৌদি আরব",
+    "emailSubject": "সাপোর্ট অনুরোধ",
+    "whatsappGreeting": "হাই",
+    "faq": {
+      "tracking": {
+        "question": "শিপমেন্ট কীভাবে ট্র্যাক করব?",
+        "answer": "রিয়েল-টাইম আপডেট দেখতে 'ট্র্যাকিং' ট্যাবে আপনার ট্র্যাকিং আইডি লিখুন।"
+      },
+      "prohibitedItems": {
+        "question": "কোন পণ্য নিষিদ্ধ?",
+        "answer": "দাহ্য তরল, বিস্ফোরক এবং অবৈধ পদার্থ কঠোরভাবে নিষিদ্ধ।"
+      },
+      "rateCalculation": {
+        "question": "শিপিং রেট কীভাবে হিসাব হয়?",
+        "answer": "প্রকৃত ওজন বা ভলিউমেট্রিক ওজনের মধ্যে যেটি বেশি, তার ভিত্তিতে রেট নির্ধারণ করা হয়।"
+      }
+    }
+  },
+  "tracking": {
+    "guestGateMessage": "ট্র্যাকিংয়ের জন্য লগইন করুন",
+    "filters": {
+      "all": "সব শিপমেন্ট",
+      "processing": "প্রক্রিয়াধীন",
+      "invoiceCreated": "চালান তৈরি",
+      "completed": "সম্পন্ন",
+      "pending": "মুলতুবি",
+      "accepted": "গৃহীত",
+      "canceled": "বাতিল"
+    },
+    "titlePrefix": "আমার ",
+    "titleAccent": "শিপমেন্ট",
+    "subtitle": "ট্র্যাকিংয়ের জন্য শিপমেন্ট বাছুন",
+    "searchPlaceholder": "শিপমেন্ট, রুট বা গন্তব্য খুঁজুন...",
+    "shipment": "শিপমেন্ট",
+    "noInvoice": "চালান নেই",
+    "pickupAddressUnavailable": "পিকআপের ঠিকানা উপলব্ধ নয়",
+    "dropoffAddressUnavailable": "ড্রপঅফ ঠিকানা উপলব্ধ নয়",
+    "trackCargo": "কার্গো ট্র্যাক করুন",
+    "noShipmentsTitle": "ট্র্যাক করার শিপমেন্ট নেই",
+    "noShipmentsDescription": "অন্য ফিল্টার চেষ্টা করুন অথবা প্রথমে একটি কার্গো অনুরোধ তৈরি।",
+    "detailsTitle": "ট্র্যাকিং বিবরণ",
+    "detailsSubtitle": "#{{id}} শিপমেন্টের অগ্রগতি",
+    "updatedSuccessfully": "আপডেট হয়েছে",
+    "pendingStep": "মুলতুবি ধাপ",
+    "timeline": {
+      "orderPlaced": "অর্ডার হয়েছে",
+      "processingAtHub": "হাবে প্রক্রিয়াধীন",
+      "inTransit": "পথে",
+      "delivered": "ড্রপঅফ সম্পন্ন",
+      "pending": "মুলতুবি"
+    }
+  },
+  "wallet": {
+    "myWallet": "আমার ওয়ালেট",
+    "totalBalance": "মোট ব্যালেন্স",
+    "availableBalance": "উপলব্ধ ব্যালেন্স",
+    "lockedBalance": "লকড ব্যালেন্স",
+    "cardLinked": "কার্ড সংযুক্ত",
+    "yes": "হ্যাঁ",
+    "actions": {
+      "topUp": "টপ আপ",
+      "send": "পাঠান",
+      "history": "ইতিহাস",
+      "more": "আরও"
+    },
+    "recentTransactions": "সাম্প্রতিক লেনদেন",
+    "viewAll": "সব",
+    "user": "ব্যবহারকারী",
+    "sampleTransactions": {
+      "topUp": "ওয়ালেট টপ আপ",
+      "sentTo": "Abin-কে পাঠানো হয়েছে",
+      "bookingPayment": "কার্গো পেমেন্ট",
+      "refund": "রিফান্ড"
+    }
+  },
+  "requestCargo": {
+    "headerTitle": "নতুন কার্গো অনুরোধ",
+    "headerSubtitle": "নিরাপদে কার্গো পাঠান",
+    "shipmentDetails": "শিপমেন্ট বিবরণ",
+    "shipmentDetailsSubtitle": "পিকআপ, গন্তব্য এবং কার্গোর তথ্য যোগ করুন",
+    "shipmentDetailsSubtext": "নতুন অনুরোধ তৈরি করতে।",
+    "route": "রুট",
+    "pickupLocation": "পিকআপের অবস্থান",
+    "selectPickupFromMap": "মানচিত্র থেকে পিকআপের অবস্থান বাছুন",
+    "dropoffLocation": "ড্রপঅফ অবস্থান",
+    "selectDropoffFromMap": "মানচিত্র থেকে ড্রপঅফ অবস্থান বাছুন",
+    "cargoDetails": "কার্গো বিবরণ",
+    "cargoDescriptionPlaceholder": "কার্গো বিবরণ *",
+    "weight": "ওজন",
+    "weightPlaceholder": "ওজন দিন",
+    "weightUnit": "কেজি",
+    "packages": "প্যাকেজ",
+    "numberOfPackages": "প্যাকেজ সংখ্যা",
+    "submitRequest": "অনুরোধ জমা",
+    "nav": {
+      "home": "হোম",
+      "enquiries": "জিজ্ঞাসা",
+      "track": "ট্র্যাক",
+      "profile": "প্রোফাইল"
+    },
+    "modal": {
+      "confirmPickup": "পিকআপ নিশ্চিত করুন",
+      "description": "পিকআপের জন্য আমরা আপনার ডিফল্ট অবস্থান ব্যবহার করব। প্রয়োজনে আপনি এটি পরিবর্তন করতে পারেন।",
+      "pickupAddress": "পিকআপের ঠিকানা",
+      "loadingSavedAddress": "ঠিকানা লোড হচ্ছে...",
+      "changeLocation": "অবস্থান বদলান",
+      "confirmAndContinue": "নিশ্চিত করুন ও চালান"
+    },
+    "loadingLocation": "অবস্থান লোড হচ্ছে...",
+    "alerts": {
+      "incompleteTitle": "ফর্ম অসম্পূর্ণ",
+      "incompleteMessage": "পিকআপ, ড্রপঅফ এবং বিবরণ প্রয়োজন",
+      "sentTitle": "অনুরোধ পাঠানো হয়েছে",
+      "sentMessage": "পরিবহন অনুরোধ জমা হয়েছে।",
+      "failedTitle": "জমা ব্যর্থ",
+      "failedMessage": "অনুরোধ জমা ব্যর্থ"
+    }
+  },
+  "guestGate": {
+    "title": "লগইন প্রয়োজন",
+    "message": "এই বিভাগে লগইন করুন",
+    "login": "লগইন",
+    "noAccount": "অ্যাকাউন্ট নেই? ",
+    "createOne": "অ্যাকাউন্ট তৈরি"
+  },
+  "mapView": {
+    "searchPlaceholder": "অবস্থান খুঁজুন",
+    "missingApiKey": ".env-এ GOOGLE_PLACES_API_KEY পাওয়া যায়নি",
+    "selectedLocation": "নির্বাচিত অবস্থান"
+  },
+  "alert": {
+    "defaultConfirm": "ঠিক আছে"
+  },
+  "statuses": {
+    "pending": "মুলতুবি",
+    "processing": "প্রক্রিয়াধীন",
+    "accepted": "গৃহীত",
+    "invoiceCreated": "চালান তৈরি",
+    "completed": "সম্পন্ন",
+    "canceled": "বাতিল"
+  }
+}

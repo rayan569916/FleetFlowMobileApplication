@@ -1,0 +1,598 @@
+{
+  "common": {
+    "cancel": "റദ്ദാക്കുക",
+    "save": "സേവ്",
+    "done": "പൂർത്തി",
+    "close": "അടയ്ക്കുക",
+    "continue": "തുടരുക",
+    "back": "തിരികെ",
+    "next": "അടുത്തത്",
+    "search": "തിരയുക",
+    "searchPlaceholder": "തിരയുക...",
+    "loading": "ലോഡ് ചെയ്യുന്നു",
+    "retry": "വീണ്ടും ശ്രമിക്കുക",
+    "ok": "ശരി",
+    "yes": "അതെ",
+    "no": "ഇല്ല",
+    "error": "പിശക്",
+    "success": "വിജയം",
+    "comingSoonMessage": "ഈ ഫീച്ചർ ഉടൻ ലഭ്യമാകും.",
+    "networkError": "നെറ്റ്‌വർക്ക് പിശക്, ദയവായി വീണ്ടും ശ്രമിക്കുക",
+    "unknown": "അജ്ഞാതം"
+  },
+  "home": {
+    "currentLocation": "നിലവിലെ സ്ഥലം",
+    "selectLocation": "സ്ഥലം തിരഞ്ഞെടുക്കുക",
+    "noLocationSelected": "സ്ഥലം തിരഞ്ഞെടുത്തിട്ടില്ല",
+    "specialOffers": "പ്രത്യേക ഓഫറുകൾ",
+    "newUpdates": "പുതിയ അപ്‌ഡേറ്റുകൾ",
+    "ourServices": "ഞങ്ങളുടെ സേവനങ്ങൾ",
+    "trackShipment": "ഷിപ്മെന്റ് ട്രാക്ക്",
+    "needHelp": "സഹായം വേണോ?",
+    "viewAll": "എല്ലാം കാണുക",
+    "allServices": "എല്ലാ സേവനങ്ങളും",
+    "noActiveOffers": "സജീവ ഓഫറുകളില്ല.",
+    "connectionIssueTitle": "കണക്ഷൻ പ്രശ്നം",
+    "connectionIssueMessage": "സെർവറുമായി ബന്ധപ്പെടാൻ കഴിഞ്ഞില്ല: {{apiUrl}}",
+    "guestGateMessage": "നിങ്ങളുടെ ഹോം ഡാഷ്ബോർഡും കാർഗോ സേവനങ്ങളും ഉപയോഗിക്കാൻ ലോഗിൻ ചെയ്യുക",
+    "brand": {
+      "captain": "CAPTAIN",
+      "cargo": "CARGO",
+      "tagline": "നിങ്ങളുടെ കാർഗോ, ഞങ്ങളുടെ മുൻഗണന"
+    },
+    "quickActions": {
+      "offers": "പ്രത്യേക ഓഫറുകൾ",
+      "updates": "പുതിയ അപ്‌ഡേറ്റുകൾ",
+      "services": "ഞങ്ങളുടെ സേവനങ്ങൾ",
+      "track": "ഷിപ്മെന്റ് ട്രാക്ക്",
+      "support": "സഹായം വേണോ?"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "കാർഗോ അഭ്യർത്ഥന",
+        "subtitle": "കാർഗോ എളുപ്പത്തിൽ ബുക്ക് ചെയ്യുക"
+      },
+      "myRequests": {
+        "title": "എന്റെ അഭ്യർത്ഥനകൾ",
+        "subtitle": "അഭ്യർത്ഥനയുടെ നില"
+      },
+      "payments": {
+        "title": "പേയ്മെന്റുകൾ",
+        "subtitle": "പേയ്മെന്റുകൾ നിയന്ത്രിക്കുക"
+      },
+      "ratesDetails": {
+        "title": "നിരക്കുകളുടെ വിശദാംശങ്ങൾ",
+        "subtitle": "നിങ്ങളുടെ ബുക്കിംഗ് നില പരിശോധിക്കുക"
+      }
+    },
+    "updateCard": {
+      "title": "പുതിയ അപ്‌ഡേറ്റുകൾ",
+      "description": "ഓഫറുകളും അലേർട്ടുകളും ഷിപ്മെന്റ് വാർത്തകളും നേടുക."
+    }
+  },
+  "services": {
+    "cargoRequest": "കാർഗോ അഭ്യർത്ഥന",
+    "cargoPickup": "കാർഗോ പിക്കപ്പ്",
+    "pickupRequest": "പിക്കപ്പ് അഭ്യർത്ഥന",
+    "trackShipment": "ഷിപ്മെന്റ് ട്രാക്ക്",
+    "description": "കാർഗോ എളുപ്പത്തിൽ ബുക്ക് ചെയ്യുക",
+    "schedule": "നിങ്ങളുടെ പിക്കപ്പ് ഷെഡ്യൂൾ ചെയ്യുക",
+    "trackDescription": "നിങ്ങളുടെ ഷിപ്മെന്റ് ട്രാക്ക് ചെയ്യുക",
+    "support": "സഹായിക്കാൻ ഞങ്ങൾ ഇവിടെ ഉണ്ട്"
+  },
+  "updates": {
+    "title": "പുതിയ അപ്‌ഡേറ്റുകൾ",
+    "description": "ഓഫറുകളും അലേർട്ടുകളും ഷിപ്മെന്റ് വാർത്തകളും നേടുക."
+  },
+  "navigation": {
+    "home": "ഹോം",
+    "requests": "അഭ്യർത്ഥനകൾ",
+    "shipments": "ഷിപ്മെന്റുകൾ",
+    "notifications": "അറിയിപ്പുകൾ",
+    "profile": "പ്രൊഫൈൽ",
+    "settings": "ക്രമീകരണങ്ങൾ",
+    "track": "ട്രാക്ക്",
+    "myRequests": "എന്റെ അഭ്യർത്ഥനകൾ",
+    "enquiries": "അന്വേഷണങ്ങൾ"
+  },
+  "settings": {
+    "title": "ക്രമീകരണങ്ങൾ",
+    "language": "ഭാഷ",
+    "selectLanguage": "ഭാഷ തിരഞ്ഞെടുക്കുക",
+    "english": "ഇംഗ്ലീഷ്",
+    "arabic": "അറബി",
+    "urdu": "ഉർദു",
+    "hindi": "ഹിന്ദി"
+  },
+  "intro": {
+    "title": "ലോജിസ്റ്റിക്സും ഷിപ്പിംഗും",
+    "titleAccent": "പുതിയ രീതിയിൽ.",
+    "subtitle": "നിങ്ങളുടെ ആഗോള ബിസിനസ് ആവശ്യങ്ങൾക്കായി വേഗതയേറിയതും സുരക്ഷിതവും വിശ്വസനീയവുമായ ഷിപ്പിംഗ് പരിഹാരങ്ങൾ.",
+    "getStarted": "തുടങ്ങാം",
+    "noAccount": "ഇതുവരെ അക്കൗണ്ട് ഇല്ലേ?",
+    "createOne": "അക്കൗണ്ട് സൃഷ്ടിക്കുക"
+  },
+  "login": {
+    "welcomeBack": "വീണ്ടും സ്വാഗതം",
+    "loginToContinue": "തുടരാൻ ലോഗിൻ ചെയ്യുക",
+    "emailPlaceholder": "ഇമെയിൽ / ഉപയോക്തൃനാമം",
+    "passwordPlaceholder": "പാസ്‌വേഡ്",
+    "rememberMe": "എന്നെ ഓർക്കുക",
+    "forgotPassword": "പാസ്‌വേഡ് മറന്നോ?",
+    "logIn": "ലോഗിൻ",
+    "or": "അല്ലെങ്കിൽ",
+    "noAccount": "അക്കൗണ്ട് ഇല്ലേ?",
+    "signUp": "സൈൻ അപ്പ്",
+    "validation": {
+      "emailRequiredTitle": "ലോഗിൻ",
+      "emailRequiredMessage": "ഇമെയിൽ നൽകുക.",
+      "passwordRequiredMessage": "പാസ്‌വേഡ് നൽകുക.",
+      "invalidEmailMessage": "സാധുവായ ഇമെയിൽ നൽകുക."
+    },
+    "welcomeBackAlertTitle": "വീണ്ടും സ്വാഗതം!",
+    "loginFailedTitle": "ലോഗിൻ പരാജയപ്പെട്ടു"
+  },
+  "signup": {
+    "createAccount": "അക്കൗണ്ട് സൃഷ്ടിക്കുക",
+    "joinUs": "തുടരാൻ ഞങ്ങളോടൊപ്പം ചേരുക",
+    "personalDetails": "വ്യക്തിഗത വിവരങ്ങൾ",
+    "fullNamePlaceholder": "പൂർണ്ണ പേര്",
+    "emailPlaceholder": "ഇമെയിൽ",
+    "phonePlaceholder": "ഫോൺ നമ്പർ",
+    "security": "സുരക്ഷ",
+    "passwordPlaceholder": "പാസ്‌വേഡ്",
+    "confirmPasswordPlaceholder": "പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക",
+    "deliveryLocation": "ഡെലിവറി സ്ഥലം",
+    "tapToSetLocation": "സ്ഥലം സജ്ജീകരിക്കാൻ ടാപ്പ് ചെയ്യുക",
+    "locationSelected": "സ്ഥലം തിരഞ്ഞെടുത്തു",
+    "setYourLocation": "നിങ്ങളുടെ സ്ഥലം സജ്ജീകരിക്കുക",
+    "createAccountButton": "അക്കൗണ്ട് സൃഷ്ടിക്കുക",
+    "termsPrefix": "അക്കൗണ്ട് സൃഷ്ടിക്കുന്നതിലൂടെ നിങ്ങൾ ഞങ്ങളുടെ ",
+    "termsOfService": "സേവന നിബന്ധനകൾ",
+    "termsAnd": " & ",
+    "privacyPolicy": "സ്വകാര്യതാ നയം",
+    "alreadyHaveAccount": "അക്കൗണ്ട് ഉണ്ടോ?",
+    "signIn": "സൈൻ ഇൻ →",
+    "passwordStrength": {
+      "tooWeak": "വളരെ ദുർബലം",
+      "weak": "ദുർബലം",
+      "fair": "ശരാശരി",
+      "strong": "ശക്തം",
+      "veryStrong": "വളരെ ശക്തം"
+    },
+    "validation": {
+      "nameMinLength": "കുറഞ്ഞത് 2 അക്ഷരങ്ങൾ.",
+      "invalidEmail": "സാധുവായ ഇമെയിൽ നൽകുക.",
+      "invalidPhone": "സാധുവായ ഫോൺ നൽകുക.",
+      "weakPassword": "8+ അക്ഷരങ്ങൾ, വലിയ അക്ഷരം, നമ്പർ, ചിഹ്നം.",
+      "passwordMismatch": "പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല.",
+      "locationRequiredTitle": "സ്ഥലം ആവശ്യമാണ്",
+      "locationRequiredMessage": "മാപ്പിൽ സ്ഥലം തിരഞ്ഞെടുക്കുക."
+    },
+    "welcomeAboardTitle": "സ്വാഗതം! 🎉",
+    "welcomeAboardMessage": "അക്കൗണ്ട് വിജയകരമായി സൃഷ്ടിച്ചു.",
+    "registrationFailedTitle": "രജിസ്ട്രേഷൻ പരാജയപ്പെട്ടു",
+    "networkErrorMessage": "നെറ്റ്‌വർക്ക് പിശക്. വീണ്ടും ശ്രമിക്കുക.",
+    "gotIt": "മനസ്സിലായി",
+    "terms": {
+      "section1Title": "1. നിബന്ധനകളുടെ അംഗീകാരം",
+      "section1Body": "അക്കൗണ്ട് സൃഷ്ടിക്കുകയും CargoApp ഉപയോഗിക്കുകയും ചെയ്യുന്നതിലൂടെ, ഈ സേവന നിബന്ധനകൾ പാലിക്കാൻ നിങ്ങൾ സമ്മതിക്കുന്നു. നിങ്ങൾ സമ്മതിക്കുന്നില്ലെങ്കിൽ, ദയവായി ഞങ്ങളുടെ സേവനങ്ങൾ ഉപയോഗിക്കരുത്.",
+      "section2Title": "2. സേവനത്തിന്റെ ഉപയോഗം",
+      "section2Body": "കാർഗോ ഷിപ്മെന്റുകൾ ട്രാക്ക് ചെയ്യുന്നതിനും നിയന്ത്രിക്കുന്നതിനുമുള്ള ഒരു പ്ലാറ്റ്‌ഫോമാണ് CargoApp. ഈ സേവനം നിയമാനുസൃതമായ ആവശ്യങ്ങൾക്കും ഈ നിബന്ധനകൾക്കും അനുസൃതമായി മാത്രം ഉപയോഗിക്കാൻ നിങ്ങൾ സമ്മതിക്കുന്നു.",
+      "section3Title": "3. അക്കൗണ്ടിന്റെ ഉത്തരവാദിത്തം",
+      "section3Body": "നിങ്ങളുടെ അക്കൗണ്ട് വിവരങ്ങളുടെ രഹസ്യസ്വഭാവം സംരക്ഷിക്കുന്നതിനും നിങ്ങളുടെ അക്കൗണ്ടിന് കീഴിൽ നടക്കുന്ന എല്ലാ പ്രവർത്തനങ്ങൾക്കും നിങ്ങൾ ഉത്തരവാദിയാണ്.",
+      "section4Title": "4. നിരോധിത പ്രവർത്തനങ്ങൾ",
+      "section4Body": "നിരോധിതമോ നിയമവിരുദ്ധമോ ആയ സാധനങ്ങൾ അയയ്ക്കുന്നതിനും, തട്ടിപ്പ് നടത്തുന്നതിനും, ഞങ്ങളുടെ സിസ്റ്റത്തിന്റെ ഏതെങ്കിലും ഭാഗത്തേക്ക് അനധികൃതമായി പ്രവേശിക്കാൻ ശ്രമിക്കുന്നതിനും CargoApp ഉപയോഗിക്കരുത്.",
+      "section5Title": "5. ഉത്തരവാദിത്തത്തിന്റെ പരിധി",
+      "section5Body": "സേവനം ഉപയോഗിക്കുന്നതിലൂടെ ഉണ്ടാകുന്ന പരോക്ഷമായ, ആകസ്മികമായ അല്ലെങ്കിൽ അനന്തരഫലമായ നഷ്ടങ്ങൾക്ക് Captain Cargo ഉത്തരവാദിയായിരിക്കില്ല.",
+      "section6Title": "6. നിബന്ധനകളിലെ മാറ്റങ്ങൾ",
+      "section6Body": "ഈ നിബന്ധനകൾ എപ്പോൾ വേണമെങ്കിലും അപ്‌ഡേറ്റ് ചെയ്യാനുള്ള അവകാശം ഞങ്ങളിൽ നിക്ഷിപ്തമാണ്. മാറ്റങ്ങൾക്ക് ശേഷം ആപ്പ് തുടർന്നും ഉപയോഗിക്കുന്നത് പുതിയ നിബന്ധനകളുടെ അംഗീകാരമായി കണക്കാക്കും.",
+      "section7Title": "7. ബന്ധപ്പെടുക",
+      "section7Body": "ഈ നിബന്ധനകളെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് ഞങ്ങളെ ബന്ധപ്പെടുക: "
+    },
+    "privacy": {
+      "section1Title": "1. ഞങ്ങൾ ശേഖരിക്കുന്ന വിവരങ്ങൾ",
+      "section1Body": "നിങ്ങൾ നേരിട്ട് നൽകുന്ന വിവരങ്ങൾ ഞങ്ങൾ ശേഖരിക്കുന്നു: പേര്, ഇമെയിൽ വിലാസം, ഫോൺ നമ്പർ, സേവനം പ്രവർത്തിപ്പിക്കുന്നതിന് ആവശ്യമായ ഷിപ്മെന്റ് സംബന്ധമായ വിവരങ്ങൾ.",
+      "section2Title": "2. നിങ്ങളുടെ വിവരങ്ങൾ ഞങ്ങൾ എങ്ങനെ ഉപയോഗിക്കുന്നു",
+      "section2Body": "ഞങ്ങളുടെ സേവനങ്ങൾ നൽകാനും മെച്ചപ്പെടുത്താനും, നിങ്ങളുടെ ഷിപ്മെന്റുകളെക്കുറിച്ചുള്ള പ്രധാന അറിയിപ്പുകൾ അയയ്ക്കാനും, നിങ്ങളുടെ അക്കൗണ്ടിന്റെ സുരക്ഷ നിലനിർത്താനും നിങ്ങളുടെ വിവരങ്ങൾ ഉപയോഗിക്കുന്നു.",
+      "section3Title": "3. ഡാറ്റ പങ്കിടൽ",
+      "section3Body": "നിങ്ങളുടെ വ്യക്തിഗത വിവരങ്ങൾ ഞങ്ങൾ വിൽക്കുന്നില്ല. ഞങ്ങളുടെ പ്ലാറ്റ്‌ഫോം പ്രവർത്തിപ്പിക്കാൻ സഹായിക്കുന്ന സേവനദാതാക്കളുമായി കർശനമായ രഹസ്യാത്മകതാ കരാറുകൾക്ക് വിധേയമായി ഡാറ്റ പങ്കിടാം.",
+      "section4Title": "4. ഡാറ്റ സൂക്ഷിക്കുന്ന കാലയളവ്",
+      "section4Body": "നിങ്ങളുടെ അക്കൗണ്ട് സജീവമായിരിക്കുന്നിടത്തോളം അല്ലെങ്കിൽ സേവനങ്ങൾ നൽകുന്നതിന് ആവശ്യമായിടത്തോളം ഞങ്ങൾ നിങ്ങളുടെ ഡാറ്റ സൂക്ഷിക്കും. നിങ്ങളുടെ അക്കൗണ്ടും ബന്ധപ്പെട്ട ഡാറ്റയും ഇല്ലാതാക്കാൻ നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും അഭ്യർത്ഥിക്കാം.",
+      "section5Title": "5. സുരക്ഷ",
+      "section5Body": "അനധികൃത പ്രവേശനം, വെളിപ്പെടുത്തൽ അല്ലെങ്കിൽ നഷ്ടം എന്നിവയിൽ നിന്ന് നിങ്ങളുടെ വ്യക്തിഗത വിവരങ്ങൾ സംരക്ഷിക്കാൻ വ്യവസായ നിലവാരത്തിലുള്ള സുരക്ഷാ നടപടികൾ ഞങ്ങൾ നടപ്പിലാക്കുന്നു.",
+      "section6Title": "6. ബന്ധപ്പെടുക",
+      "section6Body": "സ്വകാര്യതയുമായി ബന്ധപ്പെട്ട അന്വേഷണങ്ങൾക്ക് ഞങ്ങളെ ബന്ധപ്പെടുക: "
+    }
+  },
+  "forgotPassword": {
+    "title": "പാസ്‌വേഡ് മറന്നോ?",
+    "subtitle": "അക്കൗണ്ട് വീണ്ടെടുക്കാം",
+    "step1": {
+      "title": "പാസ്‌വേഡ് റീസെറ്റ്",
+      "description": "ഇമെയിൽ നൽകുക; റീസെറ്റ് ടോക്കൺ അയയ്ക്കാം.",
+      "accountEmail": "അക്കൗണ്ട് ഇമെയിൽ",
+      "emailPlaceholder": "ഇമെയിൽ",
+      "infoText": "നിങ്ങളുടെ ഇമെയിലിലേക്ക് 6 അക്ഷരങ്ങളുള്ള റീസെറ്റ് ടോക്കൺ അയയ്ക്കും. ടോക്കൺ 15 മിനിറ്റിനുള്ളിൽ കാലഹരണപ്പെടും.",
+      "sendButton": "ടോക്കൺ അയയ്ക്കുക"
+    },
+    "step2": {
+      "title": "പുതിയ പാസ്‌വേഡ്",
+      "description": "നിങ്ങളുടെ ഇമെയിലിൽ ലഭിച്ച ടോക്കൺ നൽകുകയും പുതിയ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുകയും ചെയ്യുക.",
+      "tokenSentTo": "ടോക്കൺ {{email}} ലേക്ക് അയച്ചു",
+      "resetToken": "റീസെറ്റ് ടോക്കൺ",
+      "tokenPlaceholder": "ടോക്കൺ നൽകുക",
+      "newPassword": "പുതിയ പാസ്‌വേഡ്",
+      "newPasswordPlaceholder": "പുതിയ പാസ്‌വേഡ്",
+      "confirmPassword": "പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക",
+      "confirmPasswordPlaceholder": "പാസ്‌വേഡ് വീണ്ടും നൽകുക",
+      "updateButton": "പാസ്‌വേഡ് അപ്‌ഡേറ്റ്"
+    },
+    "steps": {
+      "email": "ഇമെയിൽ",
+      "newPassword": "പുതിയ പാസ്‌വേഡ്"
+    },
+    "rules": {
+      "minLength": "കുറഞ്ഞത് 8 അക്ഷരങ്ങൾ",
+      "uppercase": "ഒരു വലിയ അക്ഷരം",
+      "number": "ഒരു നമ്പർ",
+      "specialChar": "ഒരു പ്രത്യേക ചിഹ്നം"
+    },
+    "rememberPassword": "പാസ്‌വേഡ് ഓർമ്മയുണ്ടോ?",
+    "signIn": "സൈൻ ഇൻ →",
+    "passwordStrength": {
+      "tooWeak": "വളരെ ദുർബലം",
+      "weak": "ദുർബലം",
+      "fair": "ശരാശരി",
+      "strong": "ശക്തം",
+      "veryStrong": "വളരെ ശക്തം"
+    },
+    "alerts": {
+      "emailRequiredTitle": "ഇമെയിൽ ആവശ്യമാണ്",
+      "emailRequiredMessage": "ദയവായി നിങ്ങളുടെ അക്കൗണ്ട് ഇമെയിൽ നൽകുക.",
+      "tokenSentTitle": "ടോക്കൺ അയച്ചു ✓",
+      "tokenSentMessage": "6 അക്ഷര ടോക്കണിനായി ഇമെയിൽ പരിശോധിക്കുക.",
+      "unableToSendTitle": "ടോക്കൺ അയയ്ക്കാൻ കഴിഞ്ഞില്ല",
+      "unableToSendMessage": "റീസെറ്റ് ടോക്കൺ അയയ്ക്കാനായില്ല.",
+      "missingInfoTitle": "വിവരങ്ങൾ അപൂർണ്ണമാണ്",
+      "missingInfoMessage": "എല്ലാ ഫീൽഡുകളും പൂർത്തിയാക്കുക.",
+      "weakPasswordTitle": "ദുർബലമായ പാസ്‌വേഡ്",
+      "weakPasswordMessage": "8+ അക്ഷരങ്ങൾ, 1 വലിയ അക്ഷരം, 1 നമ്പർ, 1 ചിഹ്നം എന്നിവ ഉപയോഗിക്കുക.",
+      "mismatchTitle": "പാസ്‌വേഡ് പൊരുത്തപ്പെടുന്നില്ല",
+      "mismatchMessage": "നിങ്ങൾ നൽകിയ പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല.",
+      "updatedTitle": "പാസ്‌വേഡ് അപ്‌ഡേറ്റ് ചെയ്തു ✓",
+      "updatedMessage": "പാസ്‌വേഡ് വിജയകരമായി റീസെറ്റ് ചെയ്തു.",
+      "resetFailedTitle": "റീസെറ്റ് പരാജയപ്പെട്ടു",
+      "resetFailedMessage": "പാസ്‌വേഡ് റീസെറ്റ് ചെയ്യാനായില്ല."
+    }
+  },
+  "profile": {
+    "guestGateMessage": "പ്രൊഫൈൽ, അക്കൗണ്ട് ക്രമീകരണങ്ങൾക്കായി ലോഗിൻ ചെയ്യുക",
+    "user": "ഉപയോക്താവ്",
+    "notAvailable": "ലഭ്യമല്ല",
+    "notSet": "സജ്ജീകരിച്ചിട്ടില്ല",
+    "customer": "ഉപഭോക്താവ്",
+    "editProfile": "പ്രൊഫൈൽ എഡിറ്റ്",
+    "profilePhoto": "പ്രൊഫൈൽ ഫോട്ടോ",
+    "logOut": "ലോഗ് ഔട്ട്",
+    "stats": {
+      "totalShipments": "ആകെ ഷിപ്മെന്റുകൾ",
+      "inTransit": "യാത്രയിൽ",
+      "delivered": "ഡെലിവർ ചെയ്തു",
+      "pending": "തീർപ്പാക്കാത്തത്"
+    },
+    "menu": {
+      "myProfile": {
+        "title": "എന്റെ പ്രൊഫൈൽ",
+        "subtitle": "വ്യക്തിഗത വിവരങ്ങൾ കാണുക / അപ്‌ഡേറ്റ് ചെയ്യുക"
+      },
+      "addressBook": {
+        "title": "അഡ്രസ് ബുക്ക്",
+        "subtitle": "സേവ് ചെയ്ത വിലാസങ്ങൾ നിയന്ത്രിക്കുക"
+      },
+      "language": {
+        "title": "ഭാഷ",
+        "subtitle": "ഇഷ്ടഭാഷ തിരഞ്ഞെടുക്കുക"
+      },
+      "support": {
+        "title": "സഹായവും പിന്തുണയും",
+        "subtitle": "ആവശ്യത്തിന് സഹായം നേടുക"
+      }
+    },
+    "errors": {
+      "loadFailedTitle": "പിശക്",
+      "loadFailedMessage": "പ്രൊഫൈൽ ലോഡ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+    }
+  },
+  "editProfile": {
+    "title": "പ്രൊഫൈൽ എഡിറ്റ്",
+    "subtitle": "വ്യക്തിഗത വിവരങ്ങൾ നിയന്ത്രിക്കുക",
+    "user": "ഉപയോക്താവ്",
+    "roleBadge": "Captain Cargo ഉപയോക്താവ്",
+    "fullName": "പൂർണ്ണ പേര്",
+    "fullNamePlaceholder": "പൂർണ്ണ പേര്",
+    "phoneNumber": "ഫോൺ നമ്പർ",
+    "phoneNumberPlaceholder": "ഫോൺ നമ്പർ",
+    "address": "വിലാസം",
+    "addressPlaceholder": "നിങ്ങളുടെ വിലാസം നൽകുക",
+    "yourLocation": "നിങ്ങളുടെ സ്ഥലം",
+    "tapToChangeLocation": "സ്ഥലം മാറ്റാൻ ടാപ്പ് ചെയ്യുക",
+    "locationSelected": "സ്ഥലം തിരഞ്ഞെടുത്തു",
+    "saveChanges": "മാറ്റങ്ങൾ സേവ്",
+    "decorationTop": "നിങ്ങളുടെ കാർഗോ",
+    "decorationBottom": "ഞങ്ങളുടെ മുൻഗണന",
+    "nav": {
+      "home": "ഹോം",
+      "enquiries": "അന്വേഷണങ്ങൾ",
+      "track": "ട്രാക്ക്",
+      "profile": "പ്രൊഫൈൽ"
+    },
+    "errors": {
+      "requiredTitle": "പിശക്",
+      "requiredMessage": "പേരും ഫോൺ നമ്പറും ആവശ്യമാണ്",
+      "updateSuccessTitle": "വിജയം",
+      "updateSuccessMessage": "പ്രൊഫൈൽ അപ്‌ഡേറ്റ് ചെയ്തു",
+      "updateFailedTitle": "പിശക്",
+      "updateFailedMessage": "പ്രൊഫൈൽ അപ്‌ഡേറ്റ് ചെയ്യാനായില്ല"
+    }
+  },
+  "history": {
+    "title": "ഷിപ്മെന്റ് ചരിത്രം",
+    "searchPlaceholder": "ട്രാക്കിംഗ് ID ഉപയോഗിച്ച് തിരയുക...",
+    "totalCost": "ആകെ ചെലവ്:",
+    "emptyText": "ഷിപ്മെന്റ് ചരിത്രമില്ല."
+  },
+  "notifications": {
+    "title": "അറിയിപ്പുകൾ",
+    "markAllRead": "എല്ലാം വായിച്ചതായി അടയാളപ്പെടുത്തുക",
+    "emptyText": "പുതിയ അറിയിപ്പുകളില്ല"
+  },
+  "mapPicker": {
+    "screenTitle": "സ്ഥലം തിരഞ്ഞെടുക്കുക",
+    "tapHint": "പിൻ ഇടാൻ മാപ്പിൽ ടാപ്പ് ചെയ്യുക",
+    "selectedLocation": "തിരഞ്ഞെടുത്ത സ്ഥലം",
+    "noLocationSelected": "സ്ഥലം തിരഞ്ഞെടുത്തിട്ടില്ല",
+    "tapAnywhereHint": "സ്ഥലം തിരഞ്ഞെടുക്കാൻ മാപ്പിൽ ടാപ്പ് ചെയ്യുക",
+    "confirmLocation": "സ്ഥലം സ്ഥിരീകരിക്കുക",
+    "alerts": {
+      "selectionRequiredTitle": "തിരഞ്ഞെടുപ്പ് ആവശ്യമാണ്",
+      "selectionRequiredMessage": "മാപ്പിൽ ആദ്യം സ്ഥലം തിരഞ്ഞെടുക്കുക.",
+      "updatedTitle": "സ്ഥലം അപ്‌ഡേറ്റ് ചെയ്തു",
+      "updatedMessage": "വിലാസം വിജയകരമായി സേവ് ചെയ്തു!",
+      "updateFailedTitle": "അപ്‌ഡേറ്റ് പരാജയപ്പെട്ടു",
+      "updateFailedMessage": "സ്ഥലം അപ്‌ഡേറ്റ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+    }
+  },
+  "myRequests": {
+    "title": "എന്റെ ",
+    "titleAccent": "അഭ്യർത്ഥനകൾ",
+    "subtitle": "കാർഗോ അഭ്യർത്ഥനകൾ കാണുക / നിയന്ത്രിക്കുക",
+    "yourCargoRequests": "നിങ്ങളുടെ കാർഗോ അഭ്യർത്ഥനകൾ",
+    "requestsSubmitted_one": "{{count}} അഭ്യർത്ഥന സമർപ്പിച്ചു",
+    "requestsSubmitted_other": "{{count}} അഭ്യർത്ഥനകൾ സമർപ്പിച്ചു",
+    "cargoRequest": "കാർഗോ അഭ്യർത്ഥന",
+    "dateUnavailable": "തീയതി ലഭ്യമല്ല",
+    "pickup": "പിക്കപ്പ്",
+    "dropoff": "ഡ്രോപ്പ് ഓഫ്",
+    "pickupAddressUnavailable": "പിക്കപ്പ് വിലാസമില്ല",
+    "dropoffAddressUnavailable": "ഡ്രോപ്പ് ഓഫ് വിലാസമില്ല",
+    "cargoDescription": "കാർഗോ വിവരണം",
+    "noCargoDescription": "വിവരണം ഇല്ല",
+    "invoice": "ഇൻവോയ്സ്",
+    "noInvoice": "ഇൻവോയ്സ് ഇല്ല",
+    "paymentStatus": "പേയ്മെന്റ് നില",
+    "walletDiscount": "വാലറ്റ് ഡിസ്കൗണ്ട്",
+    "totalAmount": "ആകെ തുക",
+    "payNow": "ഇപ്പോൾ പേ ചെയ്യുക",
+    "loadingRequests": "അഭ്യർത്ഥനകൾ ലോഡ് ചെയ്യുന്നു...",
+    "noRequestsYet": "അഭ്യർത്ഥനകളില്ല",
+    "noRequestsDescription": "ഇതുവരെ കാർഗോ അഭ്യർത്ഥന നൽകിയിട്ടില്ല.",
+    "createRequest": "അഭ്യർത്ഥന സൃഷ്ടിക്കുക",
+    "errors": {
+      "loadFailedTitle": "പിശക്",
+      "loadFailedMessage": "നിങ്ങളുടെ കാർഗോ അഭ്യർത്ഥനകൾ ലോഡ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു"
+    }
+  },
+  "payment": {
+    "paymentSummary": "പേയ്മെന്റ് സംഗ്രഹം",
+    "selectPayment": "പേയ്മെന്റ് തിരഞ്ഞെടുക്കുക",
+    "noRequestSelectedTitle": "അഭ്യർത്ഥന തിരഞ്ഞെടുത്തിട്ടില്ല",
+    "noRequestSelectedDescription": "തുടരാൻ ഒരു അഭ്യർത്ഥന തിരഞ്ഞെടുക്കുക.",
+    "manageMyRequests": "എന്റെ അഭ്യർത്ഥനകൾ",
+    "invoiceSummary": "ഇൻവോയ്സ് സംഗ്രഹം",
+    "invoiceNumber": "ഇൻവോയ്സ് നമ്പർ",
+    "amountDue": "അടയ്ക്കാനുള്ള തുക",
+    "walletApplied": "വാലറ്റിൽ നിന്ന് ഉപയോഗിച്ചത്",
+    "payableNow": "ഇപ്പോൾ അടയ്ക്കേണ്ടത്",
+    "useWalletBalance": "വാലറ്റ് ബാലൻസ് ഉപയോഗിക്കുക",
+    "available": "ലഭ്യമായത്: ريال {{amount}}",
+    "useMax": "പരമാവധി ഉപയോഗിക്കുക",
+    "paymentMethod": "പേയ്മെന്റ് രീതി",
+    "methods": {
+      "directCash": "നേരിട്ടുള്ള പണം",
+      "swipe": "സ്വൈപ്പ്",
+      "directBankTransfer": "ബാങ്ക് ട്രാൻസ്ഫർ"
+    },
+    "scanAndTransfer": "സ്കാൻ ചെയ്ത് ട്രാൻസ്ഫർ",
+    "scanViaBankingApp": "ബാങ്കിംഗ് ആപ്പിൽ സ്കാൻ ചെയ്യുക",
+    "bankName": "ബാങ്കിന്റെ പേര്",
+    "bankNameValue": "അൽ രാജ്ഹി ബാങ്ക്",
+    "accountNo": "അക്കൗണ്ട് നമ്പർ",
+    "iban": "IBAN",
+    "bankTransferWarning": "തുക ട്രാൻസ്ഫർ ചെയ്ത ശേഷം സ്ഥിരീകരിക്കുക.",
+    "confirmSelection": "തിരഞ്ഞെടുപ്പ് സ്ഥിരീകരിക്കുക",
+    "confirmTransferred": "തുക ട്രാൻസ്ഫർ ചെയ്തു",
+    "alerts": {
+      "selectionRequiredTitle": "തിരഞ്ഞെടുപ്പ് ആവശ്യമാണ്",
+      "selectionRequiredMessage": "ഒരു പേയ്മെന്റ് രീതി തിരഞ്ഞെടുക്കുക.",
+      "processedTitle": "പേയ്മെന്റ് പ്രോസസ്സ് ചെയ്തു",
+      "cashSwipeMessage": "നിങ്ങൾ {{method}} തിരഞ്ഞെടുത്തു. നിയോഗിച്ച ഡ്രൈവറുമായി പേയ്മെന്റ് പൂർത്തിയാക്കുക.",
+      "bankTransferMessage": "ട്രാൻസ്ഫർ അറിയിപ്പ് ലഭിച്ചു. ഇൻവോയ്സ് ബാങ്ക് അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നു.",
+      "failedTitle": "പേയ്മെന്റ് പരാജയപ്പെട്ടു",
+      "failedMessage": "പേയ്മെന്റ് പ്രോസസ്സ് ചെയ്യാനായില്ല"
+    }
+  },
+  "rates": {
+    "unknownCountry": "അജ്ഞാത രാജ്യം",
+    "air": "വിമാനം",
+    "sea": "കടൽ",
+    "perKg": "കിലോയ്ക്ക്",
+    "headerTitle": "ഷിപ്പിംഗ് നിരക്കുകൾ",
+    "headerSubtitle": "പുതിയ കാർഗോ നിരക്കുകൾ പരിശോധിക്കുക",
+    "searchPlaceholder": "രാജ്യം തിരയുക...",
+    "loadingRates": "നിരക്കുകൾ ലോഡ് ചെയ്യുന്നു...",
+    "noRatesFound": "നിരക്കുകളില്ല",
+    "noRatesDescription": "ഈ തിരച്ചിലിന് നിരക്കുകളില്ല.",
+    "footerNote": "വിലയിൽ ഇന്ധന സർചാർജും നികുതിയും ഉൾപ്പെടാം."
+  },
+  "support": {
+    "guestGateMessage": "കസ്റ്റമർ സപ്പോർട്ടിനായി ലോഗിൻ ചെയ്യുക",
+    "helpTitlePrefix": "ഞങ്ങൾ എങ്ങനെ ",
+    "helpTitleAccent": "സഹായിക്കാം?",
+    "helpSubtitle": "ലോജിസ്റ്റിക്സ് ആവശ്യങ്ങൾക്ക് ഞങ്ങളുടെ ടീം 24/7 ലഭ്യമാണ്.",
+    "callUs": "വിളിക്കുക",
+    "emailUs": "ഇമെയിൽ ചെയ്യുക",
+    "chatOnWhatsapp": "WhatsApp ചാറ്റ്",
+    "mainOffice": "പ്രധാന ഓഫീസ്",
+    "officeAddress": "ഖാലിദിയ ടവർ 4, 16-ാം നില, റിയാദ്, സൗദി അറേബ്യ",
+    "emailSubject": "സപ്പോർട്ട് അഭ്യർത്ഥന",
+    "whatsappGreeting": "ഹായ്",
+    "faq": {
+      "tracking": {
+        "question": "എന്റെ ഷിപ്മെന്റ് എങ്ങനെ ട്രാക്ക് ചെയ്യാം?",
+        "answer": "റിയൽ-ടൈം അപ്‌ഡേറ്റുകൾ കാണാൻ 'Tracking' ടാബിൽ നിങ്ങളുടെ Tracking ID നൽകുക."
+      },
+      "prohibitedItems": {
+        "question": "നിരോധിത വസ്തുക്കൾ ഏതൊക്കെയാണ്?",
+        "answer": "തീ പിടിക്കുന്ന ദ്രാവകങ്ങൾ, സ്ഫോടക വസ്തുക്കൾ, നിയമവിരുദ്ധ വസ്തുക്കൾ എന്നിവ കർശനമായി നിരോധിച്ചിരിക്കുന്നു."
+      },
+      "rateCalculation": {
+        "question": "ഷിപ്പിംഗ് നിരക്ക് എങ്ങനെയാണ് കണക്കാക്കുന്നത്?",
+        "answer": "യഥാർത്ഥ ഭാരവും വോള്യൂമെട്രിക് ഭാരവും തമ്മിൽ കൂടുതലുള്ള ഭാരത്തിന്റെ അടിസ്ഥാനത്തിലാണ് നിരക്കുകൾ കണക്കാക്കുന്നത്."
+      }
+    }
+  },
+  "tracking": {
+    "guestGateMessage": "ഷിപ്മെന്റ് ട്രാക്കിംഗിനായി ലോഗിൻ ചെയ്യുക",
+    "filters": {
+      "all": "എല്ലാ ഷിപ്മെന്റുകളും",
+      "processing": "പ്രോസസ്സിംഗ്",
+      "invoiceCreated": "ഇൻവോയ്സ് സൃഷ്ടിച്ചു",
+      "completed": "പൂർത്തി",
+      "pending": "തീർപ്പാക്കാത്തത്",
+      "accepted": "അംഗീകരിച്ചു",
+      "canceled": "റദ്ദാക്കി"
+    },
+    "titlePrefix": "എന്റെ ",
+    "titleAccent": "ഷിപ്മെന്റുകൾ",
+    "subtitle": "ട്രാക്കിംഗിനായി ഒരു ഷിപ്മെന്റ് തിരഞ്ഞെടുക്കുക",
+    "searchPlaceholder": "ഷിപ്മെന്റ്, റൂട്ട് അല്ലെങ്കിൽ ലക്ഷ്യസ്ഥാനം തിരയുക...",
+    "shipment": "ഷിപ്മെന്റ്",
+    "noInvoice": "ഇൻവോയ്സ് ഇല്ല",
+    "pickupAddressUnavailable": "പിക്കപ്പ് വിലാസമില്ല",
+    "dropoffAddressUnavailable": "ഡ്രോപ്പ് ഓഫ് വിലാസമില്ല",
+    "trackCargo": "കാർഗോ ട്രാക്ക് ചെയ്യുക",
+    "noShipmentsTitle": "ട്രാക്ക് ചെയ്യാൻ ഷിപ്മെന്റുകളില്ല",
+    "noShipmentsDescription": "മറ്റൊരു ഫിൽട്ടർ പരീക്ഷിക്കുക അല്ലെങ്കിൽ ആദ്യം ഒരു കാർഗോ അഭ്യർത്ഥന സൃഷ്ടിക്കുക.",
+    "detailsTitle": "ട്രാക്കിംഗ് വിശദാംശങ്ങൾ",
+    "detailsSubtitle": "#{{id}} എന്ന ഷിപ്മെന്റിന്റെ പുരോഗതി",
+    "updatedSuccessfully": "അപ്‌ഡേറ്റ് ചെയ്തു",
+    "pendingStep": "തീർപ്പാക്കാത്ത ഘട്ടം",
+    "timeline": {
+      "orderPlaced": "ഓർഡർ നൽകി",
+      "processingAtHub": "ഹബ്ബിൽ പ്രോസസ്സിംഗ്",
+      "inTransit": "യാത്രയിൽ",
+      "delivered": "ഡെലിവർ ചെയ്തു",
+      "pending": "തീർപ്പാക്കാത്തത്"
+    }
+  },
+  "wallet": {
+    "myWallet": "എന്റെ വാലറ്റ്",
+    "totalBalance": "ആകെ ബാലൻസ്",
+    "availableBalance": "ലഭ്യമായ ബാലൻസ്",
+    "lockedBalance": "ലോക്ക് ചെയ്ത ബാലൻസ്",
+    "cardLinked": "കാർഡ് ലിങ്ക് ചെയ്തു",
+    "yes": "അതെ",
+    "actions": {
+      "topUp": "ടോപ്പ് അപ്പ്",
+      "send": "അയയ്ക്കുക",
+      "history": "ചരിത്രം",
+      "more": "കൂടുതൽ"
+    },
+    "recentTransactions": "സമീപകാല ഇടപാടുകൾ",
+    "viewAll": "എല്ലാം കാണുക",
+    "user": "ഉപയോക്താവ്",
+    "sampleTransactions": {
+      "topUp": "വാലറ്റ് ടോപ്പ് അപ്പ്",
+      "sentTo": "Abin-ന് അയച്ചു",
+      "bookingPayment": "കാർഗോ ബുക്കിംഗ് പേയ്മെന്റ്",
+      "refund": "റീഫണ്ട്"
+    }
+  },
+  "requestCargo": {
+    "headerTitle": "പുതിയ കാർഗോ അഭ്യർത്ഥന",
+    "headerSubtitle": "വിശ്വാസത്തോടെ കാർഗോ അയയ്ക്കുക",
+    "shipmentDetails": "ഷിപ്മെന്റ് വിശദാംശങ്ങൾ",
+    "shipmentDetailsSubtitle": "പിക്കപ്പ്, ലക്ഷ്യസ്ഥാനം, കാർഗോ വിവരങ്ങൾ ചേർക്കുക",
+    "shipmentDetailsSubtext": "പുതിയ അഭ്യർത്ഥന സൃഷ്ടിക്കാൻ.",
+    "route": "റൂട്ട്",
+    "pickupLocation": "പിക്കപ്പ് സ്ഥലം",
+    "selectPickupFromMap": "മാപ്പിൽ നിന്ന് പിക്കപ്പ് തിരഞ്ഞെടുക്കുക",
+    "dropoffLocation": "ഡ്രോപ്പ് ഓഫ് സ്ഥലം",
+    "selectDropoffFromMap": "മാപ്പിൽ നിന്ന് ഡ്രോപ്പ് ഓഫ് തിരഞ്ഞെടുക്കുക",
+    "cargoDetails": "കാർഗോ വിശദാംശങ്ങൾ",
+    "cargoDescriptionPlaceholder": "കാർഗോ വിവരണം *",
+    "weight": "ഭാരം",
+    "weightPlaceholder": "ഭാരം നൽകുക",
+    "weightUnit": "കിലോ",
+    "packages": "പാക്കേജുകൾ",
+    "numberOfPackages": "പാക്കേജുകളുടെ എണ്ണം",
+    "submitRequest": "അഭ്യർത്ഥന സമർപ്പിക്കുക",
+    "nav": {
+      "home": "ഹോം",
+      "enquiries": "അന്വേഷണങ്ങൾ",
+      "track": "ട്രാക്ക്",
+      "profile": "പ്രൊഫൈൽ"
+    },
+    "modal": {
+      "confirmPickup": "പിക്കപ്പ് സ്ഥിരീകരിക്കുക",
+      "description": "പിക്കപ്പിനായി ഞങ്ങൾ നിങ്ങളുടെ ഡിഫോൾട്ട് സ്ഥലം ഉപയോഗിക്കും. ആവശ്യമെങ്കിൽ നിങ്ങൾക്ക് അത് മാറ്റാം.",
+      "pickupAddress": "പിക്കപ്പ് വിലാസം",
+      "loadingSavedAddress": "സേവ് ചെയ്ത വിലാസം ലോഡ് ചെയ്യുന്നു...",
+      "changeLocation": "സ്ഥലം മാറ്റുക",
+      "confirmAndContinue": "സ്ഥിരീകരിച്ച് തുടരുക"
+    },
+    "loadingLocation": "നിങ്ങളുടെ സ്ഥലം ലോഡ് ചെയ്യുന്നു...",
+    "alerts": {
+      "incompleteTitle": "ഫോം അപൂർണ്ണമാണ്",
+      "incompleteMessage": "പിക്കപ്പ്, ഡ്രോപ്പ് ഓഫ്, വിവരണം ആവശ്യമാണ്",
+      "sentTitle": "അഭ്യർത്ഥന അയച്ചു",
+      "sentMessage": "ഗതാഗത അഭ്യർത്ഥന വിജയകരമായി സമർപ്പിച്ചു.",
+      "failedTitle": "സമർപ്പിക്കൽ പരാജയപ്പെട്ടു",
+      "failedMessage": "അഭ്യർത്ഥന സമർപ്പിക്കാനായില്ല"
+    }
+  },
+  "guestGate": {
+    "title": "ലോഗിൻ ആവശ്യമാണ്",
+    "message": "ഈ വിഭാഗത്തിനായി ലോഗിൻ ചെയ്യുക",
+    "login": "ലോഗിൻ",
+    "noAccount": "അക്കൗണ്ട് ഇല്ലേ? ",
+    "createOne": "സൃഷ്ടിക്കുക"
+  },
+  "mapView": {
+    "searchPlaceholder": "സ്ഥലം തിരയുക",
+    "missingApiKey": ".env-ൽ GOOGLE_PLACES_API_KEY ഇല്ല",
+    "selectedLocation": "തിരഞ്ഞെടുത്ത സ്ഥലം"
+  },
+  "alert": {
+    "defaultConfirm": "ശരി"
+  },
+  "statuses": {
+    "pending": "തീർപ്പാക്കാത്തത്",
+    "processing": "പ്രോസസ്സിംഗ്",
+    "accepted": "അംഗീകരിച്ചു",
+    "invoiceCreated": "ഇൻവോയ്സ് സൃഷ്ടിച്ചു",
+    "completed": "പൂർത്തി",
+    "canceled": "റദ്ദാക്കി"
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "common": {
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "done": "تم",
+    "close": "إغلاق",
+    "continue": "تابع",
+    "back": "رجوع",
+    "next": "التالي",
+    "search": "بحث",
+    "searchPlaceholder": "بحث...",
+    "loading": "جارٍ التحميل",
+    "retry": "حاول مجددًا",
+    "ok": "موافق",
+    "yes": "نعم",
+    "no": "لا",
+    "error": "خطأ",
+    "success": "نجاح",
+    "comingSoonMessage": "ستتوفر قريبًا.",
+    "networkError": "خطأ بالشبكة، حاول مجددًا",
+    "unknown": "غير معروف"
+  },
+  "home": {
+    "currentLocation": "الموقع الحالي",
+    "selectLocation": "اختر الموقع",
+    "noLocationSelected": "لم يُحدد موقع",
+    "specialOffers": "العروض",
+    "newUpdates": "التحديثات",
+    "ourServices": "الخدمات",
+    "trackShipment": "تتبع الشحنة",
+    "needHelp": "تحتاج مساعدة؟",
+    "viewAll": "الكل",
+    "allServices": "كل الخدمات",
+    "noActiveOffers": "لا توجد عروض.",
+    "connectionIssueTitle": "مشكلة اتصال",
+    "connectionIssueMessage": "تعذر الاتصال بالخادم: {{apiUrl}}",
+    "guestGateMessage": "سجّل الدخول للوصول للخدمات",
+    "brand": {
+      "captain": "كابتن",
+      "cargo": "كارغو",
+      "tagline": "شحنتك أولويتنا"
+    },
+    "quickActions": {
+      "offers": "العروض",
+      "updates": "التحديثات",
+      "services": "الخدمات",
+      "track": "تتبع الشحنة",
+      "support": "تحتاج مساعدة؟"
+    },
+    "services": {
+      "cargoRequest": {
+        "title": "طلب شحن",
+        "subtitle": "احجز شحنتك بسهولة"
+      },
+      "myRequests": {
+        "title": "طلباتي",
+        "subtitle": "حالة الطلب"
+      },
+      "payments": {
+        "title": "المدفوعات",
+        "subtitle": "إدارة المدفوعات"
+      },
+      "ratesDetails": {
+        "title": "الأسعار",
+        "subtitle": "تتبع الحجز"
+      }
+    },
+    "updateCard": {
+      "title": "التحديثات",
+      "description": "عروض وتنبيهات وأخبار الشحن."
+    }
+  },
+  "services": {
+    "cargoRequest": "طلب شحن",
+    "cargoPickup": "استلام الشحنة",
+    "pickupRequest": "طلب استلام",
+    "trackShipment": "تتبع الشحنة",
+    "description": "احجز شحنتك بسهولة",
+    "schedule": "جدولة الاستلام",
+    "trackDescription": "تتبع شحنتك",
+    "support": "نحن هنا لمساعدتك"
+  },
+  "updates": {
+    "title": "التحديثات",
+    "description": "عروض وتنبيهات وأخبار الشحن."
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "requests": "الطلبات",
+    "shipments": "الشحنات",
+    "notifications": "الإشعارات",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "track": "التتبع",
+    "myRequests": "طلباتي",
+    "enquiries": "الاستفسارات"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "language": "اللغة",
+    "selectLanguage": "اختر اللغة",
+    "english": "الإنجليزية",
+    "arabic": "العربية",
+    "urdu": "الأردية",
+    "hindi": "الهندية"
+  },
+  "intro": {
+    "title": "الخدمات اللوجستية والشحن",
+    "titleAccent": "بمفهوم جديد.",
+    "subtitle": "شحن سريع وآمن وموثوق لأعمالك.",
+    "getStarted": "ابدأ الآن",
+    "noAccount": "ليس لديك حساب؟",
+    "createOne": "إنشاء حساب"
+  },
+  "login": {
+    "welcomeBack": "مرحبًا بعودتك",
+    "loginToContinue": "سجّل للمتابعة",
+    "emailPlaceholder": "البريد أو اسم المستخدم",
+    "passwordPlaceholder": "كلمة المرور",
+    "rememberMe": "تذكرني",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "logIn": "دخول",
+    "or": "أو",
+    "noAccount": "ليس لديك حساب؟",
+    "signUp": "إنشاء حساب",
+    "validation": {
+      "emailRequiredTitle": "دخول",
+      "emailRequiredMessage": "أدخل بريدك الإلكتروني.",
+      "passwordRequiredMessage": "أدخل كلمة المرور.",
+      "invalidEmailMessage": "أدخل بريدًا صالحًا."
+    },
+    "welcomeBackAlertTitle": "مرحبًا بعودتك!",
+    "loginFailedTitle": "فشل الدخول"
+  },
+  "signup": {
+    "createAccount": "إنشاء حساب",
+    "joinUs": "انضم إلينا",
+    "personalDetails": "البيانات الشخصية",
+    "fullNamePlaceholder": "الاسم الكامل",
+    "emailPlaceholder": "البريد الإلكتروني",
+    "phonePlaceholder": "رقم الهاتف",
+    "security": "الأمان",
+    "passwordPlaceholder": "كلمة المرور",
+    "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+    "deliveryLocation": "موقع التسليم",
+    "tapToSetLocation": "اضغط لتحديد موقعك",
+    "locationSelected": "تم تحديد الموقع",
+    "setYourLocation": "حدد موقعك",
+    "createAccountButton": "إنشاء حساب",
+    "termsPrefix": "بإنشاء حساب، فإنك توافق على ",
+    "termsOfService": "شروط الخدمة",
+    "termsAnd": " و",
+    "privacyPolicy": "سياسة الخصوصية",
+    "alreadyHaveAccount": "لديك حساب؟",
+    "signIn": "دخول ←",
+    "passwordStrength": {
+      "tooWeak": "ضعيفة جدًا",
+      "weak": "ضعيفة",
+      "fair": "متوسطة",
+      "strong": "قوية",
+      "veryStrong": "قوية جدًا"
+    },
+    "validation": {
+      "nameMinLength": "حرفان على الأقل.",
+      "invalidEmail": "أدخل بريدًا صالحًا.",
+      "invalidPhone": "أدخل هاتفًا صالحًا.",
+      "weakPassword": "8+ أحرف، حرف كبير، رقم ورمز.",
+      "passwordMismatch": "كلمتا المرور غير متطابقتين.",
+      "locationRequiredTitle": "الموقع مطلوب",
+      "locationRequiredMessage": "حدد موقعك على الخريطة."
+    },
+    "welcomeAboardTitle": "مرحبًا بك معنا! 🎉",
+    "welcomeAboardMessage": "تم إنشاء الحساب.",
+    "registrationFailedTitle": "فشل التسجيل",
+    "networkErrorMessage": "خطأ بالشبكة، حاول مجددًا.",
+    "gotIt": "حسنًا",
+    "terms": {
+      "section1Title": "1. قبول الشروط",
+      "section1Body": "بإنشاء حساب واستخدام CargoApp، فإنك توافق على الالتزام بشروط الخدمة هذه. إذا كنت لا توافق عليها، يرجى عدم استخدام خدماتنا.",
+      "section2Title": "2. استخدام الخدمة",
+      "section2Body": "توفر CargoApp منصة لتتبع وإدارة شحنات البضائع. وتوافق على استخدام هذه الخدمة للأغراض القانونية فقط ووفقًا لهذه الشروط.",
+      "section3Title": "3. مسؤولية الحساب",
+      "section3Body": "أنت مسؤول عن الحفاظ على سرية بيانات اعتماد حسابك وعن جميع الأنشطة التي تتم من خلال حسابك.",
+      "section4Title": "4. الأنشطة المحظورة",
+      "section4Body": "لا يجوز لك استخدام CargoApp لشحن البضائع المحظورة أو غير القانونية، أو الاحتيال، أو محاولة الوصول غير المصرح به إلى أي جزء من أنظمتنا.",
+      "section5Title": "5. تحديد المسؤولية",
+      "section5Body": "لا تتحمل Captain Cargo المسؤولية عن أي أضرار غير مباشرة أو عرضية أو تبعية تنشأ عن استخدامك للخدمة.",
+      "section6Title": "6. التغييرات على الشروط",
+      "section6Body": "نحتفظ بالحق في تحديث هذه الشروط في أي وقت. ويُعد استمرارك في استخدام التطبيق بعد إجراء التغييرات موافقةً على الشروط الجديدة.",
+      "section7Title": "7. التواصل",
+      "section7Body": "للاستفسار حول هذه الشروط، تواصل معنا عبر "
+    },
+    "privacy": {
+      "section1Title": "1. المعلومات التي نجمعها",
+      "section1Body": "نجمع المعلومات التي تقدمها لنا مباشرة، مثل الاسم وعنوان البريد الإلكتروني ورقم الهاتف والبيانات المتعلقة بالشحن اللازمة لتشغيل الخدمة.",
+      "section2Title": "2. كيفية استخدام معلوماتك",
+      "section2Body": "تُستخدم معلوماتك لتقديم خدماتنا وتحسينها، وإرسال الإشعارات المهمة المتعلقة بشحناتك، والحفاظ على أمان حسابك.",
+      "section3Title": "3. مشاركة البيانات",
+      "section3Body": "نحن لا نبيع معلوماتك الشخصية. وقد نشارك البيانات مع مزودي الخدمات الذين يساعدوننا في تشغيل منصتنا، بموجب اتفاقيات سرية صارمة.",
+      "section4Title": "4. الاحتفاظ بالبيانات",
+      "section4Body": "نحتفظ ببياناتك طالما أن حسابك نشط أو حسب الحاجة لتقديم الخدمات. ويمكنك طلب حذف حسابك والبيانات المرتبطة به في أي وقت.",
+      "section5Title": "5. الأمان",
+      "section5Body": "نطبق إجراءات أمنية متوافقة مع معايير القطاع لحماية معلوماتك الشخصية من الوصول أو الإفصاح أو الفقدان غير المصرح به.",
+      "section6Title": "6. التواصل",
+      "section6Body": "للاستفسارات المتعلقة بالخصوصية، تواصل معنا عبر "
+    }
+  },
+  "forgotPassword": {
+    "title": "نسيت كلمة المرور؟",
+    "subtitle": "استعد حسابك",
+    "step1": {
+      "title": "إعادة تعيين كلمة المرور",
+      "description": "أدخل بريدك لإرسال رمز إعادة التعيين.",
+      "accountEmail": "بريد الحساب",
+      "emailPlaceholder": "البريد الإلكتروني",
+      "infoText": "سنرسل رمزًا من 6 أحرف صالحًا 15 دقيقة.",
+      "sendButton": "إرسال الرمز"
+    },
+    "step2": {
+      "title": "إنشاء كلمة مرور",
+      "description": "أدخل الرمز واختر كلمة مرور جديدة.",
+      "tokenSentTo": "أُرسل الرمز إلى {{email}}",
+      "resetToken": "رمز إعادة التعيين",
+      "tokenPlaceholder": "أدخل الرمز",
+      "newPassword": "كلمة المرور الجديدة",
+      "newPasswordPlaceholder": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+      "updateButton": "تحديث كلمة المرور"
+    },
+    "steps": {
+      "email": "البريد الإلكتروني",
+      "newPassword": "كلمة المرور الجديدة"
+    },
+    "rules": {
+      "minLength": "8 أحرف على الأقل",
+      "uppercase": "حرف كبير",
+      "number": "رقم (0-9)",
+      "specialChar": "رمز خاص"
+    },
+    "rememberPassword": "تتذكر كلمة المرور؟",
+    "signIn": "دخول ←",
+    "passwordStrength": {
+      "tooWeak": "ضعيفة جدًا",
+      "weak": "ضعيفة",
+      "fair": "متوسطة",
+      "strong": "قوية",
+      "veryStrong": "قوية جدًا"
+    },
+    "alerts": {
+      "emailRequiredTitle": "البريد الإلكتروني مطلوب",
+      "emailRequiredMessage": "يرجى إدخال البريد الإلكتروني المرتبط بحسابك.",
+      "tokenSentTitle": "تم إرسال الرمز ✓",
+      "tokenSentMessage": "تحقق من بريدك للرمز المكون من 6 أحرف.",
+      "unableToSendTitle": "تعذر إرسال الرمز",
+      "unableToSendMessage": "فشل إرسال الرمز.",
+      "missingInfoTitle": "بيانات ناقصة",
+      "missingInfoMessage": "أكمل جميع الحقول.",
+      "weakPasswordTitle": "كلمة مرور ضعيفة",
+      "weakPasswordMessage": "8+ أحرف، حرف كبير، رقم ورمز.",
+      "mismatchTitle": "كلمتا المرور غير متطابقتين",
+      "mismatchMessage": "كلمتا المرور غير متطابقتين.",
+      "updatedTitle": "تم تحديث كلمة المرور ✓",
+      "updatedMessage": "تمت إعادة التعيين.",
+      "resetFailedTitle": "فشل إعادة التعيين",
+      "resetFailedMessage": "فشل إعادة التعيين."
+    }
+  },
+  "profile": {
+    "guestGateMessage": "سجّل الدخول للوصول إلى ملفك الشخصي وإعدادات حسابك",
+    "user": "المستخدم",
+    "notAvailable": "غير متاح",
+    "notSet": "غير محدد",
+    "customer": "عميل",
+    "editProfile": "تعديل الملف",
+    "profilePhoto": "صورة الملف",
+    "logOut": "خروج",
+    "stats": {
+      "totalShipments": "إجمالي الشحنات",
+      "inTransit": "قيد النقل",
+      "delivered": "تم التسليم",
+      "pending": "معلق"
+    },
+    "menu": {
+      "myProfile": {
+        "title": "ملفي الشخصي",
+        "subtitle": "عرض وتحديث بياناتك"
+      },
+      "addressBook": {
+        "title": "دفتر العناوين",
+        "subtitle": "إدارة العناوين"
+      },
+      "language": {
+        "title": "اللغة",
+        "subtitle": "اختر لغتك"
+      },
+      "support": {
+        "title": "الدعم",
+        "subtitle": "احصل على المساعدة"
+      }
+    },
+    "errors": {
+      "loadFailedTitle": "خطأ",
+      "loadFailedMessage": "فشل تحميل الملف. حاول لاحقًا."
+    }
+  },
+  "editProfile": {
+    "title": "تعديل الملف",
+    "subtitle": "إدارة بياناتك",
+    "user": "المستخدم",
+    "roleBadge": "مستخدم Captain Cargo",
+    "fullName": "الاسم الكامل",
+    "fullNamePlaceholder": "الاسم الكامل",
+    "phoneNumber": "رقم الهاتف",
+    "phoneNumberPlaceholder": "رقم الهاتف",
+    "address": "العنوان",
+    "addressPlaceholder": "أدخل عنوانك",
+    "yourLocation": "موقعك",
+    "tapToChangeLocation": "اضغط لتغيير الموقع",
+    "locationSelected": "تم تحديد الموقع",
+    "saveChanges": "حفظ التغييرات",
+    "decorationTop": "شحنتك",
+    "decorationBottom": "أولويتنا",
+    "nav": {
+      "home": "الرئيسية",
+      "enquiries": "الاستفسارات",
+      "track": "التتبع",
+      "profile": "الملف الشخصي"
+    },
+    "errors": {
+      "requiredTitle": "خطأ",
+      "requiredMessage": "الاسم والهاتف مطلوبان",
+      "updateSuccessTitle": "نجاح",
+      "updateSuccessMessage": "تم تحديث الملف بنجاح",
+      "updateFailedTitle": "خطأ",
+      "updateFailedMessage": "فشل تحديث الملف"
+    }
+  },
+  "history": {
+    "title": "سجل الشحنات",
+    "searchPlaceholder": "ابحث برقم التتبع...",
+    "totalCost": "التكلفة:",
+    "emptyText": "لا يوجد سجل شحنات."
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "markAllRead": "تحديد الكل كمقروء",
+    "emptyText": "لا إشعارات جديدة"
+  },
+  "mapPicker": {
+    "screenTitle": "اختر الموقع",
+    "tapHint": "اضغط على الخريطة لوضع دبوس",
+    "selectedLocation": "الموقع المحدد",
+    "noLocationSelected": "لم يُحدد موقع",
+    "tapAnywhereHint": "اضغط على الخريطة لاختيار نقطة",
+    "confirmLocation": "تأكيد الموقع",
+    "alerts": {
+      "selectionRequiredTitle": "الاختيار مطلوب",
+      "selectionRequiredMessage": "حدد موقعًا على الخريطة أولًا.",
+      "updatedTitle": "تم تحديث الموقع",
+      "updatedMessage": "تم حفظ العنوان!",
+      "updateFailedTitle": "فشل تحديث الموقع",
+      "updateFailedMessage": "فشل التحديث. حاول مجددًا."
+    }
+  },
+  "myRequests": {
+    "title": "طلباتي ",
+    "titleAccent": "",
+    "subtitle": "عرض وإدارة طلبات الشحن",
+    "yourCargoRequests": "طلبات الشحن",
+    "requestsSubmitted_one": "تم إرسال {{count}} طلب",
+    "requestsSubmitted_other": "تم إرسال {{count}} طلبات",
+    "cargoRequest": "طلب شحن",
+    "dateUnavailable": "التاريخ غير متاح",
+    "pickup": "الاستلام",
+    "dropoff": "التسليم",
+    "pickupAddressUnavailable": "عنوان الاستلام غير متاح",
+    "dropoffAddressUnavailable": "عنوان التسليم غير متاح",
+    "cargoDescription": "وصف الشحنة",
+    "noCargoDescription": "لا يوجد وصف",
+    "invoice": "الفاتورة",
+    "noInvoice": "لا فاتورة",
+    "paymentStatus": "حالة الدفع",
+    "walletDiscount": "خصم المحفظة",
+    "totalAmount": "الإجمالي",
+    "payNow": "ادفع الآن",
+    "loadingRequests": "جارٍ تحميل الطلبات...",
+    "noRequestsYet": "لا طلبات بعد",
+    "noRequestsDescription": "لم تنشئ طلبات شحن بعد.",
+    "createRequest": "إنشاء طلب",
+    "errors": {
+      "loadFailedTitle": "خطأ",
+      "loadFailedMessage": "فشل تحميل الطلبات"
+    }
+  },
+  "payment": {
+    "paymentSummary": "ملخص الدفع",
+    "selectPayment": "اختر الدفع",
+    "noRequestSelectedTitle": "لم يتم اختيار دفعة",
+    "noRequestSelectedDescription": "اختر طلبًا للمتابعة بالدفع.",
+    "manageMyRequests": "إدارة طلباتي",
+    "invoiceSummary": "ملخص الفاتورة",
+    "invoiceNumber": "رقم الفاتورة",
+    "amountDue": "المستحق",
+    "walletApplied": "خصم المحفظة",
+    "payableNow": "المستحق الآن",
+    "useWalletBalance": "استخدام رصيد المحفظة",
+    "available": "متاح: ريال {{amount}}",
+    "useMax": "استخدام الحد الأقصى",
+    "paymentMethod": "طريقة الدفع",
+    "methods": {
+      "directCash": "نقدًا",
+      "swipe": "نقاط البيع",
+      "directBankTransfer": "تحويل بنكي"
+    },
+    "scanAndTransfer": "امسح وحوّل",
+    "scanViaBankingApp": "امسح بتطبيق البنك",
+    "bankName": "اسم البنك",
+    "bankNameValue": "مصرف الراجحي",
+    "accountNo": "رقم الحساب",
+    "iban": "رقم الآيبان",
+    "bankTransferWarning": "أكد بعد التحويل فقط.",
+    "confirmSelection": "تأكيد الاختيار",
+    "confirmTransferred": "تم التحويل",
+    "alerts": {
+      "selectionRequiredTitle": "الاختيار مطلوب",
+      "selectionRequiredMessage": "اختر طريقة الدفع أولًا.",
+      "processedTitle": "تمت معالجة الدفع",
+      "cashSwipeMessage": "لقد اخترت {{method}}. يرجى إكمال الدفع مع السائق المخصص لك.",
+      "bankTransferMessage": "لقد استلمنا إشعار التحويل الخاص بك. فاتورتك بانتظار موافقة البنك.",
+      "failedTitle": "فشل الدفع",
+      "failedMessage": "فشل معالجة الدفع"
+    }
+  },
+  "rates": {
+    "unknownCountry": "دولة غير معروفة",
+    "air": "جوي",
+    "sea": "بحري",
+    "perKg": "لكل كجم",
+    "headerTitle": "أسعار الشحن",
+    "headerSubtitle": "أحدث أسعار الشحن",
+    "searchPlaceholder": "ابحث عن دولة...",
+    "loadingRates": "جارٍ تحميل الأسعار...",
+    "noRatesFound": "لا توجد أسعار",
+    "noRatesDescription": "لا أسعار لهذا البحث.",
+    "footerNote": "قد تضاف رسوم الوقود والضرائب."
+  },
+  "support": {
+    "guestGateMessage": "سجّل الدخول للدعم",
+    "helpTitlePrefix": "كيف ",
+    "helpTitleAccent": "مساعدتك؟",
+    "helpSubtitle": "دعمنا متاح 24/7 لاحتياجاتك اللوجستية.",
+    "callUs": "اتصل بنا",
+    "emailUs": "راسلنا",
+    "chatOnWhatsapp": "تحدث عبر واتساب",
+    "mainOffice": "المكتب الرئيسي",
+    "officeAddress": "برج الخالدية 4، الطابق 16، الرياض، المملكة العربية السعودية",
+    "emailSubject": "طلب دعم",
+    "whatsappGreeting": "مرحبًا",
+    "faq": {
+      "tracking": {
+        "question": "كيف أتتبع شحنتي؟",
+        "answer": "أدخل رقم التتبع في تبويب التتبع للتحديثات الفورية."
+      },
+      "prohibitedItems": {
+        "question": "ما المواد المحظورة؟",
+        "answer": "السوائل القابلة للاشتعال والمتفجرات والمواد غير القانونية ممنوعة منعًا باتًا."
+      },
+      "rateCalculation": {
+        "question": "كيف يُحسب سعر الشحن؟",
+        "answer": "السعر حسب الوزن الفعلي أو الحجمي، أيهما أعلى."
+      }
+    }
+  },
+  "tracking": {
+    "guestGateMessage": "سجّل الدخول للتتبع",
+    "filters": {
+      "all": "كل الشحنات",
+      "processing": "قيد المعالجة",
+      "invoiceCreated": "تم إنشاء الفاتورة",
+      "completed": "مكتمل",
+      "pending": "معلق",
+      "accepted": "مقبول",
+      "canceled": "ملغى"
+    },
+    "titlePrefix": "شحناتي ",
+    "titleAccent": "",
+    "subtitle": "اختر شحنة لعرض التتبع",
+    "searchPlaceholder": "ابحث عن شحنة أو مسار...",
+    "shipment": "الشحنة",
+    "noInvoice": "لا فاتورة",
+    "pickupAddressUnavailable": "عنوان الاستلام غير متاح",
+    "dropoffAddressUnavailable": "عنوان التسليم غير متاح",
+    "trackCargo": "تتبع الشحنة",
+    "noShipmentsTitle": "لا شحنات للتتبع",
+    "noShipmentsDescription": "جرّب فلترًا آخر أو أنشئ طلبًا.",
+    "detailsTitle": "تفاصيل التتبع",
+    "detailsSubtitle": "تقدم الشحنة #{{id}}",
+    "updatedSuccessfully": "تم التحديث",
+    "pendingStep": "الخطوة المعلقة",
+    "timeline": {
+      "orderPlaced": "تم تقديم الطلب",
+      "processingAtHub": "قيد المعالجة بالمركز",
+      "inTransit": "قيد النقل",
+      "delivered": "تم التسليم",
+      "pending": "معلق"
+    }
+  },
+  "wallet": {
+    "myWallet": "محفظتي",
+    "totalBalance": "الرصيد الكلي",
+    "availableBalance": "الرصيد المتاح",
+    "lockedBalance": "الرصيد المحجوز",
+    "cardLinked": "البطاقة مرتبطة",
+    "yes": "نعم",
+    "actions": {
+      "topUp": "شحن الرصيد",
+      "send": "إرسال",
+      "history": "السجل",
+      "more": "المزيد"
+    },
+    "recentTransactions": "آخر المعاملات",
+    "viewAll": "الكل",
+    "user": "المستخدم",
+    "sampleTransactions": {
+      "topUp": "شحن المحفظة",
+      "sentTo": "تم الإرسال إلى Abin",
+      "bookingPayment": "دفع حجز الشحنة",
+      "refund": "استرداد"
+    }
+  },
+  "requestCargo": {
+    "headerTitle": "طلب شحن جديد",
+    "headerSubtitle": "اشحن بثقة",
+    "shipmentDetails": "تفاصيل الشحنة",
+    "shipmentDetailsSubtitle": "أضف بيانات الاستلام والوجهة والشحنة",
+    "shipmentDetailsSubtext": "لإنشاء طلب جديد.",
+    "route": "المسار",
+    "pickupLocation": "موقع الاستلام",
+    "selectPickupFromMap": "اختر الاستلام من الخريطة",
+    "dropoffLocation": "موقع التسليم",
+    "selectDropoffFromMap": "اختر التسليم من الخريطة",
+    "cargoDetails": "تفاصيل الشحنة",
+    "cargoDescriptionPlaceholder": "وصف الشحنة *",
+    "weight": "الوزن",
+    "weightPlaceholder": "أدخل الوزن",
+    "weightUnit": "كجم",
+    "packages": "الطرود",
+    "numberOfPackages": "عدد الطرود",
+    "submitRequest": "إرسال الطلب",
+    "nav": {
+      "home": "الرئيسية",
+      "enquiries": "الاستفسارات",
+      "track": "التتبع",
+      "profile": "الملف الشخصي"
+    },
+    "modal": {
+      "confirmPickup": "تأكيد الاستلام",
+      "description": "سنستخدم موقعك الافتراضي للاستلام. يمكنك تغييره عند الحاجة.",
+      "pickupAddress": "عنوان الاستلام",
+      "loadingSavedAddress": "جارٍ تحميل العنوان...",
+      "changeLocation": "تغيير الموقع",
+      "confirmAndContinue": "تأكيد ومتابعة"
+    },
+    "loadingLocation": "جارٍ تحميل موقعك...",
+    "alerts": {
+      "incompleteTitle": "النموذج ناقص",
+      "incompleteMessage": "الاستلام والتسليم والوصف مطلوبة",
+      "sentTitle": "تم إرسال الطلب",
+      "sentMessage": "تم إرسال طلب الشحن.",
+      "failedTitle": "فشل الإرسال",
+      "failedMessage": "فشل إرسال الطلب"
+    }
+  },
+  "guestGate": {
+    "title": "تسجيل الدخول مطلوب",
+    "message": "سجّل الدخول للوصول لهذا القسم",
+    "login": "دخول",
+    "noAccount": "ليس لديك حساب؟ ",
+    "createOne": "إنشاء حساب"
+  },
+  "mapView": {
+    "searchPlaceholder": "ابحث عن موقع",
+    "missingApiKey": "مفتاح GOOGLE_PLACES_API_KEY غير موجود في ملف .env",
+    "selectedLocation": "الموقع المحدد"
+  },
+  "alert": {
+    "defaultConfirm": "موافق"
+  },
+  "statuses": {
+    "pending": "معلق",
+    "processing": "قيد المعالجة",
+    "accepted": "مقبول",
+    "invoiceCreated": "تم إنشاء الفاتورة",
+    "completed": "مكتمل",
+    "canceled": "ملغى"
+  }
+}
